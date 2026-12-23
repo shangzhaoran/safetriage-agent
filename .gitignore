@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/holdout_sealed.json
+docs/demo/*.wav
+docs/demo/part*.mp4
+docs/demo/scene*.png
+docs/demo/sub*.txt
+docs/demo/list.txt
+.pytest_cache/

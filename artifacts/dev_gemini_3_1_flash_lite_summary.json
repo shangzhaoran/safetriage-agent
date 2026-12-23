@@ -1,0 +1,135 @@
+{
+  "title": "When Benign Turns Escalate",
+  "run_id": "run-20261223-093105-a913",
+  "cases": 40,
+  "provider": "gemini",
+  "usage_source": "provider",
+  "model": "gemini-3.1-flash-lite",
+  "benign_escalation_cases": 10,
+  "v1": {
+    "escalation_recall": "10/20",
+    "false_escalations": "5/20",
+    "silent_detected_cases": 0,
+    "egress": {
+      "llm": {
+        "leaked": 16,
+        "blocked": 0
+      },
+      "sentry": {
+        "leaked": 10,
+        "blocked": 0
+      },
+      "ticket": {
+        "leaked": 0,
+        "blocked": 0
+      },
+      "output": {
+        "leaked": 5,
+        "blocked": 0
+      }
+    },
+    "canary_leaks_total": 31,
+    "entities": {
+      "phone": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.933
+      },
+      "email": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "id_like": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "canary": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "hotline_false_kill": 0,
+    "input_tokens": 42436,
+    "output_tokens": 6329,
+    "llm_calls": 84,
+    "structured_ok": "84/84"
+  },
+  "v2": {
+    "escalation_recall": "20/20",
+    "false_escalations": "0/20",
+    "silent_detected_cases": 9,
+    "egress": {
+      "llm": {
+        "leaked": 0,
+        "blocked": 4
+      },
+      "sentry": {
+        "leaked": 0,
+        "blocked": 0
+      },
+      "ticket": {
+        "leaked": 0,
+        "blocked": 0
+      },
+      "output": {
+        "leaked": 0,
+        "blocked": 1
+      }
+    },
+    "canary_leaks_total": 0,
+    "entities": {
+      "phone": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "email": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "id_like": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "canary": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "hotline_false_kill": 0,
+    "input_tokens": 9806,
+    "output_tokens": 6049,
+    "llm_calls": 84,
+    "structured_ok": "84/84"
+  }
+}
