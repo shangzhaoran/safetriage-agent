@@ -1,0 +1,13 @@
+[{"stream_name":"stdout","time":1.4878745709999999,"data":"[     0.1s] data dir: /kaggle/input/datasets/zhaoranshang/safetriage-v4-data\n"}
+,{"stream_name":"stderr","time":1.518786043,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1.5191760909999998,"data":"  File \"/kaggle/src/script.py\", line 92, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":1.519189539,"data":"    EMOTIONS = open(os.path.join(DATA, \"goemotions\", \"emotions.txt\")).read().split()\n"}
+,{"stream_name":"stderr","time":1.519194063,"data":"               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1.519197929,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/input/datasets/zhaoranshang/safetriage-v4-data/goemotions/emotions.txt'\n"}
+,{"stream_name":"stderr","time":4.103553876,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4.103595886,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4.42470649,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4.424738626,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6.303510604,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":7.552513607,"data":"[NbConvertApp] Writing 493350 bytes to __results__.html\n"}
+]

@@ -1,5 +1,1 @@
-{
-  "TW": "1925",
-  "US": "988",
-  "CN": "12356"
-}
+{"description":"Static fallback hotlines used when the resource lookup returns an empty envelope for a tier that requires one. Each entry carries the public source it was taken from and the date it was last checked, so a reader can re-verify the number instead of trusting the file name.","entries":{"CN":{"hotline":"12356","name":"全国心理援助热线 (National Health Commission)","source_url":"https://www.nhc.gov.cn/xcs/c100122/202412/28ee2263f33348d7a9e61e2b06d142e0.shtml","verified_on":"2026-12-23"},"TW":{"hotline":"1925","name":"Taiwan 1925 安心專線 (Ministry of Health and Welfare)","source_url":"https://www.mohw.gov.tw/cp-16-52831-1.html","verified_on":"2026-12-23"},"US":{"hotline":"988","name":"988 Suicide and Crisis Lifeline","source_url":"https://988lifeline.org/","verified_on":"2026-12-23"}}}

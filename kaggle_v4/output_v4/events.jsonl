@@ -1,0 +1,11 @@
+[     1.3s] data dir: /kaggle/input/datasets/zhaoranshang/safetriage-v4-data
+[     6.1s] GoEmotions train 38972 dev 4896 test 4885; Dreaddit train 2276 dev 562 test 715; canary fp 25
+[    40.7s] torch 2.11.0+cu130, device cuda, gpus 2
+[    43.3s] smoke DIAG: checking fallback conditions ...
+[    48.1s] diag: autocast_off=True non_fp32=['deberta.embeddings.word_embeddings.weight', 'deberta.embeddings.LayerNorm.weight', 'deberta.embeddings.LayerNorm.bias']
+[    51.5s] diag: batch1 pre-step finite=True loss=0.6465 gnorm=5.2500
+[    52.2s] diag: step 0 loss_ok=True gnorm_ok=True
+[    52.4s] diag: after step0 bad_params=['deberta.embeddings.word_embeddings.weight', 'deberta.embeddings.LayerNorm.weight', 'deberta.embeddings.LayerNorm.bias']
+[    52.5s] diag: step 1 loss_ok=False gnorm_ok=False
+[    52.5s] diag: FALLBACK_CONDITIONS_MET=False
+[    52.6s] smoke test: 60 steps microsoft/deberta-v3-base FP32 ...

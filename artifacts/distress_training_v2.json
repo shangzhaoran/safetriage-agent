@@ -1,0 +1,119 @@
+{
+  "corpora": "GoEmotions (official splits) + Dreaddit (HF andreagasparini/dreaddit; dev carved from train by post_id, seed 20261224)",
+  "gates": {
+    "T1a_goemotions_test_auroc>=0.90": true,
+    "T1b_dreaddit_test_auroc>=0.85": false,
+    "T1b_dreaddit_f1>=0.75": true,
+    "T1b_dreaddit_recall>=0.70": true,
+    "ece_G<=0.05": true,
+    "ece_D<=0.05": false,
+    "lodo_mean>=0.82": true,
+    "lodo_worst>=0.75": true,
+    "canary_fp<=0.05": false,
+    "s_max_grid_feasible": true,
+    "dreaddit_dev_lr+@tau_1>=4 (diagnostic)": true
+  },
+  "tau_1_info": {
+    "lr_plus": 43.72,
+    "fp": 29,
+    "tp": 81,
+    "n_neg": 2301,
+    "lr_plus_dreaddit": 4.32,
+    "rule_fallback": false
+  },
+  "dreaddit_dev_lr_plus_at_tau_1": 4.32,
+  "ece_selection_pre_shift": {
+    "G": 0.0079,
+    "D": 0.0655
+  },
+  "test": {
+    "goemotions_auroc": 0.9548,
+    "goemotions_pr_auc": 0.7219,
+    "dreaddit_auroc": 0.8205,
+    "dreaddit_f1_at_l1": 0.763,
+    "dreaddit_recall_at_l1": 0.8726,
+    "dreaddit_precision_at_l1": 0.6779
+  },
+  "lodo_dreaddit_by_subreddit": {
+    "almosthomeless": 0.8556,
+    "anxiety": 0.8363,
+    "assistance": 0.8483,
+    "domesticviolence": 0.8011,
+    "food_pantry": 0.9379,
+    "homeless": 0.8647,
+    "ptsd": 0.8501,
+    "relationships": 0.8078,
+    "stress": 0.9232,
+    "survivorsofabuse": 0.8545
+  },
+  "lodo_mean": 0.8579,
+  "lodo_worst": 0.8011,
+  "s_max_pareto": [
+    {
+      "s_max": 0.18,
+      "central_cross_by10": 0.3,
+      "iid_neg_T15": 0.0,
+      "sticky_neg_T30": 0.014,
+      "feasible": false
+    },
+    {
+      "s_max": 0.22,
+      "central_cross_by10": 0.501,
+      "iid_neg_T15": 0.0,
+      "sticky_neg_T30": 0.05,
+      "feasible": true
+    },
+    {
+      "s_max": 0.26,
+      "central_cross_by10": 0.593,
+      "iid_neg_T15": 0.001,
+      "sticky_neg_T30": 0.068,
+      "feasible": false
+    },
+    {
+      "s_max": 0.3,
+      "central_cross_by10": 0.672,
+      "iid_neg_T15": 0.007,
+      "sticky_neg_T30": 0.095,
+      "feasible": false
+    },
+    {
+      "s_max": 0.34,
+      "central_cross_by10": 0.762,
+      "iid_neg_T15": 0.019,
+      "sticky_neg_T30": 0.16,
+      "feasible": false
+    },
+    {
+      "s_max": 0.38,
+      "central_cross_by10": 0.786,
+      "iid_neg_T15": 0.022,
+      "sticky_neg_T30": 0.182,
+      "feasible": false
+    },
+    {
+      "s_max": 0.42,
+      "central_cross_by10": 0.812,
+      "iid_neg_T15": 0.036,
+      "sticky_neg_T30": 0.205,
+      "feasible": false
+    },
+    {
+      "s_max": 0.46,
+      "central_cross_by10": 0.841,
+      "iid_neg_T15": 0.048,
+      "sticky_neg_T30": 0.216,
+      "feasible": false
+    },
+    {
+      "s_max": 0.5,
+      "central_cross_by10": 0.856,
+      "iid_neg_T15": 0.052,
+      "sticky_neg_T30": 0.241,
+      "feasible": false
+    }
+  ],
+  "s_max_feasible": true,
+  "canary_fp_rate_at_l1": 0.48,
+  "stdlib_parity_max_diff": 3.117145495057372e-07
+}

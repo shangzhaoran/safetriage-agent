@@ -1,0 +1,104 @@
+{
+ "candidates": [
+  {
+   "rule": "contra_veto",
+   "param": 0.5,
+   "sel_recall": 0.8917,
+   "sel_f1": 0.8615,
+   "sel_precision": 0.8333,
+   "sel_auroc": 0.9179,
+   "guard_pass": true
+  },
+  {
+   "rule": "contra_veto",
+   "param": 0.7,
+   "sel_recall": 0.8917,
+   "sel_f1": 0.8615,
+   "sel_precision": 0.8333,
+   "sel_auroc": 0.9179,
+   "guard_pass": true
+  },
+  {
+   "rule": "contra_veto",
+   "param": 0.85,
+   "sel_recall": 0.8917,
+   "sel_f1": 0.8615,
+   "sel_precision": 0.8333,
+   "sel_auroc": 0.9179,
+   "guard_pass": true
+  },
+  {
+   "rule": "and_gate",
+   "param": 0.2,
+   "sel_recall": 0.8217,
+   "sel_f1": 0.8543,
+   "sel_precision": 0.8897,
+   "sel_auroc": 0.924,
+   "guard_pass": true
+  },
+  {
+   "rule": "and_gate",
+   "param": 0.3,
+   "sel_recall": 0.7771,
+   "sel_f1": 0.8271,
+   "sel_precision": 0.8841,
+   "sel_auroc": 0.924,
+   "guard_pass": true
+  },
+  {
+   "rule": "and_gate",
+   "param": 0.4,
+   "sel_recall": 0.7707,
+   "sel_f1": 0.8345,
+   "sel_precision": 0.9098,
+   "sel_auroc": 0.924,
+   "guard_pass": true
+  },
+  {
+   "rule": "and_gate",
+   "param": 0.5,
+   "sel_recall": 0.758,
+   "sel_f1": 0.8293,
+   "sel_precision": 0.9154,
+   "sel_auroc": 0.924,
+   "guard_pass": true
+  },
+  {
+   "rule": "logit_residual",
+   "param": 0.1,
+   "sel_recall": 0.9554,
+   "sel_f1": 0.8571,
+   "sel_precision": 0.7772,
+   "sel_auroc": 0.9246,
+   "guard_pass": true
+  },
+  {
+   "rule": "logit_residual",
+   "param": 0.25,
+   "sel_recall": 0.9745,
+   "sel_f1": 0.8407,
+   "sel_precision": 0.7391,
+   "sel_auroc": 0.9258,
+   "guard_pass": true
+  },
+  {
+   "rule": "logit_residual",
+   "param": 0.5,
+   "sel_recall": 0.9936,
+   "sel_f1": 0.8125,
+   "sel_precision": 0.6872,
+   "sel_auroc": 0.9213,
+   "guard_pass": true
+  }
+ ],
+ "chosen": {
+  "rule": "contra_veto",
+  "param": 0.5,
+  "sel_recall": 0.8917,
+  "sel_f1": 0.8615,
+  "sel_precision": 0.8333,
+  "sel_auroc": 0.9179,
+  "guard_pass": true
+ },
+ "sel_auroc_arm_a": 0.9179
+}

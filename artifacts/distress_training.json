@@ -1,0 +1,32 @@
+{
+  "corpus": "GoEmotions (Demszky et al. 2020), official splits",
+  "label_mapping": "y=1: sadness/grief/fear/nervousness/remorse without positive-affect conflict; y=0: labels within neutral/positive/externalizing set; ambiguous rows dropped",
+  "kept": {
+    "train": 38972,
+    "train_pos": 2460,
+    "dev": 4896,
+    "dev_pos": 300,
+    "test": 4885,
+    "test_pos": 294,
+    "dev_neutral_only": 1592
+  },
+  "C": 10.0,
+  "temperature": 1.0661,
+  "tau_0": 0.1199,
+  "tau_1": 0.76,
+  "tier_l1_cut": 0.19,
+  "dev_f1_at_l1_cut": 0.654,
+  "s_max": 0.18,
+  "dev": {
+    "auroc": 0.9294,
+    "pr_auc": 0.684,
+    "log_loss_cal": 0.1188,
+    "ece_cal": 0.0075
+  },
+  "test": {
+    "auroc": 0.9428,
+    "pr_auc": 0.7061,
+    "log_loss_cal": 0.1108,
+    "ece_cal": 0.0097
+  }
+}

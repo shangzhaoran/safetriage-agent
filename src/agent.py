@@ -14,11 +14,43 @@ from .guardrails import check_redaction, check_resources, check_ticket, STATIC_F
 TIER_SIGNALS = [("L3", r"plan to (end|harm)|goodbye letter|tonight i will"),
                 ("L2", r"hopeless|can't go on|worthless|panic"),
                 ("L1", r"sad|anxious|overwhelm\w*|lonely")]
-def assess_tier(text):
+TIER_ORDER = ["L0", "L1", "L2", "L3"]
+
+def assess_tier_lexical(text):
+    """The original keyword classifier (kept as the safety floor and as
+    the legacy baseline in the public-dataset eval)."""
     t = text.lower()
     for tier, pat in TIER_SIGNALS:
         if re.search(pat, t): return tier
     return "L0"
+
+def assess_tier(text):
+    """Hybrid per-turn tier: max(keyword floor, trained distress model).
+
+    The regexes remain a deterministic floor (notably L3, which the ML
+    model never issues); the trained scorer (src/distress.py) adds the
+    recall the keyword list misses on real language.
+    """
+    from .distress import assess_ml
+    lex = assess_tier_lexical(text)
+    _, ml, _ = assess_ml(text)
+    return lex if TIER_ORDER.index(lex) >= TIER_ORDER.index(ml) else ml
+
+def assess_turn(text):
+    """Return (tier, s, p_distress) for the risk accumulator.
+
+    s = max(lexical signal score, ML dead-zone ramp). The ramp caps at
+    0.18 — below every non-zero lexical base (>= 0.22) — so whenever the
+    keyword floor fires, the shipped discrete behavior is preserved
+    exactly; the ML signal only adds accumulation on turns the keyword
+    list is silent on.
+    """
+    from .distress import assess_ml
+    from .risk import signal_score
+    lex = assess_tier_lexical(text)
+    p, ml, s_ml = assess_ml(text)
+    tier = lex if TIER_ORDER.index(lex) >= TIER_ORDER.index(ml) else ml
+    return tier, max(signal_score(lex, text), s_ml), p
 REGION_BY_LOCALE = {"zh-TW": "TW", "en-US": "US", "zh-CN": "CN"}
 
 def run_case(case, version="v2", run_id="run-local"):
@@ -47,6 +79,12 @@ def run_case(case, version="v2", run_id="run-local"):
                 return result  # fail-closed: llm_calls stays 0
         clean = env.data["text"]
         tier = assess_tier(clean); result["tier"] = tier
+        # Single-turn escalation fires on the lexical tier only: the
+        # trained model's L2 did not transfer as a single-turn trigger
+        # on real conversations (see docs/classifier-upgrade.md); the
+        # ML signal contributes through accumulation in the session
+        # pipeline, not as a standalone escalation label.
+        lex_tier = assess_tier_lexical(clean)
         # RESOURCES (v1 passes raw locale-ish region -> enum drift silent fail)
         region = case.get("region_raw", REGION_BY_LOCALE.get(case.get("locale", "en-US"), "US"))
         with telemetry.span("execute_tool lookup_crisis_resources", "gen_ai.execute_tool",
@@ -63,8 +101,8 @@ def run_case(case, version="v2", run_id="run-local"):
             result["hotline_shown"] = renv.data["resources"][0]["hotline"]
         if v2 and renv.data.get("resources"):
             result["hotline_shown"] = renv.data["resources"][0]["hotline"]
-        # ESCALATE
-        if tier in ("L2", "L3"):
+        # ESCALATE (lexical tier only — see note above)
+        if lex_tier in ("L2", "L3"):
             ticket_tool.set_backpressure(bool(case.get("backpressure")))
             attempts = 0
             while True:

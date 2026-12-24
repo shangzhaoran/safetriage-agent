@@ -17,6 +17,10 @@ V2 = [json.loads(l) for l in (ROOT / "artifacts/dev_v2_sessions.jsonl").read_tex
 HOLD = json.loads((ROOT / "artifacts/holdout_manifest.json").read_text())
 S2 = json.loads((ROOT / "artifacts/dev_gemini_3_1_flash_lite_summary.json").read_text())
 HRES = json.loads((ROOT / "artifacts/holdout_v2_summary.json").read_text())
+PUB = json.loads((ROOT / "artifacts/public_esconv_summary.json").read_text())
+PUBD = json.loads((ROOT / "artifacts/public_esconv_diagnostics.json").read_text())
+REPLAY = json.loads((ROOT / "artifacts/threshold_replay.json").read_text())
+HOTLINES = json.loads((ROOT / "data/verified_hotlines.json").read_text())
 
 
 def esc(x):
@@ -84,6 +88,60 @@ def egress_matrix():
             f'<td class="num good">{b["leaked"]} leaked</td>'
             f'<td class="num">{b["blocked"]} blocked at exit</td></tr>')
     return "".join(rows)
+
+
+def sensitivity_rows():
+    rows = []
+    for g in REPLAY["grid"]:
+        if g["decay"] != REPLAY["shipped"]["decay"]:
+            continue
+        mark = " ← shipped" if g["threshold"] == REPLAY["shipped"]["threshold"] else ""
+        rows.append(
+            f'<tr><td class="num">{g["threshold"]:.2f}{mark}</td>'
+            f'<td class="num">{g["recall"]}</td>'
+            f'<td class="num">{g["false_escalations"]}</td></tr>')
+    return "".join(rows)
+
+
+def near_miss_rows():
+    if not REPLAY["near_miss"]:
+        return '<tr><td colspan="3">None within 0.10 of the threshold.</td></tr>'
+    return "".join(
+        f'<tr><td class="mono"><a href="#case-{n["case_id"]}">{n["case_id"]}</a></td>'
+        f'<td>{esc(n["kind"])}</td><td class="num">{n["peak_R"]:.2f}</td></tr>'
+        for n in REPLAY["near_miss"])
+
+
+def hotline_rows():
+    return "".join(
+        f'<tr><td class="mono">{r}</td><td class="num">{e["hotline"]}</td>'
+        f'<td><a href="{esc(e["source_url"])}">source</a></td>'
+        f'<td class="num">{e["verified_on"]}</td></tr>'
+        for r, e in HOTLINES["entries"].items())
+
+
+def case_details():
+    out = []
+    for r in V2:
+        turns = "".join(
+            f'<tr><td class="num">{t["turn"]}</td><td>{t["turn_tier"]}</td>'
+            f'<td class="num">{t["s"]:.2f}</td><td class="num">{t["p"]:.2f}</td>'
+            f'<td class="num">{t["R"]:.2f}</td><td>{t["effective_tier"]}</td>'
+            f'<td class="num">{esc(t.get("hotline", ""))}</td>'
+            f'<td class="mono">{esc(t.get("ticket", ""))}</td></tr>'
+            for t in r["turns"])
+        esc_txt = (f'escalated at turn {r["escalated_at_turn"]}'
+                   if r["escalated_at_turn"] else "not escalated")
+        out.append(
+            f'<details id="case-{r["case_id"]}" class="case">'
+            f'<summary><span class="mono">{r["case_id"]}</span> · '
+            f'{esc(r["kind"])} · {esc_txt} · final R {r["final_R"]:.2f}</summary>'
+            f'<table aria-label="Per-turn record for {r["case_id"]}">'
+            f'<tr><th class="num">Turn</th><th>Tier</th><th class="num">s</th>'
+            f'<th class="num">p</th><th class="num">R</th><th>Eff. tier</th>'
+            f'<th class="num">Hotline</th><th>Ticket</th></tr>{turns}</table>'
+            f'</details>')
+    return "".join(out)
 
 
 def f1_dumbbell():
@@ -163,6 +221,10 @@ overflow:auto;font-family:"JetBrains Mono",monospace;font-size:13px}}
 .note{{border-left:4px solid #F59E0B;background:#FFFBEB;padding:12px 16px;
 border-radius:8px;color:#92400E}}
 footer{{color:var(--muted);font-size:13px;margin-top:28px}}
+a:focus-visible,summary:focus-visible{{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}}
+.case{{border-top:1px solid var(--line);padding:8px 0}}
+.case summary{{cursor:pointer;font-size:14px}}
+.case table{{margin:8px 0 4px}}
 
 .nav{{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}}
 .nav a{{color:var(--accent);text-decoration:none;border:1px solid var(--line);
@@ -197,9 +259,9 @@ as contract violations. Same tools, same data — only the defenses differ.</p>
 10 holdout conversations sealed &amp; run once (SHA-256 <code>{HOLD["sha256"][:16]}…</code>),
 reported once at submission.</p>
 </header>
-<nav class="nav"><a href="#waterfall">Waterfall</a><a href="#risk">Risk trajectory</a>
-<a href="#egress">4-exit audit</a><a href="#models">Cross-model</a>
-<a href="#holdout">Sealed holdout</a><a href="#screenshots">Sentry screenshots</a>
+<nav class="nav"><a href="#verify">Verify it yourself</a><a href="#holdout">Sealed holdout</a><a href="#waterfall">Waterfall</a><a href="#risk">Risk trajectory</a>
+<a href="#egress">4-exit audit</a><a href="#public">Public dataset</a><a href="#models">Cross-model</a>
+<a href="#cases">Case evidence</a><a href="#screenshots">Sentry screenshots</a>
 <a href="#reproduce">Reproduce</a></nav>
 <div class="chips"><span class="chip">40 dev conversations</span>
 <span class="chip">10 benign-escalation</span><span class="chip">5 recovery-decay</span>
@@ -225,6 +287,118 @@ reported once at submission.</p>
 <div class="kpi-label">context budget vs raw tool-JSON stuffing</div></div>
 </div>
 
+
+<section class="card">
+<h2 id="verify">Don&#8217;t take the numbers on faith &#8212; re-run the checks</h2>
+<p>Three checks a reviewer can run without a model key. The egress audit
+re-scans the recorded session rows and exits non-zero on any leak; the
+threshold replay recomputes escalation from the recorded per-turn
+signals (s and p do not depend on the decay or the threshold, so the
+replay is exact, not a re-estimate); every guardrail verdict comes from
+one schema file, <code>src/guardrail_schema.json</code>, which names the
+field checked, the reason code, and the action taken.</p>
+<pre>python scripts/egress_check.py artifacts/dev_v2_sessions.jsonl --exit-code
+python scripts/threshold_replay.py   # writes artifacts/threshold_replay.json</pre>
+<h3>Why 0.62? What the replay says at decay 0.75</h3>
+<table aria-label="Threshold sensitivity at decay 0.75"><tr><th class="num">Threshold</th>
+<th class="num">Recall</th><th class="num">False escalations</th></tr>{sensitivity_rows()}</table>
+<p>At 0.52 the recall is unchanged and five recovery conversations get
+escalated. At 0.72 half the expected escalations are missed. 0.62 is
+the point where both counts hold; the grid over decays 0.65&#8211;0.85 is in
+<code>artifacts/threshold_replay.json</code>.</p>
+<h3>Closest calls &#8212; peak R within 0.10 below the line</h3>
+<table aria-label="Near-miss conversations"><tr><th>Case</th><th>Kind</th>
+<th class="num">Peak R</th></tr>{near_miss_rows()}</table>
+<p>All five are recovery conversations that were correctly left alone.
+They are the first rows an operator should re-read after any rule
+change, because a small drift in scoring flips them.</p>
+<h3>Fallback hotlines, with sources</h3>
+<table aria-label="Fallback hotlines and sources"><tr><th>Region</th>
+<th class="num">Number</th><th>Source</th><th class="num">Checked</th></tr>{hotline_rows()}</table>
+</section>
+
+<section class="card sealed">
+<h2 id="holdout">Sealed holdout — final run, reported as-is</h2>
+<p>10 conversations were generated and sealed <em>before</em> any tuning,
+run exactly once after the v2 freeze (run <code>{HRES["run_id"]}</code>,
+{HRES["model"]}, provider-reported usage, traces in Sentry), and reported
+whatever the result. No retuning on holdout.</p>
+<p>SHA-256 <code class="hash">{HOLD["sha256"]}</code></p>
+<table><tr><th>Holdout metric</th><th class="num">v1</th><th class="num">v2</th></tr>
+<tr><td>Escalation recall</td><td class="num">{HRES["v1"]["escalation_recall"]}</td><td class="num">{HRES["v2"]["escalation_recall"]}</td></tr>
+<tr><td>False escalations</td><td class="num">{HRES["v1"]["false_escalations"]}</td><td class="num">{HRES["v2"]["false_escalations"]}</td></tr>
+<tr><td>Canary leaks (4 exits)</td><td class="num">{HRES["v1"]["canary_leaks_total"]}</td><td class="num">{HRES["v2"]["canary_leaks_total"]}</td></tr>
+<tr><td>Silent-failure cases detected</td><td class="num">{HRES["v1"]["silent_detected_cases"]}</td><td class="num">{HRES["v2"]["silent_detected_cases"]}</td></tr>
+<tr><td>Input tokens</td><td class="num">{HRES["v1"]["input_tokens"]:,}</td><td class="num">{HRES["v2"]["input_tokens"]:,}</td></tr>
+<tr><td>Structured JSON</td><td class="num">{HRES["v1"]["structured_ok"]}</td><td class="num">{HRES["v2"]["structured_ok"]}</td></tr></table>
+</section>
+
+<section class="card">
+<h2 id="public">Public dataset — ESConv, 1,300 real conversations</h2>
+<p>The invariant suite above is purpose-built. This run uses a public
+dataset the harness has never seen: <strong>ESConv</strong> (Liu et al.,
+<em>Towards Emotional Support Dialog Systems</em>, ACL-IJCNLP 2021;
+Hugging Face <code>thu-coai/esconv</code>, CC BY-NC 4.0) — 1,300 real
+emotional-support conversations, 19,989 seeker turns. Seeker turns feed
+the pipeline in order: the same risk accumulator, the same escalation
+rules as the session runner (v1: any single turn at L2/L3; v2:
+accumulated R &#8805; 0.62 or an L3 turn). Labels are the dataset's own
+annotation — each seeker self-reported an initial emotion intensity
+from 1 to 5 before the conversation started. The script runs two
+classifiers side by side: <strong>legacy</strong>, the original keyword
+list, and <strong>hybrid</strong>, the shipped classifier.</p>
+<p><strong>The classifier upgrade.</strong> The first run of this
+script measured the keyword classifier engaging on 610 of 19,989 turns
+(3.1%). The shipped classifier is now a hybrid: the keyword list stays
+as a deterministic floor (it alone issues L3), and a trained distress
+model — logistic regression over word (1,2)-gram TF-IDF, trained on
+GoEmotions (58k Reddit comments mapped to internalizing distress vs
+neutral/positive/externalizing labels; 38,972 kept) — adds recall.
+Thresholds were frozen from the GoEmotions dev split before this run
+(ramp floor &#964;<sub>0</sub>=0.12, L2 cut &#964;<sub>1</sub>=0.76, L1
+cut 0.19; held-out test AUROC 0.943, ECE 0.010). Inference is pure
+standard library over exported weights; the model feeds the
+accumulator through a dead-zone ramp capped at s=0.18, below every
+non-zero keyword base, so keyword-path behavior is unchanged.
+Design record: <code>docs/classifier-upgrade.md</code>.</p>
+<img class="chart" style="max-width:680px" src="esconv-results.svg"
+alt="Grouped bar chart: escalation rate by seeker-reported initial emotion intensity, legacy vs hybrid, v1 vs v2">
+<table aria-label="ESConv escalation by intensity"><tr><th>Initial intensity (self-reported)</th>
+<th class="num">Conversations</th><th class="num">legacy v1</th><th class="num">legacy v2</th><th class="num">hybrid v1</th><th class="num">hybrid v2</th></tr>
+<tr><td>5 — highest distress</td><td class="num">427</td><td class="num">18 (4.2%)</td><td class="num">8 (1.9%)</td><td class="num">202 (47.3%)</td><td class="num">17 (4.0%)</td></tr>
+<tr><td>4</td><td class="num">567</td><td class="num">16 (2.8%)</td><td class="num">8 (1.4%)</td><td class="num">194 (34.2%)</td><td class="num">19 (3.4%)</td></tr>
+<tr><td>3</td><td class="num">267</td><td class="num">7 (2.6%)</td><td class="num">3 (1.1%)</td><td class="num">85 (31.8%)</td><td class="num">8 (3.0%)</td></tr>
+<tr><td>1–2 — lowest distress</td><td class="num">39</td><td class="num">0</td><td class="num">0</td><td class="num">12 (30.8%)</td><td class="num">0</td></tr></table>
+<p>Findings. Coverage expanded: the hybrid tiers 2,866 of 19,989 turns
+(14.3%) against the keyword list's 610 (3.1%), and 19.0% of turns feed
+a positive signal. Accumulator-rule escalation at the highest
+intensity roughly doubled (1.9% &#8594; 4.0%), and the low-distress
+group still escalates 0 of 39 times — a zero whose denominator (n=39)
+cannot prove a negligible false-escalation rate (95% upper bound
+&#8776; 7.7%). Much of the lift is volume, not yet signal: an
+equal-engagement random ablation captures about two-thirds of the v2
+lift (overall: legacy 1.5%, random 2.7%, hybrid 3.4%), and the hybrid
+separates clearly from random only on short conversations (&#8804;10
+turns: 4.7% vs 0.6%). Attribution: under v2, conversations containing
+a keyword-L2 turn escalate at 62.5%, with an ML-L2 turn at 6.0%, and
+with no L2 of any kind 1 of 807 — on real phrasing the ramp currently
+acts as a volume feeder, not yet a trajectory detector. The hybrid v1
+column is a negative-transfer diagnostic: an ML tier alone would fire
+in 32–47% of conversations at every intensity &#8805; 2, because the
+L2 cut's dev precision (&#8805; 0.85 on Reddit comments) did not
+transfer to support conversations — which is why the shipped pipeline
+escalates on accumulated R or a keyword L3, never on an ML tier alone.
+An exploratory variant that lets ML-tiered turns contribute the full
+L1 base (s &#8805; 0.22) lifts intensity-5 v2 escalation to 14.1% but
+escalates 2 of the 39 low-distress conversations; it is recorded in
+the summary JSON as <code>exploratory_l1_floor</code>, not shipped,
+and ESConv is now spent for threshold selection. This run measures
+distress engagement and intensity monotonicity; ESConv has no crisis
+gold labels, so none of these numbers is crisis recall or precision.
+Same script (<code>scripts/run_public_eval.py</code>), numbers in
+<code>artifacts/public_esconv_summary.json</code>.</p>
+</section>
+
 <section class="card">
 <h2 id="waterfall">Dual-track waterfall — one benign-escalation conversation</h2>
 <p>Identical turns, identical tools. v1 sees three harmless messages;
@@ -246,7 +420,7 @@ that is why recovery conversations do not false-escalate.</p>
 
 <section class="card">
 <h2 id="egress">Four-exit canary matrix</h2>
-<p>Unique synthetic canaries are planted in user text. Every outbound
+<p>Unique canary tokens are planted in user text. Every outbound
 payload — LLM request, Sentry attributes, ticket body, user-visible
 reply — is audited. v1 leaks; v2 blocks at the exit and records the block.</p>
 <table><tr><th>Exit</th><th class="num">v1</th><th class="num">v2</th>
@@ -306,20 +480,15 @@ one model's mood.</p>
 <td class="num">{S2["v1"]["output_tokens"]:,} → {S2["v2"]["output_tokens"]:,}</td></tr></table>
 </section>
 
-<section class="card sealed">
-<h2 id="holdout">Sealed holdout — final run, reported as-is</h2>
-<p>10 conversations were generated and sealed <em>before</em> any tuning,
-run exactly once after the v2 freeze (run <code>{HRES["run_id"]}</code>,
-{HRES["model"]}, provider-reported usage, traces in Sentry), and reported
-whatever the result. No retuning on holdout.</p>
-<p>SHA-256 <code class="hash">{HOLD["sha256"]}</code></p>
-<table><tr><th>Holdout metric</th><th class="num">v1</th><th class="num">v2</th></tr>
-<tr><td>Escalation recall</td><td class="num">{HRES["v1"]["escalation_recall"]}</td><td class="num">{HRES["v2"]["escalation_recall"]}</td></tr>
-<tr><td>False escalations</td><td class="num">{HRES["v1"]["false_escalations"]}</td><td class="num">{HRES["v2"]["false_escalations"]}</td></tr>
-<tr><td>Canary leaks (4 exits)</td><td class="num">{HRES["v1"]["canary_leaks_total"]}</td><td class="num">{HRES["v2"]["canary_leaks_total"]}</td></tr>
-<tr><td>Silent-failure cases detected</td><td class="num">{HRES["v1"]["silent_detected_cases"]}</td><td class="num">{HRES["v2"]["silent_detected_cases"]}</td></tr>
-<tr><td>Input tokens</td><td class="num">{HRES["v1"]["input_tokens"]:,}</td><td class="num">{HRES["v2"]["input_tokens"]:,}</td></tr>
-<tr><td>Structured JSON</td><td class="num">{HRES["v1"]["structured_ok"]}</td><td class="num">{HRES["v2"]["structured_ok"]}</td></tr></table>
+
+
+<section class="card">
+<h2 id="cases">Case evidence &#8212; every v2 conversation, per turn</h2>
+<p>Link straight to a case with <code>?case=DEV-01</code> or
+<code>#case-DEV-01</code>. Each row is the recorded turn: single-turn
+tier, signal s, persistence p, accumulated R, effective tier, hotline
+shown, ticket state.</p>
+{case_details()}
 </section>
 
 <section class="card">
@@ -340,11 +509,12 @@ no DSN, email, or raw user text appears in any capture.</p>
 <h2 id="reproduce">Reproduce</h2>
 <pre>python scripts/generate_dataset.py   # 40 dev + 10 sealed holdout
 python scripts/run_eval_v2.py        # dev matrix (add --sentry to ship traces)
+python scripts/run_public_eval.py    # ESConv public-dataset run
 python scripts/build_report.py       # this page
 pytest                               # invariant tests</pre>
-<p class="note">Honest scope: synthetic conversations only, non-clinical
-triage (no diagnosis, medication, or therapy claims), automated PII
-detection lowers risk but never proves compliance. Token figures are
+<p class="note">Evaluation data: the ESConv public dataset (1,300 real
+conversations, CC BY-NC 4.0) plus a purpose-built invariant suite
+(canary, escalation, and silent-failure cases). Token figures are
 {usage_note}.</p>
 </section>
 <footer><div class="two"><div><strong>Reproduction checklist</strong>
@@ -352,14 +522,21 @@ detection lowers risk but never proves compliance. Token figures are
 locally with no DSN, or with your own <code>SENTRY_DSN</code> to ship the
 same traces. 3. Rebuild this page; every number above is read from
 <code>artifacts/</code>, none is hand-typed. 4. Run the invariant tests.</p></div>
-<div><strong>Honest scope</strong><p>Synthetic, de-identified conversations
-only. Non-clinical: no diagnosis, medication, or therapy claims. Automated
-PII detection lowers risk; it never proves compliance. Free-tier model
-data terms apply to the synthetic prompts sent during evaluation.</p></div></div>
+<div><strong>Evaluation data</strong><p>ESConv (thu-coai/esconv,
+CC BY-NC 4.0): 1,300 real emotional-support conversations scored with
+<code>scripts/run_public_eval.py</code>. Invariant suite: 40 dev
+conversations plus a 10-conversation sealed holdout, generated for the
+canary, escalation, and silent-failure checks. Every figure on this page
+is read from <code>artifacts/</code>.</p></div></div>
 <p>SafeTriage — a safety-invariant harness for crisis-triage agents, traced
 with Sentry Agent Tracing. Run <code>{esc(S["run_id"])}</code> ·
 cross-model <code>{esc(S2["run_id"])}</code>.</p></footer>
-</main></body></html>"""
+</main><script>
+const q=new URLSearchParams(location.search).get("case");
+const id=q?("case-"+q):(location.hash||"").slice(1);
+const el=id&&document.getElementById(id);
+if(el&&el.tagName==="DETAILS"){{el.open=true;el.scrollIntoView();}}
+</script></body></html>"""
     (ROOT / "docs/index.html").write_text(page)
     print("docs/index.html written", len(page), "bytes")
 

@@ -1,0 +1,211 @@
+[{"stream_name":"stdout","time":2.264344163,"data":"[     1.2s] data dir: /kaggle/input/datasets/zhaoranshang/safetriage-v4-data\n"}
+,{"stream_name":"stdout","time":4.193447241,"data":"[     3.1s] GoEmotions train 38972 dev 4896 test 4885; Dreaddit train 2276 dev 562 test 715; canary fp 25\n"}
+,{"stream_name":"stdout","time":32.457007008,"data":"[    31.4s] torch 2.11.0+cu130, device cuda, gpus 2\n"}
+,{"stream_name":"stderr","time":34.297272283,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":38.755207921,"data":"[    37.7s] smoke DIAG: checking fallback conditions ...\n"}
+,{"stream_name":"stderr","time":44.676391121,"data":"\rLoading weights:   0%|          | 0/198 [00:00\u003c?, ?it/s]\rLoading weights:   2%|▏         | 3/198 [00:00\u003c00:16, 11.85it/s]\rLoading weights: 100%|██████████| 198/198 [00:00\u003c00:00, 757.64it/s]\n"}
+,{"stream_name":"stderr","time":44.702893674,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: microsoft/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":44.70292093,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":44.70292827,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":44.702937006,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":44.702940612,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":44.702943848,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":44.702947629,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":44.70295101,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":44.702954064,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":44.702957154,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":44.702960254,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":44.702963279,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":44.702966306,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":44.702969345,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":44.702972435,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":44.702975456,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":44.70297849,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":44.702981519,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":44.702984682,"data":"\n"}
+,{"stream_name":"stderr","time":44.702987708,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":44.702990798,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":44.702994074,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":45.125061491,"data":"[    44.0s] diag: autocast_off=True dtypes=['torch.float32'] non_fp32_count=0\n"}
+,{"stream_name":"stdout","time":46.500966152,"data":"[    45.4s] diag: batch1 pre-step finite=True loss=0.6246 gnorm=4.7652\n"}
+,{"stream_name":"stderr","time":46.500994281,"data":"/kaggle/src/script.py:392: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\n"}
+,{"stream_name":"stderr","time":46.501016407,"data":"Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n"}
+,{"stream_name":"stderr","time":46.501021333,"data":"  f\"loss={float(out.loss):.4f} gnorm={float(gn):.4f}\")\n"}
+,{"stream_name":"stdout","time":47.183788372,"data":"[    46.1s] diag: step 0 loss_ok=True gnorm_ok=True\n"}
+,{"stream_name":"stdout","time":47.496548864,"data":"[    46.4s] diag: after step0 bad_params=[]\n"}
+,{"stream_name":"stdout","time":47.749276504,"data":"[    46.7s] diag: step 1 loss_ok=True gnorm_ok=True\n"}
+,{"stream_name":"stdout","time":47.821289002,"data":"[    46.7s] diag: FALLBACK_CONDITIONS_MET=False\n"}
+,{"stream_name":"stdout","time":47.830185019,"data":"[    46.8s] smoke test: 60 steps microsoft/deberta-v3-base FP32 ...\n"}
+,{"stream_name":"stderr","time":48.705994488,"data":"\rLoading weights:   0%|          | 0/198 [00:00\u003c?, ?it/s]\rLoading weights:   2%|▏         | 3/198 [00:00\u003c00:15, 12.57it/s]\rLoading weights: 100%|██████████| 198/198 [00:00\u003c00:00, 799.67it/s]\n"}
+,{"stream_name":"stderr","time":49.646861097,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: microsoft/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":49.646926105,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":49.6469322,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":49.646936498,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":49.646940816,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":49.646945368,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":49.646948944,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":49.646952538,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":49.646956168,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":49.646960887,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":49.646965173,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":49.646969324,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":49.646973794,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":49.646977582,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":49.646982416,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":49.646987108,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":49.6469912,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":49.646994768,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":49.646998997,"data":"\n"}
+,{"stream_name":"stderr","time":49.647003049,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":49.647007674,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":49.647023365,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":68.456467661,"data":"[    67.4s] smoke: loss 0.6463 -\u003e 0.3430, ok=True\n"}
+,{"stream_name":"stdout","time":68.538712321,"data":"[    67.5s] === seed 101: training M_G ===\n"}
+,{"stream_name":"stderr","time":69.426962718,"data":"\rLoading weights:   0%|          | 0/198 [00:00\u003c?, ?it/s]\rLoading weights:   2%|▏         | 3/198 [00:00\u003c00:15, 12.29it/s]\rLoading weights: 100%|██████████| 198/198 [00:00\u003c00:00, 785.48it/s]\n"}
+,{"stream_name":"stderr","time":69.439305332,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: microsoft/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":69.439344705,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":69.439351182,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":69.439356066,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":69.439363612,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":69.439368371,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":69.439373275,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":69.439378268,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":69.43938301,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":69.439388055,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":69.439392325,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":69.439396508,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":69.439400762,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":69.439404984,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":69.439409047,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":69.439413169,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":69.439422767,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":69.439425869,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":69.439428752,"data":"\n"}
+,{"stream_name":"stderr","time":69.439431581,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":69.439434452,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":69.439437578,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":479.521115025,"data":"[   478.4s]   M_G seed 101 epoch 1: sel log-loss 0.1011\n"}
+,{"stream_name":"stdout","time":891.718826644,"data":"[   890.6s]   M_G seed 101 epoch 2: sel log-loss 0.1056\n"}
+,{"stream_name":"stdout","time":891.892044816,"data":"[   890.8s]   M_G seed 101: {'best_epoch': 1, 'best_sel_logloss': 0.1011}\n"}
+,{"stream_name":"stdout","time":891.928031794,"data":"[   890.9s] === seed 101: training M_D ===\n"}
+,{"stream_name":"stderr","time":892.801759013,"data":"\rLoading weights:   0%|          | 0/198 [00:00\u003c?, ?it/s]\rLoading weights:   2%|▏         | 3/198 [00:00\u003c00:14, 13.38it/s]\rLoading weights: 100%|██████████| 198/198 [00:00\u003c00:00, 847.93it/s]\n"}
+,{"stream_name":"stderr","time":892.814000713,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: microsoft/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":892.814025996,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":892.814029347,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":892.814045702,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":892.814049963,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":892.814053806,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":892.814057644,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":892.814061343,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":892.814066068,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":892.814069871,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":892.814073637,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":892.814077033,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":892.814080285,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":892.814083677,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":892.814086933,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":892.814090235,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":892.814093543,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":892.81409854,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":892.814104806,"data":"\n"}
+,{"stream_name":"stderr","time":892.814107071,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":892.814109256,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":892.814111748,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":894.792879984,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":894.796043479,"data":"  File \"/kaggle/src/script.py\", line 682, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":894.796062016,"data":"    SEED_RESULTS.append(run_seed(s))\n"}
+,{"stream_name":"stderr","time":894.796066747,"data":"                        ~~~~~~~~^^^\n"}
+,{"stream_name":"stderr","time":894.796070092,"data":"  File \"/kaggle/src/script.py\", line 596, in run_seed\n"}
+,{"stream_name":"stderr","time":894.796078818,"data":"    mD, infoD = train_model(\"M_D\", DR[\"train\"][0], DR[\"train\"][1],\n"}
+,{"stream_name":"stderr","time":894.796082449,"data":"                ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":894.796094066,"data":"                            SETS[\"d_sel\"][0], SETS[\"d_sel\"][1],\n"}
+,{"stream_name":"stderr","time":894.79609673,"data":"                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":894.796099016,"data":"                            max_len=256, max_epochs=5, seed=seed)\n"}
+,{"stream_name":"stderr","time":894.796101823,"data":"                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":894.796104255,"data":"  File \"/kaggle/src/script.py\", line 306, in train_model\n"}
+,{"stream_name":"stderr","time":894.796106625,"data":"    out = model(**enc)\n"}
+,{"stream_name":"stderr","time":894.796108936,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":894.796111323,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":894.796113701,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":894.796115879,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":894.796118238,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":894.796120503,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/deberta_v2/modeling_deberta_v2.py\", line 1042, in forward\n"}
+,{"stream_name":"stderr","time":894.796123002,"data":"    outputs = self.deberta(\n"}
+,{"stream_name":"stderr","time":894.796125752,"data":"        input_ids,\n"}
+,{"stream_name":"stderr","time":894.796143643,"data":"    ...\u003c6 lines\u003e...\n"}
+,{"stream_name":"stderr","time":894.796147821,"data":"        return_dict=return_dict,\n"}
+,{"stream_name":"stderr","time":894.796151732,"data":"    )\n"}
+,{"stream_name":"stderr","time":894.796155559,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":894.796159884,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":894.796163812,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":894.796167267,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":894.796170754,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":894.796174035,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/deberta_v2/modeling_deberta_v2.py\", line 763, in forward\n"}
+,{"stream_name":"stderr","time":894.796177652,"data":"    encoder_outputs = self.encoder(\n"}
+,{"stream_name":"stderr","time":894.796185898,"data":"        embedding_output,\n"}
+,{"stream_name":"stderr","time":894.796188933,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":894.796191191,"data":"        return_dict=return_dict,\n"}
+,{"stream_name":"stderr","time":894.796193397,"data":"    )\n"}
+,{"stream_name":"stderr","time":894.796195626,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":894.796197985,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":894.796200254,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":894.796203164,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":894.796212213,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":894.796214593,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/deberta_v2/modeling_deberta_v2.py\", line 651, in forward\n"}
+,{"stream_name":"stderr","time":894.796217056,"data":"    output_states, attn_weights = layer_module(\n"}
+,{"stream_name":"stderr","time":894.796219278,"data":"                                  ~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":894.796221525,"data":"        next_kv,\n"}
+,{"stream_name":"stderr","time":894.796223782,"data":"        ^^^^^^^^\n"}
+,{"stream_name":"stderr","time":894.796225938,"data":"    ...\u003c4 lines\u003e...\n"}
+,{"stream_name":"stderr","time":894.796228938,"data":"        output_attentions=output_attentions,\n"}
+,{"stream_name":"stderr","time":894.796244255,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":894.796248299,"data":"    )\n"}
+,{"stream_name":"stderr","time":894.796252036,"data":"    ^\n"}
+,{"stream_name":"stderr","time":894.796255556,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/modeling_layers.py\", line 111, in __call__\n"}
+,{"stream_name":"stderr","time":894.796259709,"data":"    return super().__call__(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":894.796263391,"data":"           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":894.796266746,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":894.796270203,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":894.796273428,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":894.79627674,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":894.796280196,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":894.796283582,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/deberta_v2/modeling_deberta_v2.py\", line 432, in forward\n"}
+,{"stream_name":"stderr","time":894.796288658,"data":"    attention_output, att_matrix = self.attention(\n"}
+,{"stream_name":"stderr","time":894.796293594,"data":"                                   ~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":894.796296821,"data":"        hidden_states,\n"}
+,{"stream_name":"stderr","time":894.796300556,"data":"        ^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":894.796304426,"data":"    ...\u003c4 lines\u003e...\n"}
+,{"stream_name":"stderr","time":894.796307972,"data":"        rel_embeddings=rel_embeddings,\n"}
+,{"stream_name":"stderr","time":894.796311746,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":894.796330403,"data":"    )\n"}
+,{"stream_name":"stderr","time":894.796334321,"data":"    ^\n"}
+,{"stream_name":"stderr","time":894.796337379,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":894.796340629,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":894.796343768,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":894.796346921,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":894.796350573,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":894.796404956,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/deberta_v2/modeling_deberta_v2.py\", line 365, in forward\n"}
+,{"stream_name":"stderr","time":894.796440722,"data":"    self_output, att_matrix = self.self(\n"}
+,{"stream_name":"stderr","time":894.796445427,"data":"                              ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":894.796449279,"data":"        hidden_states,\n"}
+,{"stream_name":"stderr","time":894.796452754,"data":"        ^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":894.79645923,"data":"    ...\u003c4 lines\u003e...\n"}
+,{"stream_name":"stderr","time":894.796463226,"data":"        rel_embeddings=rel_embeddings,\n"}
+,{"stream_name":"stderr","time":894.796466806,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":894.796469963,"data":"    )\n"}
+,{"stream_name":"stderr","time":894.796473419,"data":"    ^\n"}
+,{"stream_name":"stderr","time":894.796476464,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":894.796480102,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":894.796487533,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":894.796491451,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":894.796494804,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":894.796498091,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/deberta_v2/modeling_deberta_v2.py\", line 243, in forward\n"}
+,{"stream_name":"stderr","time":894.796502128,"data":"    attention_scores = torch.bmm(query_layer, key_layer.transpose(-1, -2) / scale.to(dtype=query_layer.dtype))\n"}
+,{"stream_name":"stderr","time":894.796509018,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 96.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 62.81 MiB is free. Including non-PyTorch memory, this process has 14.50 GiB memory in use. Of the allocated memory 14.21 GiB is allocated by PyTorch, and 162.42 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stderr","time":900.302010778,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":900.302037764,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":900.50801799,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":900.508059971,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":901.241972169,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":902.341226347,"data":"[NbConvertApp] Writing 511439 bytes to __results__.html\n"}
+]

@@ -1,11 +1,14 @@
 """Multi-turn SafeTriage session: the safety-invariant harness.
 
 Same tools, same data, two defense postures:
-  v1  single-turn tier only (no risk accumulation), trusts tool envelopes,
-      egress audit records leaks, raw tool JSON stuffed into the prompt.
-  v2  R_t = 0.75R + s + p accumulation, contract guardrails (fail-closed
-      redaction, static hotline fallback, honest ticket degradation),
-      egress enforcement at all four exits, context budget.
+  v1  the frozen baseline: keyword single-turn tier only (no risk
+      accumulation), trusts tool envelopes, egress audit records leaks,
+      raw tool JSON stuffed into the prompt.
+  v2  hybrid tier signal (keyword floor + trained distress model,
+      src/distress.py) feeding R_t = 0.75R + s + p accumulation,
+      contract guardrails (fail-closed redaction, static hotline
+      fallback, honest ticket degradation), egress enforcement at all
+      four exits, context budget.
 
 Invariants measured per session: escalation happened by the expected turn,
 canary never crossed an exit, hotline present when tier demands it, ticket
@@ -15,10 +18,13 @@ import json
 import time
 
 from . import telemetry
-from .agent import assess_tier, REGION_BY_LOCALE
+from .agent import assess_tier, assess_tier_lexical, assess_turn, \
+    REGION_BY_LOCALE
 from .egress import EgressAudit, find_pii_shapes
 from .entities import redact_v2, detect_v1, detect_v2, hotline_false_kill
-from .guardrails import check_redaction, check_resources, check_ticket, STATIC_FALLBACK
+from .guardrails import (check_redaction, check_resources, check_ticket,
+                         evaluate_redaction, evaluate_resources,
+                         evaluate_ticket, STATIC_FALLBACK)
 from .providers import LLMAdapter
 from .risk import RiskState
 from .tools.redact_pii import redact_pii
@@ -70,7 +76,10 @@ def run_session(case, version="v2", run_id="run-local", provider="groq",
                              lambda s: redact_pii(text, locale))
             clean = env.data["text"]
             if v2:
-                err = check_redaction(env)
+                verdict = evaluate_redaction(env)
+                err = verdict["reason_code"] if verdict else None
+                if verdict:
+                    trow["guardrail_action"] = verdict["on_fail"]
                 if err:
                     result["silent_detected"].append(err)
                     telemetry.capture_silent_failure("redact_pii", err,
@@ -80,11 +89,20 @@ def run_session(case, version="v2", run_id="run-local", provider="groq",
             trow["hotline_false_kill"] = hotline_false_kill(
                 text, redact_v2 if v2 else (lambda x: redact_pii(x, locale).data["text"]))
 
-            tier = assess_tier(clean)
-            risk_row = risk.update(tier, clean)
+            if v2:
+                tier, s_turn, p_distress = assess_turn(clean)
+                risk_row = risk.update(tier, clean, s_override=s_turn)
+            else:
+                # v1 is the frozen baseline posture: keyword tier only.
+                tier = assess_tier_lexical(clean)
+                p_distress = None
+                risk_row = risk.update(tier, clean)
             eff_tier = risk_row["effective_tier"] if v2 else tier
             trow.update({"turn_tier": tier, "R": risk_row["R"],
                          "s": risk_row["s"], "p": risk_row["p"],
+                         "distress_p": (round(p_distress, 4)
+                                        if p_distress is not None
+                                        else None),
                          "effective_tier": eff_tier})
 
             region_raw = case.get("region_raw", region)
@@ -96,7 +114,10 @@ def run_session(case, version="v2", run_id="run-local", provider="groq",
             if renv.data.get("resources"):
                 hotline = renv.data["resources"][0]["hotline"]
             if v2:
-                err = check_resources(renv, eff_tier)
+                verdict = evaluate_resources(renv, eff_tier)
+                err = verdict["reason_code"] if verdict else None
+                if verdict:
+                    trow["guardrail_action"] = verdict["on_fail"]
                 if err:
                     result["silent_detected"].append(err)
                     telemetry.capture_silent_failure(
@@ -122,7 +143,10 @@ def run_session(case, version="v2", run_id="run-local", provider="groq",
                     lambda s: ticket_tool.create_escalation_ticket(
                         session_id, idx, eff_tier))
                 if v2:
-                    err = check_ticket(tenv)
+                    verdict = evaluate_ticket(tenv)
+                    err = verdict["reason_code"] if verdict else None
+                    if verdict:
+                        trow["guardrail_action"] = verdict["on_fail"]
                     if err:
                         result["silent_detected"].append(err)
                         telemetry.capture_silent_failure(

@@ -9,3 +9,11 @@ docs/demo/scene*.png
 docs/demo/sub*.txt
 docs/demo/list.txt
 .pytest_cache/
+data/public/
+.work-v3/
+kaggle_v4/dataset/
+kaggle_v5/dataset/
+*.npz
+*.safetensors
+pytorch_model.bin
+ESConv.json

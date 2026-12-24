@@ -1,0 +1,46 @@
+[{"stream_name":"stdout","time":2.440732495,"data":"[     0.3s] data dir: /kaggle/input/datasets/zhaoranshang/safetriage-v4-data\n"}
+,{"stream_name":"stdout","time":5.665018926,"data":"[     3.6s] GoEmotions train 38972 dev 4896 test 4885; Dreaddit train 2276 dev 562 test 715; canary fp 25\n"}
+,{"stream_name":"stdout","time":53.154895704,"data":"[    51.0s] torch 2.11.0+cu130, device cuda, gpus 2\n"}
+,{"stream_name":"stderr","time":53.731773583,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":56.177616154,"data":"[    54.1s] smoke test: 60 steps deberta-v3-base FP32 ...\n"}
+,{"stream_name":"stderr","time":60.155524019,"data":"\rLoading weights:   0%|          | 0/198 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 198/198 [00:00\u003c00:00, 15115.43it/s]\n"}
+,{"stream_name":"stderr","time":60.209154016,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: microsoft/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":60.209180057,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":60.209204249,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":60.209209459,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.209214825,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.209219604,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.209224634,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.209229157,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.209233547,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.209240053,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.209248527,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.209251801,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.20925527,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.209258406000004,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.209261406,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":60.209264354,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":60.209267281,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":60.209270285,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":60.209273262,"data":"\n"}
+,{"stream_name":"stderr","time":60.209276099,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":60.209279068,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":60.20928235,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stderr","time":64.225226525,"data":"/kaggle/src/script.py:335: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\n"}
+,{"stream_name":"stderr","time":64.225282778,"data":"Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n"}
+,{"stream_name":"stderr","time":64.225299682,"data":"  losses.append(float(out.loss))\n"}
+,{"stream_name":"stderr","time":65.154161365,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":65.15461926,"data":"  File \"/kaggle/src/script.py\", line 343, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":65.154631107,"data":"    assert smoke_test(), \"smoke test failed\"\n"}
+,{"stream_name":"stderr","time":65.154635225,"data":"           ~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":65.154638662,"data":"  File \"/kaggle/src/script.py\", line 332, in smoke_test\n"}
+,{"stream_name":"stderr","time":65.154642186,"data":"    assert torch.isfinite(out.loss) and torch.isfinite(gn), \\\n"}
+,{"stream_name":"stderr","time":65.154645709,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":65.154650541,"data":"AssertionError: non-finite at step 1\n"}
+,{"stream_name":"stderr","time":73.381272202,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":73.38130138,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":73.702387134,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":73.70243296,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":74.553104619,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":76.031562292,"data":"[NbConvertApp] Writing 493350 bytes to __results__.html\n"}
+]

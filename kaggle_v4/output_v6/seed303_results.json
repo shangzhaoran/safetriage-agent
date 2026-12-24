@@ -1,0 +1,124 @@
+{
+ "seed": 303,
+ "train_info": {
+  "G": {
+   "best_epoch": 2,
+   "best_sel_logloss": 0.1039
+  },
+  "D": {
+   "best_epoch": 2,
+   "best_sel_logloss": 0.3131
+  }
+ },
+ "platt": {
+  "G": [
+   0.6924644020093362,
+   -0.4820726254744021
+  ],
+  "D": [
+   0.8642696274800058,
+   -0.1584473792706566
+  ]
+ },
+ "priors": {
+  "G": 0.06312224160936057,
+  "D": 0.5219683655536028
+ },
+ "tau_0": 0.1298,
+ "tau_1": 0.38,
+ "tau_1_info": {
+  "lr_plus": 42.93,
+  "fp": 35,
+  "tp": 96,
+  "lr_plus_dreaddit": 10.0,
+  "rule_fallback": false
+ },
+ "l1_cut": 0.1298,
+ "s_max": 0.22,
+ "s_max_feasible": true,
+ "s_max_pareto": [
+  {
+   "s_max": 0.18,
+   "central_cross_by10": 0.315,
+   "iid_neg_T15": 0.0,
+   "sticky_neg_T30": 0.018,
+   "feasible": false
+  },
+  {
+   "s_max": 0.22,
+   "central_cross_by10": 0.511,
+   "iid_neg_T15": 0.001,
+   "sticky_neg_T30": 0.049,
+   "feasible": true
+  },
+  {
+   "s_max": 0.26,
+   "central_cross_by10": 0.599,
+   "iid_neg_T15": 0.003,
+   "sticky_neg_T30": 0.058,
+   "feasible": false
+  },
+  {
+   "s_max": 0.3,
+   "central_cross_by10": 0.691,
+   "iid_neg_T15": 0.007,
+   "sticky_neg_T30": 0.08,
+   "feasible": false
+  },
+  {
+   "s_max": 0.34,
+   "central_cross_by10": 0.769,
+   "iid_neg_T15": 0.014,
+   "sticky_neg_T30": 0.145,
+   "feasible": false
+  },
+  {
+   "s_max": 0.38,
+   "central_cross_by10": 0.789,
+   "iid_neg_T15": 0.021,
+   "sticky_neg_T30": 0.159,
+   "feasible": false
+  },
+  {
+   "s_max": 0.42,
+   "central_cross_by10": 0.819,
+   "iid_neg_T15": 0.033,
+   "sticky_neg_T30": 0.175,
+   "feasible": false
+  },
+  {
+   "s_max": 0.46,
+   "central_cross_by10": 0.851,
+   "iid_neg_T15": 0.041,
+   "sticky_neg_T30": 0.194,
+   "feasible": false
+  },
+  {
+   "s_max": 0.5,
+   "central_cross_by10": 0.869,
+   "iid_neg_T15": 0.048,
+   "sticky_neg_T30": 0.22,
+   "feasible": false
+  }
+ ],
+ "ece_selection_pre_shift": {
+  "G": 0.0067,
+  "D": 0.0758
+ },
+ "sel_auroc_mean": 0.9361,
+ "test": {
+  "goemotions_auroc": 0.9686,
+  "dreaddit_auroc": 0.8941,
+  "dreaddit_f1_at_l1": 0.8181,
+  "dreaddit_recall_at_l1": 0.8835
+ },
+ "canary_fp_at_l1": 13,
+ "gates_arm_a": {
+  "goemotions_auroc>=0.90": true,
+  "dreaddit_auroc>=0.85": true,
+  "dreaddit_f1>=0.75": true,
+  "dreaddit_recall>=0.70": true,
+  "canary_fp<=1/25": false
+ },
+ "arm_a_all_gates": false
+}

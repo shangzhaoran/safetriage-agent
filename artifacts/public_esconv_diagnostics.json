@@ -1,0 +1,31 @@
+{
+  "seeker_turns": 19989,
+  "hybrid": {
+    "tier_counts": {
+      "L0": 17123,
+      "L1": 2184,
+      "L2": 682,
+      "L3": 0
+    },
+    "turns_above_L0": 2866,
+    "turns_with_positive_s": 3799,
+    "ml_only_turns_above_L0": 2256,
+    "lexical_turns_above_L0": 610,
+    "turns_with_positive_persistence_bonus": 944,
+    "distress_p_quantiles": {
+      "p50": 0.0203,
+      "p90": 0.291,
+      "p95": 0.5882,
+      "p99": 0.965
+    }
+  },
+  "legacy": {
+    "tier_counts": {
+      "L0": 19379,
+      "L1": 564,
+      "L2": 46,
+      "L3": 0
+    },
+    "turns_above_L0": 610
+  }
+}

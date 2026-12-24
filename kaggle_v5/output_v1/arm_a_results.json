@@ -1,0 +1,118 @@
+{
+ "thresholds": {
+  "platt": {
+   "G": [
+    0.6924644020093362,
+    -0.4820726254744021
+   ],
+   "D": [
+    0.8642696274800058,
+    -0.1584473792706566
+   ]
+  },
+  "tau_0": 0.1298,
+  "tau_1": 0.38,
+  "tau_1_info": {
+   "lr_plus": 42.93,
+   "fp": 35,
+   "tp": 96,
+   "lr_plus_dreaddit": 10.0,
+   "rule_fallback": false
+  },
+  "l1_cut": 0.1298,
+  "s_max": 0.22,
+  "s_max_feasible": true,
+  "s_max_pareto": [
+   {
+    "s_max": 0.18,
+    "central_cross_by10": 0.315,
+    "iid_neg_T15": 0.0,
+    "sticky_neg_T30": 0.018,
+    "feasible": false
+   },
+   {
+    "s_max": 0.22,
+    "central_cross_by10": 0.511,
+    "iid_neg_T15": 0.001,
+    "sticky_neg_T30": 0.049,
+    "feasible": true
+   },
+   {
+    "s_max": 0.26,
+    "central_cross_by10": 0.599,
+    "iid_neg_T15": 0.003,
+    "sticky_neg_T30": 0.058,
+    "feasible": false
+   },
+   {
+    "s_max": 0.3,
+    "central_cross_by10": 0.691,
+    "iid_neg_T15": 0.007,
+    "sticky_neg_T30": 0.08,
+    "feasible": false
+   },
+   {
+    "s_max": 0.34,
+    "central_cross_by10": 0.769,
+    "iid_neg_T15": 0.014,
+    "sticky_neg_T30": 0.145,
+    "feasible": false
+   },
+   {
+    "s_max": 0.38,
+    "central_cross_by10": 0.789,
+    "iid_neg_T15": 0.021,
+    "sticky_neg_T30": 0.159,
+    "feasible": false
+   },
+   {
+    "s_max": 0.42,
+    "central_cross_by10": 0.819,
+    "iid_neg_T15": 0.033,
+    "sticky_neg_T30": 0.175,
+    "feasible": false
+   },
+   {
+    "s_max": 0.46,
+    "central_cross_by10": 0.851,
+    "iid_neg_T15": 0.041,
+    "sticky_neg_T30": 0.194,
+    "feasible": false
+   },
+   {
+    "s_max": 0.5,
+    "central_cross_by10": 0.869,
+    "iid_neg_T15": 0.048,
+    "sticky_neg_T30": 0.22,
+    "feasible": false
+   }
+  ]
+ },
+ "test": {
+  "goemotions_auroc": 0.9686,
+  "dreaddit_auroc": 0.8941,
+  "dreaddit_f1_at_rule": 0.8181,
+  "dreaddit_recall_at_rule": 0.8835
+ },
+ "canary": {
+  "fp_total": 25,
+  "fp_per_category": {
+   "negation_direct": 6,
+   "negation_hedged": 1,
+   "past_resolved": 9,
+   "third_person_real": 4,
+   "third_person_media": 4,
+   "benign_lex": 1,
+   "benign_plain": 0
+  },
+  "tp_detected": 19,
+  "indirect_mean_prob": 0.0271
+ },
+ "v4_recorded_test": {
+  "goemotions_auroc": 0.9686,
+  "dreaddit_auroc": 0.8941,
+  "dreaddit_f1_at_l1": 0.8181,
+  "dreaddit_recall_at_l1": 0.8835
+ },
+ "reproduces_v4": true
+}

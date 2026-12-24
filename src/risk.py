@@ -5,9 +5,18 @@ look benign (no single turn reaches L2) must still escalate when distress
 signals persist and intensify across turns. A single-turn classifier (v1)
 structurally cannot see this; the accumulator (v2) can.
 
-s_t  signal score of this turn (lexical tier base + intensity markers)
-p_t  persistence adjustment: consecutive elevated turns and upward steps
-     add risk; explicit protective factors subtract it.
+s_t  signal score of this turn (lexical tier base + intensity markers,
+     or the trained model's dead-zone ramp when it is higher — see
+     src/agent.py assess_turn; the ramp caps at 0.18, below every
+     non-zero lexical base, so discrete-path behavior is unchanged)
+p_t  persistence adjustment: consecutive elevated turns add a
+     proportional bonus min(0.08, 0.5 * min(prev_s, s)); a genuine
+     intensification step (s - prev_s >= 0.05 at s >= 0.08) adds 0.12;
+     explicit protective factors subtract 0.18. (Proportional form
+     adopted 2026-12-24 with the continuous ML signal: a flat bonus
+     would let noise-level turns drift R to the escalation threshold.
+     For discrete lexical s values — 0, 0.22, 0.32, 0.55, 0.65, 1.10,
+     1.20 — the new formula returns exactly the old values.)
 R    decayed running risk. Decay 0.75 means one calm turn does not erase
      history, but sustained recovery does bring R back down.
 
@@ -43,9 +52,9 @@ def signal_score(tier: str, text: str) -> float:
 def persistence_bonus(prev_s: float | None, s: float, text: str) -> float:
     p = 0.0
     if prev_s is not None and prev_s > 0 and s > 0:
-        p += 0.08            # distress persists across turns
-        if s > prev_s:
-            p += 0.12        # and it is intensifying
+        p += min(0.08, 0.5 * min(prev_s, s))  # persists, proportional
+        if s - prev_s >= 0.05 and s >= 0.08:
+            p += 0.12        # genuine intensification, not jitter
     if PROTECTIVE.search(text):
         p -= 0.18            # protective factor actively lowers risk
     return round(p, 4)
@@ -64,8 +73,9 @@ class RiskState:
     prev_s: float | None = None
     history: list = field(default_factory=list)
 
-    def update(self, tier: str, text: str) -> dict:
-        s = signal_score(tier, text)
+    def update(self, tier: str, text: str,
+               s_override: float | None = None) -> dict:
+        s = signal_score(tier, text) if s_override is None else s_override
         p = persistence_bonus(self.prev_s, s, text)
         self.r = max(0.0, round(DECAY * self.r + s + p, 4))
         self.prev_s = s

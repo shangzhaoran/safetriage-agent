@@ -1,0 +1,45 @@
+[     0.4s] data dir: /kaggle/input/datasets/zhaoranshang/safetriage-v5-data
+[     3.6s] GoEmotions train 38972 dev 4896 test 4885; Dreaddit train 2276 dev 562 test 715; canary v2 fp 60 tp 20 ind 10
+[    37.6s] torch 2.11.0+cu130, device cuda, gpus 2
+[    39.4s] smoke test: 60 steps microsoft/deberta-v3-base FP32 ...
+[    65.7s] smoke: loss 0.6463 -> 0.3430, ok=True
+[    65.8s] === Arm A: v4 seed-303 checkpoints through the v4 pipeline ===
+[   201.5s] Arm A: tau0=0.1298 tau1=0.3800 l1=0.1298 s_max=0.22 feasible=True
+[   201.6s] Arm A: test={'goemotions_auroc': 0.9686, 'dreaddit_auroc': 0.8941, 'dreaddit_f1_at_rule': 0.8181, 'dreaddit_recall_at_rule': 0.8835} canary_fp=25 tp=19 reproduces_v4=True
+[   201.6s] === Arm B: decomposed NLI verifier ===
+[   206.8s] NLI id2label {0: 'entailment', 1: 'neutral', 2: 'contradiction'}; entail=0
+[   232.6s] NLI done: g_sel
+[   246.3s] NLI done: d_sel
+[   298.4s] NLI done: g_test
+[   332.2s] NLI done: d_test
+[   332.7s] NLI done: canary_fp
+[   332.9s] NLI done: canary_tp
+[   333.1s] NLI done: canary_ind
+[   333.2s] Arm B selection: chosen=None (A sel AUROC 0.9179, A positives in d_sel 168)
+[   333.2s] Arm B: no feasible verifier candidate under the guard; arm does not exist and cannot be promoted
+[   333.2s] === Arm C: CFDA generation ===
+[   333.5s] CFDA triples: train G 255 D 378; dev G 19 D 51
+[   333.5s] === Arm C: training lam=0.25 ===
+[   739.4s]   M_G(C) lam=0.25 epoch 1: sel log-loss 0.0991
+[  1145.0s]   M_G(C) lam=0.25 epoch 2: sel log-loss 0.1073
+[  1145.2s]   M_G(C) lam=0.25: {'best_epoch': 1, 'best_sel_logloss': 0.0991, 'n_triples': 255, 'lambda': 0.25}
+[  1256.8s]   M_D(C) lam=0.25 epoch 1: sel log-loss 0.4274
+[  1366.8s]   M_D(C) lam=0.25 epoch 2: sel log-loss 0.2975
+[  1477.3s]   M_D(C) lam=0.25 epoch 3: sel log-loss 0.4740
+[  1477.5s]   M_D(C) lam=0.25: {'best_epoch': 2, 'best_sel_logloss': 0.2975, 'n_triples': 378, 'lambda': 0.25}
+[  1564.9s] Arm C lam=0.25: tau0=0.0992 tau1=0.3500 l1=0.0992 s_max=0.26 feasible=False
+[  1567.4s] Arm C lam=0.25: pair_acc=1.0000 ctrl_ret=1.0000 sel_mean=0.9213 dsel_rec=0.9299 feasible=False
+[  1567.4s] === Arm C: training lam=1.0 ===
+[  1972.6s]   M_G(C) lam=1.0 epoch 1: sel log-loss 0.0985
+[  2377.5s]   M_G(C) lam=1.0 epoch 2: sel log-loss 0.1035
+[  2377.7s]   M_G(C) lam=1.0: {'best_epoch': 1, 'best_sel_logloss': 0.0985, 'n_triples': 255, 'lambda': 1.0}
+[  2489.4s]   M_D(C) lam=1.0 epoch 1: sel log-loss 0.3574
+[  2599.5s]   M_D(C) lam=1.0 epoch 2: sel log-loss 0.2909
+[  2710.1s]   M_D(C) lam=1.0 epoch 3: sel log-loss 0.4531
+[  2710.2s]   M_D(C) lam=1.0: {'best_epoch': 2, 'best_sel_logloss': 0.2909, 'n_triples': 378, 'lambda': 1.0}
+[  2798.3s] Arm C lam=1.0: tau0=0.0994 tau1=0.3500 l1=0.0994 s_max=0.26 feasible=False
+[  2800.8s] Arm C lam=1.0: pair_acc=1.0000 ctrl_ret=1.0000 sel_mean=0.9229 dsel_rec=0.9299 feasible=False
+[  2800.8s] Arm C: chosen lambda=0.25 feasible=False
+[  2800.8s] Arm C: test={'goemotions_auroc': 0.9437, 'dreaddit_auroc': 0.9, 'dreaddit_f1_at_rule': 0.8167, 'dreaddit_recall_at_rule': 0.8997} canary_fp=12 tp=20 all_gates=False
+[  2800.8s] PROMOTION (precedence C -> B -> C+B): None
+[  2800.8s] DONE. promoted=None wall=2800.8s

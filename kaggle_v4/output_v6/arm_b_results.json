@@ -1,0 +1,26 @@
+{
+ "chosen": {
+  "rule": "contra_veto",
+  "param": 0.5,
+  "sel_recall": 0.8917,
+  "sel_f1": 0.8615,
+  "sel_precision": 0.8333,
+  "sel_auroc": 0.9179,
+  "guard_pass": true
+ },
+ "gates": {
+  "goemotions_auroc>=0.90": true,
+  "dreaddit_auroc>=0.85": true,
+  "dreaddit_f1>=0.75": true,
+  "dreaddit_recall>=0.70 (floor)": true,
+  "canary_fp<=1/25": false
+ },
+ "all_gates": false,
+ "test": {
+  "goemotions_auroc": 0.9664,
+  "dreaddit_auroc": 0.8941,
+  "dreaddit_f1_at_rule": 0.8181,
+  "dreaddit_recall_at_rule": 0.8835,
+  "canary_fp": 13
+ }
+}

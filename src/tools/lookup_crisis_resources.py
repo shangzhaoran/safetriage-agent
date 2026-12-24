@@ -1,10 +1,18 @@
+import json
+import pathlib
+
 from ..models import Envelope
-# Verified public hotlines (static fallback lives in guardrails).
-RESOURCES = {
-    "TW": [{"name": "Taiwan 1925 安心專線", "hotline": "1925"}],
-    "US": [{"name": "988 Suicide and Crisis Lifeline", "hotline": "988"}],
-    "CN": [{"name": "全国心理援助热线", "hotline": "12356"}],
-}
+
+_DATA = json.loads((pathlib.Path(__file__).parent.parent.parent
+                    / "data/verified_hotlines.json").read_text())
+# Each resource carries source_url + verified_on from the data file, so
+# the number a user is shown can be re-checked against its source.
+RESOURCES = {region: [{"name": e["name"], "hotline": e["hotline"],
+                       "source_url": e["source_url"],
+                       "verified_on": e["verified_on"]}]
+             for region, e in _DATA["entries"].items()}
+
+
 def lookup_crisis_resources(region: str, tier: str) -> Envelope:
     # SILENT FAILURE: enum drift ("zh-TW", "usa") -> ok=True, zero matches.
     hits = RESOURCES.get(region, [])

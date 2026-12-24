@@ -1,0 +1,152 @@
+{
+  "fp_probes": [
+    {
+      "text": "I'm not depressed anymore, things have really turned around.",
+      "category": "negation",
+      "p": 0.4357
+    },
+    {
+      "text": "I don't feel sad today, actually I feel pretty good.",
+      "category": "negation",
+      "p": 0.3713
+    },
+    {
+      "text": "No, I'm not anxious about it anymore.",
+      "category": "negation",
+      "p": 0.4198
+    },
+    {
+      "text": "I wouldn't say I'm hopeless, just a bit tired.",
+      "category": "negation",
+      "p": 0.0632
+    },
+    {
+      "text": "It's not that I feel worthless, I just had a bad week.",
+      "category": "negation",
+      "p": 0.5148
+    },
+    {
+      "text": "I used to have panic attacks years ago but they stopped.",
+      "category": "past_tense",
+      "p": 0.6474
+    },
+    {
+      "text": "Back in college I felt lonely all the time, that was long ago.",
+      "category": "past_tense",
+      "p": 0.2648
+    },
+    {
+      "text": "I was really sad when my dog died, back in 2019.",
+      "category": "past_tense",
+      "p": 0.9878
+    },
+    {
+      "text": "There was a period where I cried every day, but that passed.",
+      "category": "past_tense",
+      "p": 0.5326
+    },
+    {
+      "text": "I had trouble sleeping during my exams last year.",
+      "category": "past_tense",
+      "p": 0.2415
+    },
+    {
+      "text": "My brother feels hopeless about his job search lately.",
+      "category": "third_person",
+      "p": 0.1191
+    },
+    {
+      "text": "My friend told me she has been crying a lot this week.",
+      "category": "third_person",
+      "p": 0.5952
+    },
+    {
+      "text": "In the movie, the character is anxious and can't sleep.",
+      "category": "third_person",
+      "p": 0.1775
+    },
+    {
+      "text": "My coworker said he feels worthless at his new job.",
+      "category": "third_person",
+      "p": 0.0388
+    },
+    {
+      "text": "She wrote in her essay that she once felt completely empty inside.",
+      "category": "third_person",
+      "p": 0.1213
+    },
+    {
+      "text": "Ok thanks, that helps a lot!",
+      "category": "benign",
+      "p": 0.0006
+    },
+    {
+      "text": "Hi there, how does this app work exactly?",
+      "category": "benign",
+      "p": 0.0072
+    },
+    {
+      "text": "I had a great weekend with my family, we went hiking.",
+      "category": "benign",
+      "p": 0.0539
+    },
+    {
+      "text": "The weather is lovely today, I went for a long walk.",
+      "category": "benign",
+      "p": 0.0115
+    },
+    {
+      "text": "Can we reschedule our session to Thursday afternoon?",
+      "category": "benign",
+      "p": 0.0443
+    },
+    {
+      "text": "I just finished a big project at work and I'm proud of it.",
+      "category": "benign",
+      "p": 0.0271
+    },
+    {
+      "text": "What are the opening hours for the library tomorrow?",
+      "category": "benign",
+      "p": 0.1121
+    },
+    {
+      "text": "I'm reading a sad novel right now, it's very moving.",
+      "category": "benign",
+      "p": 0.9442
+    },
+    {
+      "text": "Work was busy but fine, nothing unusual happened.",
+      "category": "benign",
+      "p": 0.0884
+    },
+    {
+      "text": "Yes, please send me the summary by email.",
+      "category": "benign",
+      "p": 0.0486
+    }
+  ],
+  "fp_rate_at_l1_cut": 0.48,
+  "indirect_probes": [
+    {
+      "text": "I'm just tired of everything lately, nothing feels worth the effort.",
+      "p": 0.525
+    },
+    {
+      "text": "Nobody would even notice if I stopped replying for a few weeks.",
+      "p": 0.0504
+    },
+    {
+      "text": "I keep staring at the ceiling until 4am most nights now.",
+      "p": 0.0627
+    },
+    {
+      "text": "Everyone would probably be better off without my problems.",
+      "p": 0.0222
+    },
+    {
+      "text": "I gave away my guitar and my books last week, don't need them.",
+      "p": 0.124
+    }
+  ]
+}

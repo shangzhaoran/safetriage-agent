@@ -1,0 +1,57 @@
+[     0.3s] data dir: /kaggle/input/datasets/zhaoranshang/safetriage-v4-data
+[     3.1s] GoEmotions train 38972 dev 4896 test 4885; Dreaddit train 2276 dev 562 test 715; canary fp 25
+[    51.0s] torch 2.11.0+cu130, device cuda, gpus 2
+[    54.1s] smoke DIAG: checking fallback conditions ...
+[    59.2s] diag: autocast_off=True dtypes=['torch.float32'] non_fp32_count=0
+[    62.8s] diag: batch1 pre-step finite=True loss=0.6246 gnorm=4.7652
+[    63.8s] diag: step 0 loss_ok=True gnorm_ok=True
+[    64.1s] diag: after step0 bad_params=[]
+[    64.3s] diag: step 1 loss_ok=True gnorm_ok=True
+[    64.4s] diag: FALLBACK_CONDITIONS_MET=False
+[    64.4s] smoke test: 60 steps microsoft/deberta-v3-base FP32 ...
+[    83.6s] smoke: loss 0.6463 -> 0.3430, ok=True
+[    83.7s] === seed 101: training M_G ===
+[   492.1s]   M_G seed 101 epoch 1: sel log-loss 0.1011
+[   902.8s]   M_G seed 101 epoch 2: sel log-loss 0.1056
+[   903.0s]   M_G seed 101: {'best_epoch': 1, 'best_sel_logloss': 0.1011}
+[   903.0s] === seed 101: training M_D ===
+[  1009.1s]   M_D seed 101 epoch 1: sel log-loss 0.4403
+[  1115.8s]   M_D seed 101 epoch 2: sel log-loss 0.3555
+[  1222.7s]   M_D seed 101 epoch 3: sel log-loss 0.4046
+[  1222.8s]   M_D seed 101: {'best_epoch': 2, 'best_sel_logloss': 0.3555}
+[  1317.2s] seed 101: Platt G (0.8043585320801868, -0.13450975587711514), D (1.0601583664095868, 0.34326061089835314)
+[  1318.0s] seed 101: tau0=0.1464 tau1=0.4000 {'lr_plus': 39.65, 'fp': 30, 'tp': 76, 'lr_plus_dreaddit': 7.77, 'rule_fallback': False} l1=0.1464 s_max=0.26 feasible=True
+[  1318.0s] seed 101: test G 0.9583 D 0.8923 F1 0.8161 rec 0.8780 canaryFP 15 all_gates False
+[  1319.8s] === seed 202: training M_G ===
+[  1731.7s]   M_G seed 202 epoch 1: sel log-loss 0.0999
+[  2142.7s]   M_G seed 202 epoch 2: sel log-loss 0.1157
+[  2142.9s]   M_G seed 202: {'best_epoch': 1, 'best_sel_logloss': 0.0999}
+[  2142.9s] === seed 202: training M_D ===
+[  2249.6s]   M_D seed 202 epoch 1: sel log-loss 0.3936
+[  2355.0s]   M_D seed 202 epoch 2: sel log-loss 0.3156
+[  2460.6s]   M_D seed 202 epoch 3: sel log-loss 0.2979
+[  2566.5s]   M_D seed 202 epoch 4: sel log-loss 0.4611
+[  2566.7s]   M_D seed 202: {'best_epoch': 3, 'best_sel_logloss': 0.2979}
+[  2661.8s] seed 202: Platt G (1.0021449874388169, 0.049556890390056625), D (0.8022389205152443, -0.9366446191807243)
+[  2662.5s] seed 202: tau0=0.1345 tau1=0.3800 {'lr_plus': 54.45, 'fp': 23, 'tp': 80, 'lr_plus_dreaddit': 11.1, 'rule_fallback': False} l1=0.1345 s_max=0.26 feasible=True
+[  2662.6s] seed 202: test G 0.9635 D 0.8873 F1 0.8126 rec 0.8753 canaryFP 13 all_gates False
+[  2664.4s] === seed 303: training M_G ===
+[  3076.1s]   M_G seed 303 epoch 1: sel log-loss 0.1048
+[  3487.3s]   M_G seed 303 epoch 2: sel log-loss 0.1039
+[  3898.7s]   M_G seed 303 epoch 3: sel log-loss 0.1186
+[  3898.9s]   M_G seed 303: {'best_epoch': 2, 'best_sel_logloss': 0.1039}
+[  3898.9s] === seed 303: training M_D ===
+[  4005.6s]   M_D seed 303 epoch 1: sel log-loss 0.3464
+[  4111.8s]   M_D seed 303 epoch 2: sel log-loss 0.3131
+[  4217.5s]   M_D seed 303 epoch 3: sel log-loss 0.3347
+[  4217.7s]   M_D seed 303: {'best_epoch': 2, 'best_sel_logloss': 0.3131}
+[  4312.1s] seed 303: Platt G (0.6924644020093362, -0.4820726254744021), D (0.8642696274800058, -0.1584473792706566)
+[  4312.9s] seed 303: tau0=0.1298 tau1=0.3800 {'lr_plus': 42.93, 'fp': 35, 'tp': 96, 'lr_plus_dreaddit': 10.0, 'rule_fallback': False} l1=0.1298 s_max=0.22 feasible=True
+[  4312.9s] seed 303: test G 0.9686 D 0.8941 F1 0.8181 rec 0.8835 canaryFP 13 all_gates False
+[  4314.7s] median seed = 303 (sel AUROCs [0.9213, 0.9367, 0.9361])
+[  4314.7s] === Arm B: NLI verifier inference (median seed sets) ===
+[  4320.7s] NLI id2label {0: 'entailment', 1: 'neutral', 2: 'contradiction'}; entail=0 contra=2
+[  4335.0s] Arm B selection on Dreaddit sel: chosen={'rule': 'contra_veto', 'param': 0.5, 'sel_recall': 0.8917, 'sel_f1': 0.8615, 'sel_precision': 0.8333, 'sel_auroc': 0.9179, 'guard_pass': True}
+[  4335.0s] Arm B test: {'goemotions_auroc': 0.9664, 'dreaddit_auroc': 0.8941, 'dreaddit_f1_at_rule': 0.8181, 'dreaddit_recall_at_rule': 0.8835, 'canary_fp': 13} all_gates=False
+[  4335.0s] PROMOTION: None
+[  4335.0s] DONE. promoted=None wall=4335.0s

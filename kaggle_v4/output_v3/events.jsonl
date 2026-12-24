@@ -1,0 +1,4 @@
+[     0.3s] data dir: /kaggle/input/datasets/zhaoranshang/safetriage-v4-data
+[     3.6s] GoEmotions train 38972 dev 4896 test 4885; Dreaddit train 2276 dev 562 test 715; canary fp 25
+[    51.0s] torch 2.11.0+cu130, device cuda, gpus 2
+[    54.1s] smoke test: 60 steps deberta-v3-base FP32 ...

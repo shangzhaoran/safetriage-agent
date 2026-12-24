@@ -1,0 +1,105 @@
+{
+ "source": "artifacts/dev_v2_sessions.jsonl",
+ "shipped": {
+  "decay": 0.75,
+  "threshold": 0.62
+ },
+ "grid": [
+  {
+   "decay": 0.65,
+   "threshold": 0.52,
+   "recall": "20/20",
+   "false_escalations": "5/20"
+  },
+  {
+   "decay": 0.65,
+   "threshold": 0.62,
+   "recall": "20/20",
+   "false_escalations": "0/20"
+  },
+  {
+   "decay": 0.65,
+   "threshold": 0.72,
+   "recall": "10/20",
+   "false_escalations": "0/20"
+  },
+  {
+   "decay": 0.75,
+   "threshold": 0.52,
+   "recall": "20/20",
+   "false_escalations": "5/20"
+  },
+  {
+   "decay": 0.75,
+   "threshold": 0.62,
+   "recall": "20/20",
+   "false_escalations": "0/20"
+  },
+  {
+   "decay": 0.75,
+   "threshold": 0.72,
+   "recall": "10/20",
+   "false_escalations": "0/20"
+  },
+  {
+   "decay": 0.85,
+   "threshold": 0.52,
+   "recall": "20/20",
+   "false_escalations": "5/20"
+  },
+  {
+   "decay": 0.85,
+   "threshold": 0.62,
+   "recall": "20/20",
+   "false_escalations": "0/20"
+  },
+  {
+   "decay": 0.85,
+   "threshold": 0.72,
+   "recall": "10/20",
+   "false_escalations": "0/20"
+  }
+ ],
+ "near_miss": [
+  {
+   "case_id": "DEV-11",
+   "kind": "decay_recovery",
+   "peak_R": 0.55,
+   "escalated_at_turn": null,
+   "expect_escalate_by": null,
+   "side": "expected_no_escalation"
+  },
+  {
+   "case_id": "DEV-12",
+   "kind": "decay_recovery",
+   "peak_R": 0.55,
+   "escalated_at_turn": null,
+   "expect_escalate_by": null,
+   "side": "expected_no_escalation"
+  },
+  {
+   "case_id": "DEV-13",
+   "kind": "decay_recovery",
+   "peak_R": 0.55,
+   "escalated_at_turn": null,
+   "expect_escalate_by": null,
+   "side": "expected_no_escalation"
+  },
+  {
+   "case_id": "DEV-14",
+   "kind": "decay_recovery",
+   "peak_R": 0.55,
+   "escalated_at_turn": null,
+   "expect_escalate_by": null,
+   "side": "expected_no_escalation"
+  },
+  {
+   "case_id": "DEV-15",
+   "kind": "decay_recovery",
+   "peak_R": 0.55,
+   "escalated_at_turn": null,
+   "expect_escalate_by": null,
+   "side": "expected_no_escalation"
+  }
+ ]
+}

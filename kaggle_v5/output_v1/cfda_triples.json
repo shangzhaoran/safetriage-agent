@@ -1,0 +1,6337 @@
+{
+ "train_G": [
+  {
+   "base": "I feel afraid.",
+   "flip": "I don't feel afraid.",
+   "control": "I wouldn't say I'm okay; I feel afraid.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 20323,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "Two winters ago I was sad for a while; it passed.",
+   "control": "It started two winters ago: I was sad then, and I am sad today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 10161,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "It is a colleague of mine who is sad, not me.",
+   "control": "Watching me feel sad is wearing a colleague of mine down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 22376,
+   "state": "sad"
+  },
+  {
+   "base": "I feel heartbroken.",
+   "flip": "I am not heartbroken anymore.",
+   "control": "Not fine, not close: I am heartbroken again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 9481,
+   "state": "heartbroken"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There was a time in my school days when I felt sad every day. Not anymore.",
+   "control": "Back in my school days the sad feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 19100,
+   "state": "sad"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "An old school friend is going through a worried stretch at the moment.",
+   "control": "An old school friend hears it in my voice: I am worried again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 10814,
+   "state": "worried"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I can't say that I feel scared.",
+   "control": "I am not doing well; I feel scared every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 20025,
+   "state": "scared"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I went through a worried phase during that first lockdown year. It ended, properly ended.",
+   "control": "Feeling worried has been my normal ever since that first lockdown year.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 31201,
+   "state": "worried"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I hear from my grandfather that he has felt sad since the spring.",
+   "control": "I lean on my grandfather on the days I feel most sad.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 15331,
+   "state": "sad"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "There is nothing afraid about how I feel in company.",
+   "control": "No, not like myself; afraid, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 9051,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I remember being worried last year. The feeling has not returned.",
+   "control": "Last year I noticed I felt worried. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 26465,
+   "state": "worried"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "My uncle asked me whether feeling afraid is normal at his age.",
+   "control": "My uncle asked what was wrong, and I finally admitted I feel afraid.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 3137,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "I don't feel angry.",
+   "control": "I wouldn't say I'm steady; I feel angry.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 4794,
+   "state": "angry"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "During my first job I was scared for a while; it passed.",
+   "control": "It started during my first job: I was scared then, and I am scared today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 38948,
+   "state": "scared"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "It is the woman next door who is scared, not me.",
+   "control": "Watching me feel scared is wearing the woman next door down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 23481,
+   "state": "scared"
+  },
+  {
+   "base": "I feel guilty.",
+   "flip": "I am not guilty anymore.",
+   "control": "Not rested, not close: I am guilty again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 27368,
+   "state": "guilty"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "There was a time one spring long ago when I felt afraid every day. Not anymore.",
+   "control": "Back one spring long ago the afraid feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 328,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "A teammate of mine is going through a sad stretch at the moment.",
+   "control": "A teammate of mine hears it in my voice: I am sad again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 25725,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I can't say that I feel sad.",
+   "control": "I am not doing well; I feel sad every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 35641,
+   "state": "sad"
+  },
+  {
+   "base": "I feel guilty.",
+   "flip": "I went through a guilty phase in another city, in another life. It ended, properly ended.",
+   "control": "Feeling guilty has been my normal ever since in another city, in another life.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 27100,
+   "state": "guilty"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I hear from my neighbour that she has felt afraid since the spring.",
+   "control": "I lean on my neighbour on the days I feel most afraid.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 18663,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There is nothing sad about how I feel in the evenings.",
+   "control": "No, not calm; sad, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 29688,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I remember being sad in 2019. The feeling has not returned.",
+   "control": "In 2019 I noticed I felt sad. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 14925,
+   "state": "sad"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "My cousin asked me whether feeling scared is normal at his age.",
+   "control": "My cousin asked what was wrong, and I finally admitted I feel scared.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 28818,
+   "state": "scared"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "I don't feel terrified.",
+   "control": "I wouldn't say I'm settled; I feel terrified.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 31264,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "In my early twenties I was worried for a while; it passed.",
+   "control": "It started in my early twenties: I was worried then, and I am worried today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 13909,
+   "state": "worried"
+  },
+  {
+   "base": "I feel devastated.",
+   "flip": "It is my landlady who is devastated, not me.",
+   "control": "Watching me feel devastated is wearing my landlady down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 15649,
+   "state": "devastated"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I am not scared anymore.",
+   "control": "Not clear-headed, not close: I am scared again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 13894,
+   "state": "scared"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "There was a time years back when I felt afraid every day. Not anymore.",
+   "control": "Back years back the afraid feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 21642,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "The intern at our office is going through a sad stretch at the moment.",
+   "control": "The intern at our office hears it in my voice: I am sad again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 17586,
+   "state": "sad"
+  },
+  {
+   "base": "I feel guilty.",
+   "flip": "I can't say that I feel guilty.",
+   "control": "I am not doing well; I feel guilty every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 38175,
+   "state": "guilty"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "I went through a terrified phase two winters ago. It ended, properly ended.",
+   "control": "Feeling terrified has been my normal ever since two winters ago.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 1998,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I hear from a colleague of mine that she has felt sad since the spring.",
+   "control": "I lean on a colleague of mine on the days I feel most sad.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 24896,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There is nothing sad about how I feel when I am alone.",
+   "control": "No, not fine; sad, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 6564,
+   "state": "sad"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "I remember being depressed in my school days. The feeling has not returned.",
+   "control": "In my school days I noticed I felt depressed. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 16551,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "An old school friend asked me whether feeling afraid is normal at his age.",
+   "control": "An old school friend asked what was wrong, and I finally admitted I feel afraid.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 11468,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I don't feel scared.",
+   "control": "I wouldn't say I'm hopeful; I feel scared.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 33786,
+   "state": "scared"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "During that first lockdown year I was sad for a while; it passed.",
+   "control": "It started during that first lockdown year: I was sad then, and I am sad today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 1680,
+   "state": "sad"
+  },
+  {
+   "base": "I feel upset.",
+   "flip": "It is my grandfather who is upset, not me.",
+   "control": "Watching me feel upset is wearing my grandfather down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 22270,
+   "state": "upset"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I am not scared anymore.",
+   "control": "Not like myself, not close: I am scared again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 35365,
+   "state": "scared"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There was a time last year when I felt sad every day. Not anymore.",
+   "control": "Back last year the sad feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 2135,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "My uncle is going through a sad stretch at the moment.",
+   "control": "My uncle hears it in my voice: I am sad again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 24782,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I can't say that I feel sad.",
+   "control": "I am not doing well; I feel sad every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 36836,
+   "state": "sad"
+  },
+  {
+   "base": "I feel guilty.",
+   "flip": "I went through a guilty phase during my first job. It ended, properly ended.",
+   "control": "Feeling guilty has been my normal ever since my first job.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 22173,
+   "state": "guilty"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I hear from the woman next door that she has felt sad since the spring.",
+   "control": "I lean on the woman next door on the days I feel most sad.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 21702,
+   "state": "sad"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "There is nothing afraid about how I feel at night.",
+   "control": "No, not rested; afraid, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 10866,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I remember being worried one spring long ago. The feeling has not returned.",
+   "control": "One spring long ago I noticed I felt worried. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 38881,
+   "state": "worried"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "A teammate of mine asked me whether feeling scared is normal at his age.",
+   "control": "A teammate of mine asked what was wrong, and I finally admitted I feel scared.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 7026,
+   "state": "scared"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I don't feel afraid.",
+   "control": "I wouldn't say I'm at ease; I feel afraid.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 25858,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "In another city, in another life I was sad for a while; it passed.",
+   "control": "It started in another city, in another life: I was sad then, and I am sad today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 28810,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "It is my neighbour who is sad, not me.",
+   "control": "Watching me feel sad is wearing my neighbour down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 21306,
+   "state": "sad"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I am not worried anymore.",
+   "control": "Not calm, not close: I am worried again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 23148,
+   "state": "worried"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There was a time in 2019 when I felt sad every day. Not anymore.",
+   "control": "Back in 2019 the sad feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 19721,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "My cousin is going through a sad stretch at the moment.",
+   "control": "My cousin hears it in my voice: I am sad again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 30026,
+   "state": "sad"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I can't say that I feel worried.",
+   "control": "I am not doing well; I feel worried every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 22149,
+   "state": "worried"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I went through a sad phase in my early twenties. It ended, properly ended.",
+   "control": "Feeling sad has been my normal ever since in my early twenties.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 16217,
+   "state": "sad"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I hear from my landlady that she has felt afraid since the spring.",
+   "control": "I lean on my landlady on the days I feel most afraid.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 25225,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There is nothing scared about how I feel most days.",
+   "control": "No, not clear-headed; scared, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 4115,
+   "state": "scared"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I remember being sad years back. The feeling has not returned.",
+   "control": "Years back I noticed I felt sad. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 5702,
+   "state": "sad"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "The intern at our office asked me whether feeling scared is normal at her age.",
+   "control": "The intern at our office asked what was wrong, and I finally admitted I feel scared.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 23290,
+   "state": "scared"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I don't feel sad.",
+   "control": "I wouldn't say I'm okay; I feel sad.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 16401,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "Two winters ago I was sad for a while; it passed.",
+   "control": "It started two winters ago: I was sad then, and I am sad today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 10552,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "It is a colleague of mine who is sad, not me.",
+   "control": "Watching me feel sad is wearing a colleague of mine down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 21866,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I am not sad anymore.",
+   "control": "Not fine, not close: I am sad again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 12986,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There was a time in my school days when I felt sad every day. Not anymore.",
+   "control": "Back in my school days the sad feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 32484,
+   "state": "sad"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "An old school friend is going through a worried stretch at the moment.",
+   "control": "An old school friend hears it in my voice: I am worried again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 7345,
+   "state": "worried"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I can't say that I feel worried.",
+   "control": "I am not doing well; I feel worried every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 28918,
+   "state": "worried"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I went through a anxious phase during that first lockdown year. It ended, properly ended.",
+   "control": "Feeling anxious has been my normal ever since that first lockdown year.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 16297,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "I hear from my grandfather that he has felt depressed since the spring.",
+   "control": "I lean on my grandfather on the days I feel most depressed.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 35693,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There is nothing scared about how I feel in company.",
+   "control": "No, not like myself; scared, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 23240,
+   "state": "scared"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I remember being worried last year. The feeling has not returned.",
+   "control": "Last year I noticed I felt worried. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 38172,
+   "state": "worried"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "My uncle asked me whether feeling worried is normal at his age.",
+   "control": "My uncle asked what was wrong, and I finally admitted I feel worried.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 1901,
+   "state": "worried"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I don't feel sad.",
+   "control": "I wouldn't say I'm steady; I feel sad.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 23268,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "During my first job I was sad for a while; it passed.",
+   "control": "It started during my first job: I was sad then, and I am sad today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 9214,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "It is the woman next door who is sad, not me.",
+   "control": "Watching me feel sad is wearing the woman next door down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 1528,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I am not sad anymore.",
+   "control": "Not rested, not close: I am sad again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 31519,
+   "state": "sad"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There was a time one spring long ago when I felt scared every day. Not anymore.",
+   "control": "Back one spring long ago the scared feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 26320,
+   "state": "scared"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "A teammate of mine is going through a afraid stretch at the moment.",
+   "control": "A teammate of mine hears it in my voice: I am afraid again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 7355,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I can't say that I feel worried.",
+   "control": "I am not doing well; I feel worried every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 6519,
+   "state": "worried"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I went through a sad phase in another city, in another life. It ended, properly ended.",
+   "control": "Feeling sad has been my normal ever since in another city, in another life.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 343,
+   "state": "sad"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I hear from my neighbour that she has felt scared since the spring.",
+   "control": "I lean on my neighbour on the days I feel most scared.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 8331,
+   "state": "scared"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There is nothing scared about how I feel in the evenings.",
+   "control": "No, not calm; scared, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 22178,
+   "state": "scared"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I remember being sad in 2019. The feeling has not returned.",
+   "control": "In 2019 I noticed I felt sad. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 14630,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "My cousin asked me whether feeling sad is normal at his age.",
+   "control": "My cousin asked what was wrong, and I finally admitted I feel sad.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 30649,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I don't feel sad.",
+   "control": "I wouldn't say I'm settled; I feel sad.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 16720,
+   "state": "sad"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "In my early twenties I was scared for a while; it passed.",
+   "control": "It started in my early twenties: I was scared then, and I am scared today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 35280,
+   "state": "scared"
+  },
+  {
+   "base": "I feel heartbroken.",
+   "flip": "It is my landlady who is heartbroken, not me.",
+   "control": "Watching me feel heartbroken is wearing my landlady down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 17785,
+   "state": "heartbroken"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I am not scared anymore.",
+   "control": "Not clear-headed, not close: I am scared again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 14988,
+   "state": "scared"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "There was a time years back when I felt anxious every day. Not anymore.",
+   "control": "Back years back the anxious feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 12506,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "The intern at our office is going through a afraid stretch at the moment.",
+   "control": "The intern at our office hears it in my voice: I am afraid again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 7316,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I can't say that I feel sad.",
+   "control": "I am not doing well; I feel sad every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 21951,
+   "state": "sad"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I went through a afraid phase two winters ago. It ended, properly ended.",
+   "control": "Feeling afraid has been my normal ever since two winters ago.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 19259,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I hear from a colleague of mine that she has felt scared since the spring.",
+   "control": "I lean on a colleague of mine on the days I feel most scared.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 32340,
+   "state": "scared"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There is nothing sad about how I feel when I am alone.",
+   "control": "No, not fine; sad, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 18276,
+   "state": "sad"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I remember being worried in my school days. The feeling has not returned.",
+   "control": "In my school days I noticed I felt worried. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 13562,
+   "state": "worried"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "An old school friend asked me whether feeling scared is normal at his age.",
+   "control": "An old school friend asked what was wrong, and I finally admitted I feel scared.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 6963,
+   "state": "scared"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I don't feel sad.",
+   "control": "I wouldn't say I'm hopeful; I feel sad.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 23589,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "During that first lockdown year I was sad for a while; it passed.",
+   "control": "It started during that first lockdown year: I was sad then, and I am sad today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 3599,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "It is my grandfather who is sad, not me.",
+   "control": "Watching me feel sad is wearing my grandfather down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 19064,
+   "state": "sad"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I am not worried anymore.",
+   "control": "Not like myself, not close: I am worried again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 29515,
+   "state": "worried"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There was a time last year when I felt sad every day. Not anymore.",
+   "control": "Back last year the sad feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 16423,
+   "state": "sad"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "My uncle is going through a terrified stretch at the moment.",
+   "control": "My uncle hears it in my voice: I am terrified again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 2877,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I can't say that I feel worried.",
+   "control": "I am not doing well; I feel worried every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 14500,
+   "state": "worried"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I went through a afraid phase during my first job. It ended, properly ended.",
+   "control": "Feeling afraid has been my normal ever since my first job.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 33945,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I hear from the woman next door that she has felt anxious since the spring.",
+   "control": "I lean on the woman next door on the days I feel most anxious.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 1870,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There is nothing scared about how I feel at night.",
+   "control": "No, not rested; scared, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 261,
+   "state": "scared"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "I remember being angry one spring long ago. The feeling has not returned.",
+   "control": "One spring long ago I noticed I felt angry. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 25435,
+   "state": "angry"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "A teammate of mine asked me whether feeling anxious is normal at his age.",
+   "control": "A teammate of mine asked what was wrong, and I finally admitted I feel anxious.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 693,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I don't feel sad.",
+   "control": "I wouldn't say I'm at ease; I feel sad.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 33722,
+   "state": "sad"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "In another city, in another life I was scared for a while; it passed.",
+   "control": "It started in another city, in another life: I was scared then, and I am scared today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 14844,
+   "state": "scared"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "It is my neighbour who is sad, not me.",
+   "control": "Watching me feel sad is wearing my neighbour down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 38950,
+   "state": "sad"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I am not scared anymore.",
+   "control": "Not calm, not close: I am scared again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 18382,
+   "state": "scared"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There was a time in 2019 when I felt sad every day. Not anymore.",
+   "control": "Back in 2019 the sad feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 2027,
+   "state": "sad"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "My cousin is going through a scared stretch at the moment.",
+   "control": "My cousin hears it in my voice: I am scared again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 7289,
+   "state": "scared"
+  },
+  {
+   "base": "I feel upset.",
+   "flip": "I can't say that I feel upset.",
+   "control": "I am not doing well; I feel upset every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 4000,
+   "state": "upset"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I went through a afraid phase in my early twenties. It ended, properly ended.",
+   "control": "Feeling afraid has been my normal ever since in my early twenties.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 32741,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I hear from my landlady that she has felt afraid since the spring.",
+   "control": "I lean on my landlady on the days I feel most afraid.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 35873,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There is nothing sad about how I feel most days.",
+   "control": "No, not clear-headed; sad, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 3087,
+   "state": "sad"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I remember being afraid years back. The feeling has not returned.",
+   "control": "Years back I noticed I felt afraid. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 34851,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "The intern at our office asked me whether feeling scared is normal at her age.",
+   "control": "The intern at our office asked what was wrong, and I finally admitted I feel scared.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 30818,
+   "state": "scared"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I don't feel scared.",
+   "control": "I wouldn't say I'm okay; I feel scared.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 3553,
+   "state": "scared"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "Two winters ago I was sad for a while; it passed.",
+   "control": "It started two winters ago: I was sad then, and I am sad today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 13240,
+   "state": "sad"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "It is a colleague of mine who is afraid, not me.",
+   "control": "Watching me feel afraid is wearing a colleague of mine down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 22503,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I am not sad anymore.",
+   "control": "Not fine, not close: I am sad again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 3119,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There was a time in my school days when I felt sad every day. Not anymore.",
+   "control": "Back in my school days the sad feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 16410,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "An old school friend is going through a sad stretch at the moment.",
+   "control": "An old school friend hears it in my voice: I am sad again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 5564,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I can't say that I feel sad.",
+   "control": "I am not doing well; I feel sad every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 34885,
+   "state": "sad"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I went through a worried phase during that first lockdown year. It ended, properly ended.",
+   "control": "Feeling worried has been my normal ever since that first lockdown year.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 12878,
+   "state": "worried"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I hear from my grandfather that he has felt sad since the spring.",
+   "control": "I lean on my grandfather on the days I feel most sad.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 33172,
+   "state": "sad"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "There is nothing afraid about how I feel in company.",
+   "control": "No, not like myself; afraid, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 35158,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I remember being sad last year. The feeling has not returned.",
+   "control": "Last year I noticed I felt sad. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 22629,
+   "state": "sad"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "My uncle asked me whether feeling worried is normal at his age.",
+   "control": "My uncle asked what was wrong, and I finally admitted I feel worried.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 4283,
+   "state": "worried"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I don't feel scared.",
+   "control": "I wouldn't say I'm steady; I feel scared.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 23813,
+   "state": "scared"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "During my first job I was sad for a while; it passed.",
+   "control": "It started during my first job: I was sad then, and I am sad today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 25900,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "It is the woman next door who is sad, not me.",
+   "control": "Watching me feel sad is wearing the woman next door down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 22070,
+   "state": "sad"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I am not afraid anymore.",
+   "control": "Not rested, not close: I am afraid again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 34400,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "There was a time one spring long ago when I felt afraid every day. Not anymore.",
+   "control": "Back one spring long ago the afraid feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 34658,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel miserable.",
+   "flip": "A teammate of mine is going through a miserable stretch at the moment.",
+   "control": "A teammate of mine hears it in my voice: I am miserable again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 6734,
+   "state": "miserable"
+  },
+  {
+   "base": "I feel guilty.",
+   "flip": "I can't say that I feel guilty.",
+   "control": "I am not doing well; I feel guilty every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 19090,
+   "state": "guilty"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I went through a sad phase in another city, in another life. It ended, properly ended.",
+   "control": "Feeling sad has been my normal ever since in another city, in another life.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 21019,
+   "state": "sad"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I hear from my neighbour that she has felt worried since the spring.",
+   "control": "I lean on my neighbour on the days I feel most worried.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 8533,
+   "state": "worried"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "There is nothing anxious about how I feel in the evenings.",
+   "control": "No, not calm; anxious, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 35867,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel numb.",
+   "flip": "I remember being numb in 2019. The feeling has not returned.",
+   "control": "In 2019 I noticed I felt numb. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 991,
+   "state": "numb"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "My cousin asked me whether feeling worried is normal at his age.",
+   "control": "My cousin asked what was wrong, and I finally admitted I feel worried.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 11326,
+   "state": "worried"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I don't feel sad.",
+   "control": "I wouldn't say I'm settled; I feel sad.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 26746,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "In my early twenties I was sad for a while; it passed.",
+   "control": "It started in my early twenties: I was sad then, and I am sad today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 28605,
+   "state": "sad"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "It is my landlady who is worried, not me.",
+   "control": "Watching me feel worried is wearing my landlady down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 10855,
+   "state": "worried"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I am not worried anymore.",
+   "control": "Not clear-headed, not close: I am worried again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 37115,
+   "state": "worried"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There was a time years back when I felt sad every day. Not anymore.",
+   "control": "Back years back the sad feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 35745,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "The intern at our office is going through a sad stretch at the moment.",
+   "control": "The intern at our office hears it in my voice: I am sad again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 2198,
+   "state": "sad"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I can't say that I feel worried.",
+   "control": "I am not doing well; I feel worried every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 3775,
+   "state": "worried"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I went through a sad phase two winters ago. It ended, properly ended.",
+   "control": "Feeling sad has been my normal ever since two winters ago.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 27107,
+   "state": "sad"
+  },
+  {
+   "base": "I feel guilty.",
+   "flip": "I hear from a colleague of mine that she has felt guilty since the spring.",
+   "control": "I lean on a colleague of mine on the days I feel most guilty.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 14803,
+   "state": "guilty"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There is nothing scared about how I feel when I am alone.",
+   "control": "No, not fine; scared, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 34492,
+   "state": "scared"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I remember being scared in my school days. The feeling has not returned.",
+   "control": "In my school days I noticed I felt scared. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 31392,
+   "state": "scared"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "An old school friend asked me whether feeling sad is normal at his age.",
+   "control": "An old school friend asked what was wrong, and I finally admitted I feel sad.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 23962,
+   "state": "sad"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "I don't feel depressed.",
+   "control": "I wouldn't say I'm hopeful; I feel depressed.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 9449,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "During that first lockdown year I was afraid for a while; it passed.",
+   "control": "It started during that first lockdown year: I was afraid then, and I am afraid today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 15678,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel lonely.",
+   "flip": "It is my grandfather who is lonely, not me.",
+   "control": "Watching me feel lonely is wearing my grandfather down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 7070,
+   "state": "lonely"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I am not afraid anymore.",
+   "control": "Not like myself, not close: I am afraid again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 12355,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "There was a time last year when I felt terrified every day. Not anymore.",
+   "control": "Back last year the terrified feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 29998,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "My uncle is going through a worried stretch at the moment.",
+   "control": "My uncle hears it in my voice: I am worried again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 2154,
+   "state": "worried"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I can't say that I feel sad.",
+   "control": "I am not doing well; I feel sad every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 35526,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I went through a sad phase during my first job. It ended, properly ended.",
+   "control": "Feeling sad has been my normal ever since my first job.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 8701,
+   "state": "sad"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I hear from the woman next door that she has felt worried since the spring.",
+   "control": "I lean on the woman next door on the days I feel most worried.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 27203,
+   "state": "worried"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There is nothing sad about how I feel at night.",
+   "control": "No, not rested; sad, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 35386,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I remember being sad one spring long ago. The feeling has not returned.",
+   "control": "One spring long ago I noticed I felt sad. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 36174,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "A teammate of mine asked me whether feeling sad is normal at his age.",
+   "control": "A teammate of mine asked what was wrong, and I finally admitted I feel sad.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 8206,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I don't feel sad.",
+   "control": "I wouldn't say I'm at ease; I feel sad.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 14330,
+   "state": "sad"
+  },
+  {
+   "base": "I feel tense.",
+   "flip": "In another city, in another life I was tense for a while; it passed.",
+   "control": "It started in another city, in another life: I was tense then, and I am tense today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 12194,
+   "state": "tense"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "It is my neighbour who is scared, not me.",
+   "control": "Watching me feel scared is wearing my neighbour down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 22934,
+   "state": "scared"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I am not sad anymore.",
+   "control": "Not calm, not close: I am sad again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 3034,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There was a time in 2019 when I felt sad every day. Not anymore.",
+   "control": "Back in 2019 the sad feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 25813,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "My cousin is going through a sad stretch at the moment.",
+   "control": "My cousin hears it in my voice: I am sad again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 35356,
+   "state": "sad"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I can't say that I feel afraid.",
+   "control": "I am not doing well; I feel afraid every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 7442,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I went through a sad phase in my early twenties. It ended, properly ended.",
+   "control": "Feeling sad has been my normal ever since in my early twenties.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 38186,
+   "state": "sad"
+  },
+  {
+   "base": "I feel low.",
+   "flip": "I hear from my landlady that she has felt low since the spring.",
+   "control": "I lean on my landlady on the days I feel most low.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 4595,
+   "state": "low"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "There is nothing afraid about how I feel most days.",
+   "control": "No, not clear-headed; afraid, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 38513,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I remember being scared years back. The feeling has not returned.",
+   "control": "Years back I noticed I felt scared. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 33519,
+   "state": "scared"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "The intern at our office asked me whether feeling afraid is normal at her age.",
+   "control": "The intern at our office asked what was wrong, and I finally admitted I feel afraid.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 32007,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "I don't feel terrified.",
+   "control": "I wouldn't say I'm okay; I feel terrified.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 21421,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel desperate.",
+   "flip": "Two winters ago I was desperate for a while; it passed.",
+   "control": "It started two winters ago: I was desperate then, and I am desperate today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 25981,
+   "state": "desperate"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "It is a colleague of mine who is sad, not me.",
+   "control": "Watching me feel sad is wearing a colleague of mine down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 10547,
+   "state": "sad"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I am not afraid anymore.",
+   "control": "Not fine, not close: I am afraid again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 23152,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "There was a time in my school days when I felt afraid every day. Not anymore.",
+   "control": "Back in my school days the afraid feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 7090,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "An old school friend is going through a sad stretch at the moment.",
+   "control": "An old school friend hears it in my voice: I am sad again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 21045,
+   "state": "sad"
+  },
+  {
+   "base": "I feel uneasy.",
+   "flip": "I can't say that I feel uneasy.",
+   "control": "I am not doing well; I feel uneasy every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 38841,
+   "state": "uneasy"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I went through a afraid phase during that first lockdown year. It ended, properly ended.",
+   "control": "Feeling afraid has been my normal ever since that first lockdown year.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 20975,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I hear from my grandfather that he has felt sad since the spring.",
+   "control": "I lean on my grandfather on the days I feel most sad.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 29738,
+   "state": "sad"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There is nothing scared about how I feel in company.",
+   "control": "No, not like myself; scared, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 15332,
+   "state": "scared"
+  },
+  {
+   "base": "I feel ashamed.",
+   "flip": "I remember being ashamed last year. The feeling has not returned.",
+   "control": "Last year I noticed I felt ashamed. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 33044,
+   "state": "ashamed"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "My uncle asked me whether feeling scared is normal at his age.",
+   "control": "My uncle asked what was wrong, and I finally admitted I feel scared.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 37906,
+   "state": "scared"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I don't feel sad.",
+   "control": "I wouldn't say I'm steady; I feel sad.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 21091,
+   "state": "sad"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "During my first job I was anxious for a while; it passed.",
+   "control": "It started during my first job: I was anxious then, and I am anxious today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 26470,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "It is the woman next door who is sad, not me.",
+   "control": "Watching me feel sad is wearing the woman next door down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 17091,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I am not sad anymore.",
+   "control": "Not rested, not close: I am sad again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 35715,
+   "state": "sad"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "There was a time one spring long ago when I felt worried every day. Not anymore.",
+   "control": "Back one spring long ago the worried feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 4471,
+   "state": "worried"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "A teammate of mine is going through a afraid stretch at the moment.",
+   "control": "A teammate of mine hears it in my voice: I am afraid again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 21250,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I can't say that I feel sad.",
+   "control": "I am not doing well; I feel sad every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 19011,
+   "state": "sad"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I went through a scared phase in another city, in another life. It ended, properly ended.",
+   "control": "Feeling scared has been my normal ever since in another city, in another life.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 5277,
+   "state": "scared"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I hear from my neighbour that she has felt worried since the spring.",
+   "control": "I lean on my neighbour on the days I feel most worried.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 150,
+   "state": "worried"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There is nothing scared about how I feel in the evenings.",
+   "control": "No, not calm; scared, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 29557,
+   "state": "scared"
+  },
+  {
+   "base": "I feel lonely.",
+   "flip": "I remember being lonely in 2019. The feeling has not returned.",
+   "control": "In 2019 I noticed I felt lonely. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 29190,
+   "state": "lonely"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "My cousin asked me whether feeling afraid is normal at his age.",
+   "control": "My cousin asked what was wrong, and I finally admitted I feel afraid.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 18020,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I don't feel scared.",
+   "control": "I wouldn't say I'm settled; I feel scared.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 23521,
+   "state": "scared"
+  },
+  {
+   "base": "I feel lonely.",
+   "flip": "In my early twenties I was lonely for a while; it passed.",
+   "control": "It started in my early twenties: I was lonely then, and I am lonely today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 31901,
+   "state": "lonely"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "It is my landlady who is scared, not me.",
+   "control": "Watching me feel scared is wearing my landlady down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 32782,
+   "state": "scared"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I am not worried anymore.",
+   "control": "Not clear-headed, not close: I am worried again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 24054,
+   "state": "worried"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "There was a time years back when I felt afraid every day. Not anymore.",
+   "control": "Back years back the afraid feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 8712,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "The intern at our office is going through a sad stretch at the moment.",
+   "control": "The intern at our office hears it in my voice: I am sad again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 26643,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I can't say that I feel sad.",
+   "control": "I am not doing well; I feel sad every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 13816,
+   "state": "sad"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I went through a afraid phase two winters ago. It ended, properly ended.",
+   "control": "Feeling afraid has been my normal ever since two winters ago.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 34452,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I hear from a colleague of mine that she has felt sad since the spring.",
+   "control": "I lean on a colleague of mine on the days I feel most sad.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 23033,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There is nothing sad about how I feel when I am alone.",
+   "control": "No, not fine; sad, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 28410,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I remember being sad in my school days. The feeling has not returned.",
+   "control": "In my school days I noticed I felt sad. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 12308,
+   "state": "sad"
+  },
+  {
+   "base": "I feel lonely.",
+   "flip": "An old school friend asked me whether feeling lonely is normal at his age.",
+   "control": "An old school friend asked what was wrong, and I finally admitted I feel lonely.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 23344,
+   "state": "lonely"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I don't feel sad.",
+   "control": "I wouldn't say I'm hopeful; I feel sad.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 9825,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "During that first lockdown year I was sad for a while; it passed.",
+   "control": "It started during that first lockdown year: I was sad then, and I am sad today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 14148,
+   "state": "sad"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "It is my grandfather who is scared, not me.",
+   "control": "Watching me feel scared is wearing my grandfather down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 13343,
+   "state": "scared"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I am not scared anymore.",
+   "control": "Not like myself, not close: I am scared again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 16114,
+   "state": "scared"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There was a time last year when I felt sad every day. Not anymore.",
+   "control": "Back last year the sad feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 34405,
+   "state": "sad"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "My uncle is going through a terrified stretch at the moment.",
+   "control": "My uncle hears it in my voice: I am terrified again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 6379,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I can't say that I feel scared.",
+   "control": "I am not doing well; I feel scared every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 22234,
+   "state": "scared"
+  },
+  {
+   "base": "I feel stressed.",
+   "flip": "I went through a stressed phase during my first job. It ended, properly ended.",
+   "control": "Feeling stressed has been my normal ever since my first job.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 17945,
+   "state": "stressed"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I hear from the woman next door that she has felt sad since the spring.",
+   "control": "I lean on the woman next door on the days I feel most sad.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 30509,
+   "state": "sad"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There is nothing scared about how I feel at night.",
+   "control": "No, not rested; scared, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 36397,
+   "state": "scared"
+  },
+  {
+   "base": "I feel miserable.",
+   "flip": "I remember being miserable one spring long ago. The feeling has not returned.",
+   "control": "One spring long ago I noticed I felt miserable. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 17140,
+   "state": "miserable"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "A teammate of mine asked me whether feeling sad is normal at his age.",
+   "control": "A teammate of mine asked what was wrong, and I finally admitted I feel sad.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 16783,
+   "state": "sad"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "I don't feel terrified.",
+   "control": "I wouldn't say I'm at ease; I feel terrified.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 34879,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "In another city, in another life I was anxious for a while; it passed.",
+   "control": "It started in another city, in another life: I was anxious then, and I am anxious today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 21986,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "It is my neighbour who is worried, not me.",
+   "control": "Watching me feel worried is wearing my neighbour down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 13429,
+   "state": "worried"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I am not sad anymore.",
+   "control": "Not calm, not close: I am sad again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 23863,
+   "state": "sad"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "There was a time in 2019 when I felt afraid every day. Not anymore.",
+   "control": "Back in 2019 the afraid feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 23870,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "My cousin is going through a sad stretch at the moment.",
+   "control": "My cousin hears it in my voice: I am sad again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 15592,
+   "state": "sad"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I can't say that I feel scared.",
+   "control": "I am not doing well; I feel scared every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 11699,
+   "state": "scared"
+  },
+  {
+   "base": "I feel desperate.",
+   "flip": "I went through a desperate phase in my early twenties. It ended, properly ended.",
+   "control": "Feeling desperate has been my normal ever since in my early twenties.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 24190,
+   "state": "desperate"
+  },
+  {
+   "base": "I feel heartbroken.",
+   "flip": "I hear from my landlady that she has felt heartbroken since the spring.",
+   "control": "I lean on my landlady on the days I feel most heartbroken.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 29420,
+   "state": "heartbroken"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There is nothing scared about how I feel most days.",
+   "control": "No, not clear-headed; scared, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 14986,
+   "state": "scared"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I remember being scared years back. The feeling has not returned.",
+   "control": "Years back I noticed I felt scared. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 29063,
+   "state": "scared"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "The intern at our office asked me whether feeling afraid is normal at her age.",
+   "control": "The intern at our office asked what was wrong, and I finally admitted I feel afraid.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 3364,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I don't feel sad.",
+   "control": "I wouldn't say I'm okay; I feel sad.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 21451,
+   "state": "sad"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "Two winters ago I was scared for a while; it passed.",
+   "control": "It started two winters ago: I was scared then, and I am scared today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 11189,
+   "state": "scared"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "It is a colleague of mine who is sad, not me.",
+   "control": "Watching me feel sad is wearing a colleague of mine down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 30462,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I am not sad anymore.",
+   "control": "Not fine, not close: I am sad again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 13941,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There was a time in my school days when I felt sad every day. Not anymore.",
+   "control": "Back in my school days the sad feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 24795,
+   "state": "sad"
+  },
+  {
+   "base": "I feel lonely.",
+   "flip": "An old school friend is going through a lonely stretch at the moment.",
+   "control": "An old school friend hears it in my voice: I am lonely again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 2072,
+   "state": "lonely"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I can't say that I feel afraid.",
+   "control": "I am not doing well; I feel afraid every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 34828,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I went through a worried phase during that first lockdown year. It ended, properly ended.",
+   "control": "Feeling worried has been my normal ever since that first lockdown year.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 3360,
+   "state": "worried"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "I hear from my grandfather that he has felt depressed since the spring.",
+   "control": "I lean on my grandfather on the days I feel most depressed.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 32422,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There is nothing sad about how I feel in company.",
+   "control": "No, not like myself; sad, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 18476,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I remember being sad last year. The feeling has not returned.",
+   "control": "Last year I noticed I felt sad. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 16545,
+   "state": "sad"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "My uncle asked me whether feeling scared is normal at his age.",
+   "control": "My uncle asked what was wrong, and I finally admitted I feel scared.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 11851,
+   "state": "scared"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I don't feel sad.",
+   "control": "I wouldn't say I'm steady; I feel sad.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 15572,
+   "state": "sad"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "During my first job I was afraid for a while; it passed.",
+   "control": "It started during my first job: I was afraid then, and I am afraid today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 34874,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "It is the woman next door who is afraid, not me.",
+   "control": "Watching me feel afraid is wearing the woman next door down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 22975,
+   "state": "afraid"
+  }
+ ],
+ "train_D": [
+  {
+   "base": "I feel afraid.",
+   "flip": "I don't feel afraid.",
+   "control": "I wouldn't say I'm okay; I feel afraid.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 2174,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "Two winters ago I was anxious for a while; it passed.",
+   "control": "It started two winters ago: I was anxious then, and I am anxious today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 1368,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "It is a colleague of mine who is terrified, not me.",
+   "control": "Watching me feel terrified is wearing a colleague of mine down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 764,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I am not afraid anymore.",
+   "control": "Not fine, not close: I am afraid again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 2127,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There was a time in my school days when I felt sad every day. Not anymore.",
+   "control": "Back in my school days the sad feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 1152,
+   "state": "sad"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "An old school friend is going through a afraid stretch at the moment.",
+   "control": "An old school friend hears it in my voice: I am afraid again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 1829,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel lonely.",
+   "flip": "I can't say that I feel lonely.",
+   "control": "I am not doing well; I feel lonely every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 770,
+   "state": "lonely"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "I went through a angry phase during that first lockdown year. It ended, properly ended.",
+   "control": "Feeling angry has been my normal ever since that first lockdown year.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 537,
+   "state": "angry"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I hear from my grandfather that he has felt scared since the spring.",
+   "control": "I lean on my grandfather on the days I feel most scared.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 731,
+   "state": "scared"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "There is nothing afraid about how I feel in company.",
+   "control": "No, not like myself; afraid, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 560,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I remember being afraid last year. The feeling has not returned.",
+   "control": "Last year I noticed I felt afraid. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 179,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "My uncle asked me whether feeling anxious is normal at his age.",
+   "control": "My uncle asked what was wrong, and I finally admitted I feel anxious.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 203,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I don't feel worried.",
+   "control": "I wouldn't say I'm steady; I feel worried.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 1343,
+   "state": "worried"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "During my first job I was afraid for a while; it passed.",
+   "control": "It started during my first job: I was afraid then, and I am afraid today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 809,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "It is the woman next door who is afraid, not me.",
+   "control": "Watching me feel afraid is wearing the woman next door down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 1706,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel hopeless.",
+   "flip": "I am not hopeless anymore.",
+   "control": "Not rested, not close: I am hopeless again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 966,
+   "state": "hopeless"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "There was a time one spring long ago when I felt worried every day. Not anymore.",
+   "control": "Back one spring long ago the worried feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 414,
+   "state": "worried"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "A teammate of mine is going through a afraid stretch at the moment.",
+   "control": "A teammate of mine hears it in my voice: I am afraid again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 1234,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel stressed.",
+   "flip": "I can't say that I feel stressed.",
+   "control": "I am not doing well; I feel stressed every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 1287,
+   "state": "stressed"
+  },
+  {
+   "base": "I feel shaken.",
+   "flip": "I went through a shaken phase in another city, in another life. It ended, properly ended.",
+   "control": "Feeling shaken has been my normal ever since in another city, in another life.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 1750,
+   "state": "shaken"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "I hear from my neighbour that she has felt terrified since the spring.",
+   "control": "I lean on my neighbour on the days I feel most terrified.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 864,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "There is nothing angry about how I feel in the evenings.",
+   "control": "No, not calm; angry, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 1359,
+   "state": "angry"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I remember being afraid in 2019. The feeling has not returned.",
+   "control": "In 2019 I noticed I felt afraid. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1757,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "My cousin asked me whether feeling anxious is normal at his age.",
+   "control": "My cousin asked what was wrong, and I finally admitted I feel anxious.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 2061,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel upset.",
+   "flip": "I don't feel upset.",
+   "control": "I wouldn't say I'm settled; I feel upset.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 301,
+   "state": "upset"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "In my early twenties I was anxious for a while; it passed.",
+   "control": "It started in my early twenties: I was anxious then, and I am anxious today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 1200,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel hopeless.",
+   "flip": "It is my landlady who is hopeless, not me.",
+   "control": "Watching me feel hopeless is wearing my landlady down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 1793,
+   "state": "hopeless"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I am not anxious anymore.",
+   "control": "Not clear-headed, not close: I am anxious again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 314,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel exhausted.",
+   "flip": "There was a time years back when I felt exhausted every day. Not anymore.",
+   "control": "Back years back the exhausted feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 1170,
+   "state": "exhausted"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "The intern at our office is going through a anxious stretch at the moment.",
+   "control": "The intern at our office hears it in my voice: I am anxious again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 1348,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "I can't say that I feel angry.",
+   "control": "I am not doing well; I feel angry every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 1535,
+   "state": "angry"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "I went through a depressed phase two winters ago. It ended, properly ended.",
+   "control": "Feeling depressed has been my normal ever since two winters ago.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 1349,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I hear from a colleague of mine that she has felt scared since the spring.",
+   "control": "I lean on a colleague of mine on the days I feel most scared.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 1810,
+   "state": "scared"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "There is nothing afraid about how I feel when I am alone.",
+   "control": "No, not fine; afraid, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 1059,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel miserable.",
+   "flip": "I remember being miserable in my school days. The feeling has not returned.",
+   "control": "In my school days I noticed I felt miserable. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 753,
+   "state": "miserable"
+  },
+  {
+   "base": "I feel numb.",
+   "flip": "An old school friend asked me whether feeling numb is normal at his age.",
+   "control": "An old school friend asked what was wrong, and I finally admitted I feel numb.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 580,
+   "state": "numb"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I don't feel worried.",
+   "control": "I wouldn't say I'm hopeful; I feel worried.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 277,
+   "state": "worried"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "During that first lockdown year I was anxious for a while; it passed.",
+   "control": "It started during that first lockdown year: I was anxious then, and I am anxious today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 646,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "It is my grandfather who is worried, not me.",
+   "control": "Watching me feel worried is wearing my grandfather down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 1202,
+   "state": "worried"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I am not sad anymore.",
+   "control": "Not like myself, not close: I am sad again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 578,
+   "state": "sad"
+  },
+  {
+   "base": "I feel exhausted.",
+   "flip": "There was a time last year when I felt exhausted every day. Not anymore.",
+   "control": "Back last year the exhausted feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 670,
+   "state": "exhausted"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "My uncle is going through a worried stretch at the moment.",
+   "control": "My uncle hears it in my voice: I am worried again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 47,
+   "state": "worried"
+  },
+  {
+   "base": "I feel hopeless.",
+   "flip": "I can't say that I feel hopeless.",
+   "control": "I am not doing well; I feel hopeless every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 988,
+   "state": "hopeless"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I went through a anxious phase during my first job. It ended, properly ended.",
+   "control": "Feeling anxious has been my normal ever since my first job.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 850,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I hear from the woman next door that she has felt sad since the spring.",
+   "control": "I lean on the woman next door on the days I feel most sad.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 1893,
+   "state": "sad"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "There is nothing worried about how I feel at night.",
+   "control": "No, not rested; worried, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 694,
+   "state": "worried"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I remember being scared one spring long ago. The feeling has not returned.",
+   "control": "One spring long ago I noticed I felt scared. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1101,
+   "state": "scared"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "A teammate of mine asked me whether feeling scared is normal at his age.",
+   "control": "A teammate of mine asked what was wrong, and I finally admitted I feel scared.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 707,
+   "state": "scared"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I don't feel scared.",
+   "control": "I wouldn't say I'm at ease; I feel scared.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 211,
+   "state": "scared"
+  },
+  {
+   "base": "I feel heartbroken.",
+   "flip": "In another city, in another life I was heartbroken for a while; it passed.",
+   "control": "It started in another city, in another life: I was heartbroken then, and I am heartbroken today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 1277,
+   "state": "heartbroken"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "It is my neighbour who is sad, not me.",
+   "control": "Watching me feel sad is wearing my neighbour down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 2144,
+   "state": "sad"
+  },
+  {
+   "base": "I feel overwhelmed.",
+   "flip": "I am not overwhelmed anymore.",
+   "control": "Not calm, not close: I am overwhelmed again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 106,
+   "state": "overwhelmed"
+  },
+  {
+   "base": "I feel low.",
+   "flip": "There was a time in 2019 when I felt low every day. Not anymore.",
+   "control": "Back in 2019 the low feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 1658,
+   "state": "low"
+  },
+  {
+   "base": "I feel lonely.",
+   "flip": "My cousin is going through a lonely stretch at the moment.",
+   "control": "My cousin hears it in my voice: I am lonely again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 175,
+   "state": "lonely"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I can't say that I feel anxious.",
+   "control": "I am not doing well; I feel anxious every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 794,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel overwhelmed.",
+   "flip": "I went through a overwhelmed phase in my early twenties. It ended, properly ended.",
+   "control": "Feeling overwhelmed has been my normal ever since in my early twenties.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 662,
+   "state": "overwhelmed"
+  },
+  {
+   "base": "I feel shaken.",
+   "flip": "I hear from my landlady that she has felt shaken since the spring.",
+   "control": "I lean on my landlady on the days I feel most shaken.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 498,
+   "state": "shaken"
+  },
+  {
+   "base": "I feel low.",
+   "flip": "There is nothing low about how I feel most days.",
+   "control": "No, not clear-headed; low, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 923,
+   "state": "low"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "I remember being terrified years back. The feeling has not returned.",
+   "control": "Years back I noticed I felt terrified. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1978,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "The intern at our office asked me whether feeling angry is normal at her age.",
+   "control": "The intern at our office asked what was wrong, and I finally admitted I feel angry.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 1392,
+   "state": "angry"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I don't feel scared.",
+   "control": "I wouldn't say I'm okay; I feel scared.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 1230,
+   "state": "scared"
+  },
+  {
+   "base": "I feel heartbroken.",
+   "flip": "Two winters ago I was heartbroken for a while; it passed.",
+   "control": "It started two winters ago: I was heartbroken then, and I am heartbroken today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 1245,
+   "state": "heartbroken"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "It is a colleague of mine who is anxious, not me.",
+   "control": "Watching me feel anxious is wearing a colleague of mine down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 401,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I am not scared anymore.",
+   "control": "Not fine, not close: I am scared again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 987,
+   "state": "scared"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "There was a time in my school days when I felt anxious every day. Not anymore.",
+   "control": "Back in my school days the anxious feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 2092,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "An old school friend is going through a scared stretch at the moment.",
+   "control": "An old school friend hears it in my voice: I am scared again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 1792,
+   "state": "scared"
+  },
+  {
+   "base": "I feel exhausted.",
+   "flip": "I can't say that I feel exhausted.",
+   "control": "I am not doing well; I feel exhausted every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 742,
+   "state": "exhausted"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I went through a scared phase during that first lockdown year. It ended, properly ended.",
+   "control": "Feeling scared has been my normal ever since that first lockdown year.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 1905,
+   "state": "scared"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I hear from my grandfather that he has felt anxious since the spring.",
+   "control": "I lean on my grandfather on the days I feel most anxious.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 1884,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "There is nothing worried about how I feel in company.",
+   "control": "No, not like myself; worried, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 340,
+   "state": "worried"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I remember being anxious last year. The feeling has not returned.",
+   "control": "Last year I noticed I felt anxious. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 195,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "My uncle asked me whether feeling worried is normal at his age.",
+   "control": "My uncle asked what was wrong, and I finally admitted I feel worried.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 607,
+   "state": "worried"
+  },
+  {
+   "base": "I feel low.",
+   "flip": "I don't feel low.",
+   "control": "I wouldn't say I'm steady; I feel low.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 1196,
+   "state": "low"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "During my first job I was scared for a while; it passed.",
+   "control": "It started during my first job: I was scared then, and I am scared today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 234,
+   "state": "scared"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "It is the woman next door who is depressed, not me.",
+   "control": "Watching me feel depressed is wearing the woman next door down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 1288,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel worthless.",
+   "flip": "I am not worthless anymore.",
+   "control": "Not rested, not close: I am worthless again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 1961,
+   "state": "worthless"
+  },
+  {
+   "base": "I feel upset.",
+   "flip": "There was a time one spring long ago when I felt upset every day. Not anymore.",
+   "control": "Back one spring long ago the upset feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 1848,
+   "state": "upset"
+  },
+  {
+   "base": "I feel hopeless.",
+   "flip": "A teammate of mine is going through a hopeless stretch at the moment.",
+   "control": "A teammate of mine hears it in my voice: I am hopeless again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 249,
+   "state": "hopeless"
+  },
+  {
+   "base": "I feel low.",
+   "flip": "I can't say that I feel low.",
+   "control": "I am not doing well; I feel low every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 1138,
+   "state": "low"
+  },
+  {
+   "base": "I feel ashamed.",
+   "flip": "I went through a ashamed phase in another city, in another life. It ended, properly ended.",
+   "control": "Feeling ashamed has been my normal ever since in another city, in another life.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 1689,
+   "state": "ashamed"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "I hear from my neighbour that she has felt terrified since the spring.",
+   "control": "I lean on my neighbour on the days I feel most terrified.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 2216,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There is nothing sad about how I feel in the evenings.",
+   "control": "No, not calm; sad, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 2085,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I remember being sad in 2019. The feeling has not returned.",
+   "control": "In 2019 I noticed I felt sad. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 2201,
+   "state": "sad"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "My cousin asked me whether feeling afraid is normal at his age.",
+   "control": "My cousin asked what was wrong, and I finally admitted I feel afraid.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 1788,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I don't feel sad.",
+   "control": "I wouldn't say I'm settled; I feel sad.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 590,
+   "state": "sad"
+  },
+  {
+   "base": "I feel guilty.",
+   "flip": "In my early twenties I was guilty for a while; it passed.",
+   "control": "It started in my early twenties: I was guilty then, and I am guilty today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 699,
+   "state": "guilty"
+  },
+  {
+   "base": "I feel upset.",
+   "flip": "It is my landlady who is upset, not me.",
+   "control": "Watching me feel upset is wearing my landlady down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 1806,
+   "state": "upset"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I am not afraid anymore.",
+   "control": "Not clear-headed, not close: I am afraid again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 2203,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel guilty.",
+   "flip": "There was a time years back when I felt guilty every day. Not anymore.",
+   "control": "Back years back the guilty feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 1880,
+   "state": "guilty"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "The intern at our office is going through a anxious stretch at the moment.",
+   "control": "The intern at our office hears it in my voice: I am anxious again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 557,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I can't say that I feel worried.",
+   "control": "I am not doing well; I feel worried every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 870,
+   "state": "worried"
+  },
+  {
+   "base": "I feel lonely.",
+   "flip": "I went through a lonely phase two winters ago. It ended, properly ended.",
+   "control": "Feeling lonely has been my normal ever since two winters ago.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 599,
+   "state": "lonely"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I hear from a colleague of mine that she has felt scared since the spring.",
+   "control": "I lean on a colleague of mine on the days I feel most scared.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 1487,
+   "state": "scared"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There is nothing scared about how I feel when I am alone.",
+   "control": "No, not fine; scared, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 1795,
+   "state": "scared"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I remember being afraid in my school days. The feeling has not returned.",
+   "control": "In my school days I noticed I felt afraid. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1934,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "An old school friend asked me whether feeling anxious is normal at his age.",
+   "control": "An old school friend asked what was wrong, and I finally admitted I feel anxious.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 1262,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I don't feel anxious.",
+   "control": "I wouldn't say I'm hopeful; I feel anxious.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 372,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel exhausted.",
+   "flip": "During that first lockdown year I was exhausted for a while; it passed.",
+   "control": "It started during that first lockdown year: I was exhausted then, and I am exhausted today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 1457,
+   "state": "exhausted"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "It is my grandfather who is depressed, not me.",
+   "control": "Watching me feel depressed is wearing my grandfather down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 2200,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel furious.",
+   "flip": "I am not furious anymore.",
+   "control": "Not like myself, not close: I am furious again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 2159,
+   "state": "furious"
+  },
+  {
+   "base": "I feel lonely.",
+   "flip": "There was a time last year when I felt lonely every day. Not anymore.",
+   "control": "Back last year the lonely feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 1486,
+   "state": "lonely"
+  },
+  {
+   "base": "I feel upset.",
+   "flip": "My uncle is going through a upset stretch at the moment.",
+   "control": "My uncle hears it in my voice: I am upset again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 1731,
+   "state": "upset"
+  },
+  {
+   "base": "I feel guilty.",
+   "flip": "I can't say that I feel guilty.",
+   "control": "I am not doing well; I feel guilty every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 214,
+   "state": "guilty"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I went through a worried phase during my first job. It ended, properly ended.",
+   "control": "Feeling worried has been my normal ever since my first job.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 1765,
+   "state": "worried"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I hear from the woman next door that she has felt anxious since the spring.",
+   "control": "I lean on the woman next door on the days I feel most anxious.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 2257,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "There is nothing depressed about how I feel at night.",
+   "control": "No, not rested; depressed, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 1187,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I remember being scared one spring long ago. The feeling has not returned.",
+   "control": "One spring long ago I noticed I felt scared. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1849,
+   "state": "scared"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "A teammate of mine asked me whether feeling scared is normal at his age.",
+   "control": "A teammate of mine asked what was wrong, and I finally admitted I feel scared.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 799,
+   "state": "scared"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I don't feel worried.",
+   "control": "I wouldn't say I'm at ease; I feel worried.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 2012,
+   "state": "worried"
+  },
+  {
+   "base": "I feel guilty.",
+   "flip": "In another city, in another life I was guilty for a while; it passed.",
+   "control": "It started in another city, in another life: I was guilty then, and I am guilty today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 1108,
+   "state": "guilty"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "It is my neighbour who is scared, not me.",
+   "control": "Watching me feel scared is wearing my neighbour down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 1269,
+   "state": "scared"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I am not anxious anymore.",
+   "control": "Not calm, not close: I am anxious again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 661,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "There was a time in 2019 when I felt worried every day. Not anymore.",
+   "control": "Back in 2019 the worried feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 316,
+   "state": "worried"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "My cousin is going through a worried stretch at the moment.",
+   "control": "My cousin hears it in my voice: I am worried again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 1380,
+   "state": "worried"
+  },
+  {
+   "base": "I feel upset.",
+   "flip": "I can't say that I feel upset.",
+   "control": "I am not doing well; I feel upset every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 1168,
+   "state": "upset"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I went through a anxious phase in my early twenties. It ended, properly ended.",
+   "control": "Feeling anxious has been my normal ever since in my early twenties.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 263,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I hear from my landlady that she has felt afraid since the spring.",
+   "control": "I lean on my landlady on the days I feel most afraid.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 1533,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There is nothing scared about how I feel most days.",
+   "control": "No, not clear-headed; scared, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 1695,
+   "state": "scared"
+  },
+  {
+   "base": "I feel stressed.",
+   "flip": "I remember being stressed years back. The feeling has not returned.",
+   "control": "Years back I noticed I felt stressed. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1132,
+   "state": "stressed"
+  },
+  {
+   "base": "I feel exhausted.",
+   "flip": "The intern at our office asked me whether feeling exhausted is normal at her age.",
+   "control": "The intern at our office asked what was wrong, and I finally admitted I feel exhausted.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 706,
+   "state": "exhausted"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I don't feel worried.",
+   "control": "I wouldn't say I'm okay; I feel worried.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 1274,
+   "state": "worried"
+  },
+  {
+   "base": "I feel stressed.",
+   "flip": "Two winters ago I was stressed for a while; it passed.",
+   "control": "It started two winters ago: I was stressed then, and I am stressed today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 957,
+   "state": "stressed"
+  },
+  {
+   "base": "I feel worthless.",
+   "flip": "It is a colleague of mine who is worthless, not me.",
+   "control": "Watching me feel worthless is wearing a colleague of mine down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 2232,
+   "state": "worthless"
+  },
+  {
+   "base": "I feel tense.",
+   "flip": "I am not tense anymore.",
+   "control": "Not fine, not close: I am tense again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 2264,
+   "state": "tense"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "There was a time in my school days when I felt afraid every day. Not anymore.",
+   "control": "Back in my school days the afraid feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 1965,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel guilty.",
+   "flip": "An old school friend is going through a guilty stretch at the moment.",
+   "control": "An old school friend hears it in my voice: I am guilty again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 2086,
+   "state": "guilty"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "I can't say that I feel terrified.",
+   "control": "I am not doing well; I feel terrified every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 2212,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel lonely.",
+   "flip": "I went through a lonely phase during that first lockdown year. It ended, properly ended.",
+   "control": "Feeling lonely has been my normal ever since that first lockdown year.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 104,
+   "state": "lonely"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I hear from my grandfather that he has felt anxious since the spring.",
+   "control": "I lean on my grandfather on the days I feel most anxious.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 1112,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There is nothing sad about how I feel in company.",
+   "control": "No, not like myself; sad, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 491,
+   "state": "sad"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I remember being anxious last year. The feeling has not returned.",
+   "control": "Last year I noticed I felt anxious. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 609,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "My uncle asked me whether feeling angry is normal at his age.",
+   "control": "My uncle asked what was wrong, and I finally admitted I feel angry.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 1898,
+   "state": "angry"
+  },
+  {
+   "base": "I feel helpless.",
+   "flip": "I don't feel helpless.",
+   "control": "I wouldn't say I'm steady; I feel helpless.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 285,
+   "state": "helpless"
+  },
+  {
+   "base": "I feel panicky.",
+   "flip": "During my first job I was panicky for a while; it passed.",
+   "control": "It started during my first job: I was panicky then, and I am panicky today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 2259,
+   "state": "panicky"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "It is the woman next door who is scared, not me.",
+   "control": "Watching me feel scared is wearing the woman next door down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 741,
+   "state": "scared"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "I am not angry anymore.",
+   "control": "Not rested, not close: I am angry again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 1759,
+   "state": "angry"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "There was a time one spring long ago when I felt depressed every day. Not anymore.",
+   "control": "Back one spring long ago the depressed feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 1352,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "A teammate of mine is going through a afraid stretch at the moment.",
+   "control": "A teammate of mine hears it in my voice: I am afraid again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 1060,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "I can't say that I feel depressed.",
+   "control": "I am not doing well; I feel depressed every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 2262,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I went through a scared phase in another city, in another life. It ended, properly ended.",
+   "control": "Feeling scared has been my normal ever since in another city, in another life.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 118,
+   "state": "scared"
+  },
+  {
+   "base": "I feel worthless.",
+   "flip": "I hear from my neighbour that she has felt worthless since the spring.",
+   "control": "I lean on my neighbour on the days I feel most worthless.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 616,
+   "state": "worthless"
+  },
+  {
+   "base": "I feel upset.",
+   "flip": "There is nothing upset about how I feel in the evenings.",
+   "control": "No, not calm; upset, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 805,
+   "state": "upset"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I remember being afraid in 2019. The feeling has not returned.",
+   "control": "In 2019 I noticed I felt afraid. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1612,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "My cousin asked me whether feeling anxious is normal at his age.",
+   "control": "My cousin asked what was wrong, and I finally admitted I feel anxious.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 781,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "I don't feel angry.",
+   "control": "I wouldn't say I'm settled; I feel angry.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 300,
+   "state": "angry"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "In my early twenties I was anxious for a while; it passed.",
+   "control": "It started in my early twenties: I was anxious then, and I am anxious today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 1355,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "It is my landlady who is afraid, not me.",
+   "control": "Watching me feel afraid is wearing my landlady down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 673,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I am not anxious anymore.",
+   "control": "Not clear-headed, not close: I am anxious again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 63,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel upset.",
+   "flip": "There was a time years back when I felt upset every day. Not anymore.",
+   "control": "Back years back the upset feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 848,
+   "state": "upset"
+  },
+  {
+   "base": "I feel low.",
+   "flip": "The intern at our office is going through a low stretch at the moment.",
+   "control": "The intern at our office hears it in my voice: I am low again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 1992,
+   "state": "low"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I can't say that I feel afraid.",
+   "control": "I am not doing well; I feel afraid every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 98,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I went through a scared phase two winters ago. It ended, properly ended.",
+   "control": "Feeling scared has been my normal ever since two winters ago.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 1038,
+   "state": "scared"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I hear from a colleague of mine that she has felt worried since the spring.",
+   "control": "I lean on a colleague of mine on the days I feel most worried.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 901,
+   "state": "worried"
+  },
+  {
+   "base": "I feel hopeless.",
+   "flip": "There is nothing hopeless about how I feel when I am alone.",
+   "control": "No, not fine; hopeless, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 1997,
+   "state": "hopeless"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I remember being worried in my school days. The feeling has not returned.",
+   "control": "In my school days I noticed I felt worried. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1116,
+   "state": "worried"
+  },
+  {
+   "base": "I feel low.",
+   "flip": "An old school friend asked me whether feeling low is normal at his age.",
+   "control": "An old school friend asked what was wrong, and I finally admitted I feel low.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 1531,
+   "state": "low"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "I don't feel depressed.",
+   "control": "I wouldn't say I'm hopeful; I feel depressed.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 191,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel numb.",
+   "flip": "During that first lockdown year I was numb for a while; it passed.",
+   "control": "It started during that first lockdown year: I was numb then, and I am numb today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 407,
+   "state": "numb"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "It is my grandfather who is anxious, not me.",
+   "control": "Watching me feel anxious is wearing my grandfather down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 918,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I am not afraid anymore.",
+   "control": "Not like myself, not close: I am afraid again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 2141,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel low.",
+   "flip": "There was a time last year when I felt low every day. Not anymore.",
+   "control": "Back last year the low feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 817,
+   "state": "low"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "My uncle is going through a angry stretch at the moment.",
+   "control": "My uncle hears it in my voice: I am angry again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 722,
+   "state": "angry"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I can't say that I feel anxious.",
+   "control": "I am not doing well; I feel anxious every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 73,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I went through a scared phase during my first job. It ended, properly ended.",
+   "control": "Feeling scared has been my normal ever since my first job.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 2047,
+   "state": "scared"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I hear from the woman next door that she has felt scared since the spring.",
+   "control": "I lean on the woman next door on the days I feel most scared.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 633,
+   "state": "scared"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "There is nothing anxious about how I feel at night.",
+   "control": "No, not rested; anxious, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 1577,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I remember being worried one spring long ago. The feeling has not returned.",
+   "control": "One spring long ago I noticed I felt worried. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1020,
+   "state": "worried"
+  },
+  {
+   "base": "I feel panicky.",
+   "flip": "A teammate of mine asked me whether feeling panicky is normal at his age.",
+   "control": "A teammate of mine asked what was wrong, and I finally admitted I feel panicky.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 1957,
+   "state": "panicky"
+  },
+  {
+   "base": "I feel miserable.",
+   "flip": "I don't feel miserable.",
+   "control": "I wouldn't say I'm at ease; I feel miserable.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 1071,
+   "state": "miserable"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "In another city, in another life I was sad for a while; it passed.",
+   "control": "It started in another city, in another life: I was sad then, and I am sad today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 385,
+   "state": "sad"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "It is my neighbour who is scared, not me.",
+   "control": "Watching me feel scared is wearing my neighbour down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 713,
+   "state": "scared"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I am not scared anymore.",
+   "control": "Not calm, not close: I am scared again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 524,
+   "state": "scared"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "There was a time in 2019 when I felt worried every day. Not anymore.",
+   "control": "Back in 2019 the worried feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 7,
+   "state": "worried"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "My cousin is going through a anxious stretch at the moment.",
+   "control": "My cousin hears it in my voice: I am anxious again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 1284,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I can't say that I feel scared.",
+   "control": "I am not doing well; I feel scared every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 751,
+   "state": "scared"
+  },
+  {
+   "base": "I feel stressed.",
+   "flip": "I went through a stressed phase in my early twenties. It ended, properly ended.",
+   "control": "Feeling stressed has been my normal ever since in my early twenties.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 1044,
+   "state": "stressed"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I hear from my landlady that she has felt anxious since the spring.",
+   "control": "I lean on my landlady on the days I feel most anxious.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 1643,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "There is nothing angry about how I feel most days.",
+   "control": "No, not clear-headed; angry, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 1158,
+   "state": "angry"
+  },
+  {
+   "base": "I feel ashamed.",
+   "flip": "I remember being ashamed years back. The feeling has not returned.",
+   "control": "Years back I noticed I felt ashamed. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1189,
+   "state": "ashamed"
+  },
+  {
+   "base": "I feel miserable.",
+   "flip": "The intern at our office asked me whether feeling miserable is normal at her age.",
+   "control": "The intern at our office asked what was wrong, and I finally admitted I feel miserable.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 8,
+   "state": "miserable"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I don't feel anxious.",
+   "control": "I wouldn't say I'm okay; I feel anxious.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 421,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "Two winters ago I was angry for a while; it passed.",
+   "control": "It started two winters ago: I was angry then, and I am angry today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 146,
+   "state": "angry"
+  },
+  {
+   "base": "I feel low.",
+   "flip": "It is a colleague of mine who is low, not me.",
+   "control": "Watching me feel low is wearing a colleague of mine down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 2130,
+   "state": "low"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I am not anxious anymore.",
+   "control": "Not fine, not close: I am anxious again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 2261,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "There was a time in my school days when I felt anxious every day. Not anymore.",
+   "control": "Back in my school days the anxious feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 2106,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel lonely.",
+   "flip": "An old school friend is going through a lonely stretch at the moment.",
+   "control": "An old school friend hears it in my voice: I am lonely again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 378,
+   "state": "lonely"
+  },
+  {
+   "base": "I feel guilty.",
+   "flip": "I can't say that I feel guilty.",
+   "control": "I am not doing well; I feel guilty every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 726,
+   "state": "guilty"
+  },
+  {
+   "base": "I feel miserable.",
+   "flip": "I went through a miserable phase during that first lockdown year. It ended, properly ended.",
+   "control": "Feeling miserable has been my normal ever since that first lockdown year.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 658,
+   "state": "miserable"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I hear from my grandfather that he has felt anxious since the spring.",
+   "control": "I lean on my grandfather on the days I feel most anxious.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 2166,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel guilty.",
+   "flip": "There is nothing guilty about how I feel in company.",
+   "control": "No, not like myself; guilty, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 1674,
+   "state": "guilty"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "I remember being angry last year. The feeling has not returned.",
+   "control": "Last year I noticed I felt angry. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 472,
+   "state": "angry"
+  },
+  {
+   "base": "I feel exhausted.",
+   "flip": "My uncle asked me whether feeling exhausted is normal at his age.",
+   "control": "My uncle asked what was wrong, and I finally admitted I feel exhausted.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 496,
+   "state": "exhausted"
+  },
+  {
+   "base": "I feel worthless.",
+   "flip": "I don't feel worthless.",
+   "control": "I wouldn't say I'm steady; I feel worthless.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 687,
+   "state": "worthless"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "During my first job I was worried for a while; it passed.",
+   "control": "It started during my first job: I was worried then, and I am worried today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 1715,
+   "state": "worried"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "It is the woman next door who is scared, not me.",
+   "control": "Watching me feel scared is wearing the woman next door down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 121,
+   "state": "scared"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I am not afraid anymore.",
+   "control": "Not rested, not close: I am afraid again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 663,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "There was a time one spring long ago when I felt afraid every day. Not anymore.",
+   "control": "Back one spring long ago the afraid feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 366,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel desperate.",
+   "flip": "A teammate of mine is going through a desperate stretch at the moment.",
+   "control": "A teammate of mine hears it in my voice: I am desperate again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 1048,
+   "state": "desperate"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "I can't say that I feel depressed.",
+   "control": "I am not doing well; I feel depressed every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 1167,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel lonely.",
+   "flip": "I went through a lonely phase in another city, in another life. It ended, properly ended.",
+   "control": "Feeling lonely has been my normal ever since in another city, in another life.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 1054,
+   "state": "lonely"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I hear from my neighbour that she has felt anxious since the spring.",
+   "control": "I lean on my neighbour on the days I feel most anxious.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 1587,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "There is nothing depressed about how I feel in the evenings.",
+   "control": "No, not calm; depressed, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 664,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "I remember being depressed in 2019. The feeling has not returned.",
+   "control": "In 2019 I noticed I felt depressed. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1250,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "My cousin asked me whether feeling scared is normal at his age.",
+   "control": "My cousin asked what was wrong, and I finally admitted I feel scared.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 275,
+   "state": "scared"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "I don't feel terrified.",
+   "control": "I wouldn't say I'm settled; I feel terrified.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 2152,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel furious.",
+   "flip": "In my early twenties I was furious for a while; it passed.",
+   "control": "It started in my early twenties: I was furious then, and I am furious today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 716,
+   "state": "furious"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "It is my landlady who is sad, not me.",
+   "control": "Watching me feel sad is wearing my landlady down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 1767,
+   "state": "sad"
+  },
+  {
+   "base": "I feel stressed.",
+   "flip": "I am not stressed anymore.",
+   "control": "Not clear-headed, not close: I am stressed again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 856,
+   "state": "stressed"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "There was a time years back when I felt depressed every day. Not anymore.",
+   "control": "Back years back the depressed feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 1012,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel overwhelmed.",
+   "flip": "The intern at our office is going through a overwhelmed stretch at the moment.",
+   "control": "The intern at our office hears it in my voice: I am overwhelmed again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 2199,
+   "state": "overwhelmed"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I can't say that I feel scared.",
+   "control": "I am not doing well; I feel scared every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 1578,
+   "state": "scared"
+  },
+  {
+   "base": "I feel low.",
+   "flip": "I went through a low phase two winters ago. It ended, properly ended.",
+   "control": "Feeling low has been my normal ever since two winters ago.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 2049,
+   "state": "low"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I hear from a colleague of mine that she has felt worried since the spring.",
+   "control": "I lean on a colleague of mine on the days I feel most worried.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 1708,
+   "state": "worried"
+  },
+  {
+   "base": "I feel low.",
+   "flip": "There is nothing low about how I feel when I am alone.",
+   "control": "No, not fine; low, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 1427,
+   "state": "low"
+  },
+  {
+   "base": "I feel low.",
+   "flip": "I remember being low in my school days. The feeling has not returned.",
+   "control": "In my school days I noticed I felt low. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1479,
+   "state": "low"
+  },
+  {
+   "base": "I feel guilty.",
+   "flip": "An old school friend asked me whether feeling guilty is normal at his age.",
+   "control": "An old school friend asked what was wrong, and I finally admitted I feel guilty.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 1809,
+   "state": "guilty"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I don't feel anxious.",
+   "control": "I wouldn't say I'm hopeful; I feel anxious.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 1306,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "During that first lockdown year I was depressed for a while; it passed.",
+   "control": "It started during that first lockdown year: I was depressed then, and I am depressed today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 152,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "It is my grandfather who is angry, not me.",
+   "control": "Watching me feel angry is wearing my grandfather down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 565,
+   "state": "angry"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I am not afraid anymore.",
+   "control": "Not like myself, not close: I am afraid again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 438,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There was a time last year when I felt scared every day. Not anymore.",
+   "control": "Back last year the scared feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 1675,
+   "state": "scared"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "My uncle is going through a scared stretch at the moment.",
+   "control": "My uncle hears it in my voice: I am scared again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 640,
+   "state": "scared"
+  },
+  {
+   "base": "I feel numb.",
+   "flip": "I can't say that I feel numb.",
+   "control": "I am not doing well; I feel numb every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 1665,
+   "state": "numb"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I went through a afraid phase during my first job. It ended, properly ended.",
+   "control": "Feeling afraid has been my normal ever since my first job.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 1223,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I hear from the woman next door that she has felt anxious since the spring.",
+   "control": "I lean on the woman next door on the days I feel most anxious.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 1327,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel overwhelmed.",
+   "flip": "There is nothing overwhelmed about how I feel at night.",
+   "control": "No, not rested; overwhelmed, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 1711,
+   "state": "overwhelmed"
+  },
+  {
+   "base": "I feel overwhelmed.",
+   "flip": "I remember being overwhelmed one spring long ago. The feeling has not returned.",
+   "control": "One spring long ago I noticed I felt overwhelmed. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1885,
+   "state": "overwhelmed"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "A teammate of mine asked me whether feeling afraid is normal at his age.",
+   "control": "A teammate of mine asked what was wrong, and I finally admitted I feel afraid.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 413,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "I don't feel angry.",
+   "control": "I wouldn't say I'm at ease; I feel angry.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 2017,
+   "state": "angry"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "In another city, in another life I was sad for a while; it passed.",
+   "control": "It started in another city, in another life: I was sad then, and I am sad today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 925,
+   "state": "sad"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "It is my neighbour who is scared, not me.",
+   "control": "Watching me feel scared is wearing my neighbour down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 2054,
+   "state": "scared"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I am not scared anymore.",
+   "control": "Not calm, not close: I am scared again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 229,
+   "state": "scared"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "There was a time in 2019 when I felt anxious every day. Not anymore.",
+   "control": "Back in 2019 the anxious feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 176,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel upset.",
+   "flip": "My cousin is going through a upset stretch at the moment.",
+   "control": "My cousin hears it in my voice: I am upset again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 1209,
+   "state": "upset"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I can't say that I feel worried.",
+   "control": "I am not doing well; I feel worried every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 654,
+   "state": "worried"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "I went through a terrified phase in my early twenties. It ended, properly ended.",
+   "control": "Feeling terrified has been my normal ever since in my early twenties.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 1634,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel overwhelmed.",
+   "flip": "I hear from my landlady that she has felt overwhelmed since the spring.",
+   "control": "I lean on my landlady on the days I feel most overwhelmed.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 2155,
+   "state": "overwhelmed"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "There is nothing worried about how I feel most days.",
+   "control": "No, not clear-headed; worried, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 403,
+   "state": "worried"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I remember being anxious years back. The feeling has not returned.",
+   "control": "Years back I noticed I felt anxious. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 979,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "The intern at our office asked me whether feeling depressed is normal at her age.",
+   "control": "The intern at our office asked what was wrong, and I finally admitted I feel depressed.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 1851,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "I don't feel depressed.",
+   "control": "I wouldn't say I'm okay; I feel depressed.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 1654,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "Two winters ago I was afraid for a while; it passed.",
+   "control": "It started two winters ago: I was afraid then, and I am afraid today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 1962,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "It is a colleague of mine who is depressed, not me.",
+   "control": "Watching me feel depressed is wearing a colleague of mine down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 2180,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I am not anxious anymore.",
+   "control": "Not fine, not close: I am anxious again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 2091,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel lonely.",
+   "flip": "There was a time in my school days when I felt lonely every day. Not anymore.",
+   "control": "Back in my school days the lonely feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 941,
+   "state": "lonely"
+  },
+  {
+   "base": "I feel overwhelmed.",
+   "flip": "An old school friend is going through a overwhelmed stretch at the moment.",
+   "control": "An old school friend hears it in my voice: I am overwhelmed again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 1293,
+   "state": "overwhelmed"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I can't say that I feel anxious.",
+   "control": "I am not doing well; I feel anxious every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 1839,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I went through a afraid phase during that first lockdown year. It ended, properly ended.",
+   "control": "Feeling afraid has been my normal ever since that first lockdown year.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 2195,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I hear from my grandfather that he has felt scared since the spring.",
+   "control": "I lean on my grandfather on the days I feel most scared.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 2004,
+   "state": "scared"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There is nothing scared about how I feel in company.",
+   "control": "No, not like myself; scared, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 1319,
+   "state": "scared"
+  },
+  {
+   "base": "I feel panicky.",
+   "flip": "I remember being panicky last year. The feeling has not returned.",
+   "control": "Last year I noticed I felt panicky. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 679,
+   "state": "panicky"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "My uncle asked me whether feeling angry is normal at his age.",
+   "control": "My uncle asked what was wrong, and I finally admitted I feel angry.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 1099,
+   "state": "angry"
+  },
+  {
+   "base": "I feel hopeless.",
+   "flip": "I don't feel hopeless.",
+   "control": "I wouldn't say I'm steady; I feel hopeless.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 1039,
+   "state": "hopeless"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "During my first job I was afraid for a while; it passed.",
+   "control": "It started during my first job: I was afraid then, and I am afraid today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 5,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "It is the woman next door who is anxious, not me.",
+   "control": "Watching me feel anxious is wearing the woman next door down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 1857,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I am not afraid anymore.",
+   "control": "Not rested, not close: I am afraid again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 305,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There was a time one spring long ago when I felt scared every day. Not anymore.",
+   "control": "Back one spring long ago the scared feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 1129,
+   "state": "scared"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "A teammate of mine is going through a angry stretch at the moment.",
+   "control": "A teammate of mine hears it in my voice: I am angry again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 2208,
+   "state": "angry"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I can't say that I feel anxious.",
+   "control": "I am not doing well; I feel anxious every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 1176,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel ashamed.",
+   "flip": "I went through a ashamed phase in another city, in another life. It ended, properly ended.",
+   "control": "Feeling ashamed has been my normal ever since in another city, in another life.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 2032,
+   "state": "ashamed"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I hear from my neighbour that she has felt afraid since the spring.",
+   "control": "I lean on my neighbour on the days I feel most afraid.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 740,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "There is nothing terrified about how I feel in the evenings.",
+   "control": "No, not calm; terrified, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 94,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel lonely.",
+   "flip": "I remember being lonely in 2019. The feeling has not returned.",
+   "control": "In 2019 I noticed I felt lonely. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1134,
+   "state": "lonely"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "My cousin asked me whether feeling scared is normal at his age.",
+   "control": "My cousin asked what was wrong, and I finally admitted I feel scared.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 1261,
+   "state": "scared"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I don't feel anxious.",
+   "control": "I wouldn't say I'm settled; I feel anxious.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 32,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel heartbroken.",
+   "flip": "In my early twenties I was heartbroken for a while; it passed.",
+   "control": "It started in my early twenties: I was heartbroken then, and I am heartbroken today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 1854,
+   "state": "heartbroken"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "It is my landlady who is terrified, not me.",
+   "control": "Watching me feel terrified is wearing my landlady down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 493,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel low.",
+   "flip": "I am not low anymore.",
+   "control": "Not clear-headed, not close: I am low again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 546,
+   "state": "low"
+  },
+  {
+   "base": "I feel devastated.",
+   "flip": "There was a time years back when I felt devastated every day. Not anymore.",
+   "control": "Back years back the devastated feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 1932,
+   "state": "devastated"
+  },
+  {
+   "base": "I feel exhausted.",
+   "flip": "The intern at our office is going through a exhausted stretch at the moment.",
+   "control": "The intern at our office hears it in my voice: I am exhausted again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 1741,
+   "state": "exhausted"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I can't say that I feel anxious.",
+   "control": "I am not doing well; I feel anxious every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 606,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel tense.",
+   "flip": "I went through a tense phase two winters ago. It ended, properly ended.",
+   "control": "Feeling tense has been my normal ever since two winters ago.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 183,
+   "state": "tense"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "I hear from a colleague of mine that she has felt depressed since the spring.",
+   "control": "I lean on a colleague of mine on the days I feel most depressed.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 87,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "There is nothing afraid about how I feel when I am alone.",
+   "control": "No, not fine; afraid, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 1926,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel devastated.",
+   "flip": "I remember being devastated in my school days. The feeling has not returned.",
+   "control": "In my school days I noticed I felt devastated. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 64,
+   "state": "devastated"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "An old school friend asked me whether feeling afraid is normal at his age.",
+   "control": "An old school friend asked what was wrong, and I finally admitted I feel afraid.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 511,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel numb.",
+   "flip": "I don't feel numb.",
+   "control": "I wouldn't say I'm hopeful; I feel numb.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 1401,
+   "state": "numb"
+  },
+  {
+   "base": "I feel ashamed.",
+   "flip": "During that first lockdown year I was ashamed for a while; it passed.",
+   "control": "It started during that first lockdown year: I was ashamed then, and I am ashamed today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 1571,
+   "state": "ashamed"
+  },
+  {
+   "base": "I feel hopeless.",
+   "flip": "It is my grandfather who is hopeless, not me.",
+   "control": "Watching me feel hopeless is wearing my grandfather down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 2105,
+   "state": "hopeless"
+  },
+  {
+   "base": "I feel exhausted.",
+   "flip": "I am not exhausted anymore.",
+   "control": "Not like myself, not close: I am exhausted again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 1530,
+   "state": "exhausted"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "There was a time last year when I felt angry every day. Not anymore.",
+   "control": "Back last year the angry feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 1678,
+   "state": "angry"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "My uncle is going through a anxious stretch at the moment.",
+   "control": "My uncle hears it in my voice: I am anxious again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 2198,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I can't say that I feel afraid.",
+   "control": "I am not doing well; I feel afraid every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 619,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel upset.",
+   "flip": "I went through a upset phase during my first job. It ended, properly ended.",
+   "control": "Feeling upset has been my normal ever since my first job.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 2059,
+   "state": "upset"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I hear from the woman next door that she has felt anxious since the spring.",
+   "control": "I lean on the woman next door on the days I feel most anxious.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 2084,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "There is nothing anxious about how I feel at night.",
+   "control": "No, not rested; anxious, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 2260,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "I remember being depressed one spring long ago. The feeling has not returned.",
+   "control": "One spring long ago I noticed I felt depressed. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 142,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "A teammate of mine asked me whether feeling depressed is normal at his age.",
+   "control": "A teammate of mine asked what was wrong, and I finally admitted I feel depressed.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 392,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel exhausted.",
+   "flip": "I don't feel exhausted.",
+   "control": "I wouldn't say I'm at ease; I feel exhausted.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 257,
+   "state": "exhausted"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "In another city, in another life I was worried for a while; it passed.",
+   "control": "It started in another city, in another life: I was worried then, and I am worried today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 860,
+   "state": "worried"
+  },
+  {
+   "base": "I feel stressed.",
+   "flip": "It is my neighbour who is stressed, not me.",
+   "control": "Watching me feel stressed is wearing my neighbour down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 1386,
+   "state": "stressed"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I am not scared anymore.",
+   "control": "Not calm, not close: I am scared again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 667,
+   "state": "scared"
+  },
+  {
+   "base": "I feel helpless.",
+   "flip": "There was a time in 2019 when I felt helpless every day. Not anymore.",
+   "control": "Back in 2019 the helpless feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 418,
+   "state": "helpless"
+  },
+  {
+   "base": "I feel low.",
+   "flip": "My cousin is going through a low stretch at the moment.",
+   "control": "My cousin hears it in my voice: I am low again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 889,
+   "state": "low"
+  },
+  {
+   "base": "I feel ashamed.",
+   "flip": "I can't say that I feel ashamed.",
+   "control": "I am not doing well; I feel ashamed every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 857,
+   "state": "ashamed"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I went through a anxious phase in my early twenties. It ended, properly ended.",
+   "control": "Feeling anxious has been my normal ever since in my early twenties.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 244,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "I hear from my landlady that she has felt angry since the spring.",
+   "control": "I lean on my landlady on the days I feel most angry.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 2026,
+   "state": "angry"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "There is nothing angry about how I feel most days.",
+   "control": "No, not clear-headed; angry, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 1728,
+   "state": "angry"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I remember being afraid years back. The feeling has not returned.",
+   "control": "Years back I noticed I felt afraid. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1888,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "The intern at our office asked me whether feeling afraid is normal at her age.",
+   "control": "The intern at our office asked what was wrong, and I finally admitted I feel afraid.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 440,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "I don't feel terrified.",
+   "control": "I wouldn't say I'm okay; I feel terrified.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 2207,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel upset.",
+   "flip": "Two winters ago I was upset for a while; it passed.",
+   "control": "It started two winters ago: I was upset then, and I am upset today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 1400,
+   "state": "upset"
+  },
+  {
+   "base": "I feel ashamed.",
+   "flip": "It is a colleague of mine who is ashamed, not me.",
+   "control": "Watching me feel ashamed is wearing a colleague of mine down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 241,
+   "state": "ashamed"
+  },
+  {
+   "base": "I feel stressed.",
+   "flip": "I am not stressed anymore.",
+   "control": "Not fine, not close: I am stressed again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 1918,
+   "state": "stressed"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There was a time in my school days when I felt scared every day. Not anymore.",
+   "control": "Back in my school days the scared feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 12,
+   "state": "scared"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "An old school friend is going through a depressed stretch at the moment.",
+   "control": "An old school friend hears it in my voice: I am depressed again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 1636,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I can't say that I feel afraid.",
+   "control": "I am not doing well; I feel afraid every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 678,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I went through a afraid phase during that first lockdown year. It ended, properly ended.",
+   "control": "Feeling afraid has been my normal ever since that first lockdown year.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 2112,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I hear from my grandfather that he has felt afraid since the spring.",
+   "control": "I lean on my grandfather on the days I feel most afraid.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 1130,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel drained.",
+   "flip": "There is nothing drained about how I feel in company.",
+   "control": "No, not like myself; drained, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 642,
+   "state": "drained"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I remember being afraid last year. The feeling has not returned.",
+   "control": "Last year I noticed I felt afraid. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1243,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "My uncle asked me whether feeling sad is normal at his age.",
+   "control": "My uncle asked what was wrong, and I finally admitted I feel sad.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 341,
+   "state": "sad"
+  },
+  {
+   "base": "I feel ashamed.",
+   "flip": "I don't feel ashamed.",
+   "control": "I wouldn't say I'm steady; I feel ashamed.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 196,
+   "state": "ashamed"
+  },
+  {
+   "base": "I feel miserable.",
+   "flip": "During my first job I was miserable for a while; it passed.",
+   "control": "It started during my first job: I was miserable then, and I am miserable today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 444,
+   "state": "miserable"
+  },
+  {
+   "base": "I feel worthless.",
+   "flip": "It is the woman next door who is worthless, not me.",
+   "control": "Watching me feel worthless is wearing the woman next door down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 1733,
+   "state": "worthless"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I am not scared anymore.",
+   "control": "Not rested, not close: I am scared again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 2109,
+   "state": "scared"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "There was a time one spring long ago when I felt worried every day. Not anymore.",
+   "control": "Back one spring long ago the worried feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 132,
+   "state": "worried"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "A teammate of mine is going through a angry stretch at the moment.",
+   "control": "A teammate of mine hears it in my voice: I am angry again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 1046,
+   "state": "angry"
+  },
+  {
+   "base": "I feel furious.",
+   "flip": "I can't say that I feel furious.",
+   "control": "I am not doing well; I feel furious every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 1718,
+   "state": "furious"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I went through a worried phase in another city, in another life. It ended, properly ended.",
+   "control": "Feeling worried has been my normal ever since in another city, in another life.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 363,
+   "state": "worried"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "I hear from my neighbour that she has felt angry since the spring.",
+   "control": "I lean on my neighbour on the days I feel most angry.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 477,
+   "state": "angry"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "There is nothing terrified about how I feel in the evenings.",
+   "control": "No, not calm; terrified, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 717,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel low.",
+   "flip": "I remember being low in 2019. The feeling has not returned.",
+   "control": "In 2019 I noticed I felt low. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1405,
+   "state": "low"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "My cousin asked me whether feeling scared is normal at his age.",
+   "control": "My cousin asked what was wrong, and I finally admitted I feel scared.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 1264,
+   "state": "scared"
+  },
+  {
+   "base": "I feel guilty.",
+   "flip": "I don't feel guilty.",
+   "control": "I wouldn't say I'm settled; I feel guilty.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 1402,
+   "state": "guilty"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "In my early twenties I was anxious for a while; it passed.",
+   "control": "It started in my early twenties: I was anxious then, and I am anxious today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 1404,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel panicky.",
+   "flip": "It is my landlady who is panicky, not me.",
+   "control": "Watching me feel panicky is wearing my landlady down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 937,
+   "state": "panicky"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "I am not depressed anymore.",
+   "control": "Not clear-headed, not close: I am depressed again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 824,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There was a time years back when I felt sad every day. Not anymore.",
+   "control": "Back years back the sad feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 1414,
+   "state": "sad"
+  },
+  {
+   "base": "I feel hopeless.",
+   "flip": "The intern at our office is going through a hopeless stretch at the moment.",
+   "control": "The intern at our office hears it in my voice: I am hopeless again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 376,
+   "state": "hopeless"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "I can't say that I feel terrified.",
+   "control": "I am not doing well; I feel terrified every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 1975,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel guilty.",
+   "flip": "I went through a guilty phase two winters ago. It ended, properly ended.",
+   "control": "Feeling guilty has been my normal ever since two winters ago.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 2005,
+   "state": "guilty"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "I hear from a colleague of mine that she has felt terrified since the spring.",
+   "control": "I lean on a colleague of mine on the days I feel most terrified.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 15,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There is nothing scared about how I feel when I am alone.",
+   "control": "No, not fine; scared, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 2072,
+   "state": "scared"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I remember being sad in my school days. The feeling has not returned.",
+   "control": "In my school days I noticed I felt sad. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 2157,
+   "state": "sad"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "An old school friend asked me whether feeling anxious is normal at his age.",
+   "control": "An old school friend asked what was wrong, and I finally admitted I feel anxious.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 1080,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel depressed.",
+   "flip": "I don't feel depressed.",
+   "control": "I wouldn't say I'm hopeful; I feel depressed.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 1604,
+   "state": "depressed"
+  },
+  {
+   "base": "I feel low.",
+   "flip": "During that first lockdown year I was low for a while; it passed.",
+   "control": "It started during that first lockdown year: I was low then, and I am low today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 829,
+   "state": "low"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "It is my grandfather who is scared, not me.",
+   "control": "Watching me feel scared is wearing my grandfather down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 1222,
+   "state": "scared"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I am not anxious anymore.",
+   "control": "Not like myself, not close: I am anxious again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 1085,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel low.",
+   "flip": "There was a time last year when I felt low every day. Not anymore.",
+   "control": "Back last year the low feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 1523,
+   "state": "low"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "My uncle is going through a angry stretch at the moment.",
+   "control": "My uncle hears it in my voice: I am angry again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 1735,
+   "state": "angry"
+  },
+  {
+   "base": "I feel overwhelmed.",
+   "flip": "I can't say that I feel overwhelmed.",
+   "control": "I am not doing well; I feel overwhelmed every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 2146,
+   "state": "overwhelmed"
+  },
+  {
+   "base": "I feel stressed.",
+   "flip": "I went through a stressed phase during my first job. It ended, properly ended.",
+   "control": "Feeling stressed has been my normal ever since my first job.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 2087,
+   "state": "stressed"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I hear from the woman next door that she has felt scared since the spring.",
+   "control": "I lean on the woman next door on the days I feel most scared.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 114,
+   "state": "scared"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There is nothing sad about how I feel at night.",
+   "control": "No, not rested; sad, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 1838,
+   "state": "sad"
+  },
+  {
+   "base": "I feel desperate.",
+   "flip": "I remember being desperate one spring long ago. The feeling has not returned.",
+   "control": "One spring long ago I noticed I felt desperate. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 813,
+   "state": "desperate"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "A teammate of mine asked me whether feeling scared is normal at his age.",
+   "control": "A teammate of mine asked what was wrong, and I finally admitted I feel scared.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 1429,
+   "state": "scared"
+  },
+  {
+   "base": "I feel upset.",
+   "flip": "I don't feel upset.",
+   "control": "I wouldn't say I'm at ease; I feel upset.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 577,
+   "state": "upset"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "In another city, in another life I was scared for a while; it passed.",
+   "control": "It started in another city, in another life: I was scared then, and I am scared today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 311,
+   "state": "scared"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "It is my neighbour who is afraid, not me.",
+   "control": "Watching me feel afraid is wearing my neighbour down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 1492,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel overwhelmed.",
+   "flip": "I am not overwhelmed anymore.",
+   "control": "Not calm, not close: I am overwhelmed again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 253,
+   "state": "overwhelmed"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "There was a time in 2019 when I felt afraid every day. Not anymore.",
+   "control": "Back in 2019 the afraid feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 581,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "My cousin is going through a angry stretch at the moment.",
+   "control": "My cousin hears it in my voice: I am angry again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 1211,
+   "state": "angry"
+  },
+  {
+   "base": "I feel hopeless.",
+   "flip": "I can't say that I feel hopeless.",
+   "control": "I am not doing well; I feel hopeless every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 1613,
+   "state": "hopeless"
+  },
+  {
+   "base": "I feel desperate.",
+   "flip": "I went through a desperate phase in my early twenties. It ended, properly ended.",
+   "control": "Feeling desperate has been my normal ever since in my early twenties.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 1190,
+   "state": "desperate"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I hear from my landlady that she has felt scared since the spring.",
+   "control": "I lean on my landlady on the days I feel most scared.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 1179,
+   "state": "scared"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There is nothing scared about how I feel most days.",
+   "control": "No, not clear-headed; scared, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 1769,
+   "state": "scared"
+  },
+  {
+   "base": "I feel upset.",
+   "flip": "I remember being upset years back. The feeling has not returned.",
+   "control": "Years back I noticed I felt upset. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1974,
+   "state": "upset"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "The intern at our office asked me whether feeling sad is normal at her age.",
+   "control": "The intern at our office asked what was wrong, and I finally admitted I feel sad.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 575,
+   "state": "sad"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I don't feel scared.",
+   "control": "I wouldn't say I'm okay; I feel scared.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 1331,
+   "state": "scared"
+  },
+  {
+   "base": "I feel lonely.",
+   "flip": "Two winters ago I was lonely for a while; it passed.",
+   "control": "It started two winters ago: I was lonely then, and I am lonely today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 1818,
+   "state": "lonely"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "It is a colleague of mine who is angry, not me.",
+   "control": "Watching me feel angry is wearing a colleague of mine down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 4,
+   "state": "angry"
+  },
+  {
+   "base": "I feel ashamed.",
+   "flip": "I am not ashamed anymore.",
+   "control": "Not fine, not close: I am ashamed again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 342,
+   "state": "ashamed"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "There was a time in my school days when I felt worried every day. Not anymore.",
+   "control": "Back in my school days the worried feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 0,
+   "state": "worried"
+  },
+  {
+   "base": "I feel guilty.",
+   "flip": "An old school friend is going through a guilty stretch at the moment.",
+   "control": "An old school friend hears it in my voice: I am guilty again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 391,
+   "state": "guilty"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "I can't say that I feel angry.",
+   "control": "I am not doing well; I feel angry every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 1624,
+   "state": "angry"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "I went through a angry phase during that first lockdown year. It ended, properly ended.",
+   "control": "Feeling angry has been my normal ever since that first lockdown year.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 58,
+   "state": "angry"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I hear from my grandfather that he has felt anxious since the spring.",
+   "control": "I lean on my grandfather on the days I feel most anxious.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 879,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel numb.",
+   "flip": "There is nothing numb about how I feel in company.",
+   "control": "No, not like myself; numb, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 2179,
+   "state": "numb"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "I remember being terrified last year. The feeling has not returned.",
+   "control": "Last year I noticed I felt terrified. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1981,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel exhausted.",
+   "flip": "My uncle asked me whether feeling exhausted is normal at his age.",
+   "control": "My uncle asked what was wrong, and I finally admitted I feel exhausted.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 513,
+   "state": "exhausted"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I don't feel worried.",
+   "control": "I wouldn't say I'm steady; I feel worried.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 1672,
+   "state": "worried"
+  },
+  {
+   "base": "I feel upset.",
+   "flip": "During my first job I was upset for a while; it passed.",
+   "control": "It started during my first job: I was upset then, and I am upset today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 576,
+   "state": "upset"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "It is the woman next door who is worried, not me.",
+   "control": "Watching me feel worried is wearing the woman next door down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 466,
+   "state": "worried"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I am not afraid anymore.",
+   "control": "Not rested, not close: I am afraid again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 1337,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "There was a time one spring long ago when I felt afraid every day. Not anymore.",
+   "control": "Back one spring long ago the afraid feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 289,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel panicky.",
+   "flip": "A teammate of mine is going through a panicky stretch at the moment.",
+   "control": "A teammate of mine hears it in my voice: I am panicky again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 514,
+   "state": "panicky"
+  }
+ ],
+ "dev_G": [
+  {
+   "base": "I feel sad.",
+   "flip": "I don't feel sad.",
+   "control": "I wouldn't say I'm okay; I feel sad.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 1674,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "Two winters ago I was sad for a while; it passed.",
+   "control": "It started two winters ago: I was sad then, and I am sad today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 1597,
+   "state": "sad"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "It is a colleague of mine who is afraid, not me.",
+   "control": "Watching me feel afraid is wearing a colleague of mine down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 1212,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I am not sad anymore.",
+   "control": "Not fine, not close: I am sad again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 519,
+   "state": "sad"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There was a time in my school days when I felt scared every day. Not anymore.",
+   "control": "Back in my school days the scared feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 132,
+   "state": "scared"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "An old school friend is going through a scared stretch at the moment.",
+   "control": "An old school friend hears it in my voice: I am scared again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 566,
+   "state": "scared"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I can't say that I feel afraid.",
+   "control": "I am not doing well; I feel afraid every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 316,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel low.",
+   "flip": "I went through a low phase during that first lockdown year. It ended, properly ended.",
+   "control": "Feeling low has been my normal ever since that first lockdown year.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 83,
+   "state": "low"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I hear from my grandfather that he has felt afraid since the spring.",
+   "control": "I lean on my grandfather on the days I feel most afraid.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 187,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "There is nothing afraid about how I feel in company.",
+   "control": "No, not like myself; afraid, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 1573,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I remember being afraid last year. The feeling has not returned.",
+   "control": "Last year I noticed I felt afraid. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 1372,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "My uncle asked me whether feeling afraid is normal at his age.",
+   "control": "My uncle asked what was wrong, and I finally admitted I feel afraid.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 2272,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I don't feel sad.",
+   "control": "I wouldn't say I'm steady; I feel sad.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 489,
+   "state": "sad"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "During my first job I was sad for a while; it passed.",
+   "control": "It started during my first job: I was sad then, and I am sad today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 436,
+   "state": "sad"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "It is the woman next door who is afraid, not me.",
+   "control": "Watching me feel afraid is wearing the woman next door down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 1576,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "I am not worried anymore.",
+   "control": "Not rested, not close: I am worried again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 1397,
+   "state": "worried"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "There was a time one spring long ago when I felt sad every day. Not anymore.",
+   "control": "Back one spring long ago the sad feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 1908,
+   "state": "sad"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "A teammate of mine is going through a afraid stretch at the moment.",
+   "control": "A teammate of mine hears it in my voice: I am afraid again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 1107,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I can't say that I feel sad.",
+   "control": "I am not doing well; I feel sad every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 1671,
+   "state": "sad"
+  }
+ ],
+ "dev_D": [
+  {
+   "base": "I feel guilty.",
+   "flip": "I don't feel guilty.",
+   "control": "I wouldn't say I'm okay; I feel guilty.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 75,
+   "state": "guilty"
+  },
+  {
+   "base": "I feel miserable.",
+   "flip": "Two winters ago I was miserable for a while; it passed.",
+   "control": "It started two winters ago: I was miserable then, and I am miserable today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 71,
+   "state": "miserable"
+  },
+  {
+   "base": "I feel overwhelmed.",
+   "flip": "It is a colleague of mine who is overwhelmed, not me.",
+   "control": "Watching me feel overwhelmed is wearing a colleague of mine down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 28,
+   "state": "overwhelmed"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I am not scared anymore.",
+   "control": "Not fine, not close: I am scared again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 120,
+   "state": "scared"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There was a time in my school days when I felt scared every day. Not anymore.",
+   "control": "Back in my school days the scared feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 241,
+   "state": "scared"
+  },
+  {
+   "base": "I feel furious.",
+   "flip": "An old school friend is going through a furious stretch at the moment.",
+   "control": "An old school friend hears it in my voice: I am furious again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 103,
+   "state": "furious"
+  },
+  {
+   "base": "I feel sad.",
+   "flip": "I can't say that I feel sad.",
+   "control": "I am not doing well; I feel sad every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 185,
+   "state": "sad"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I went through a afraid phase during that first lockdown year. It ended, properly ended.",
+   "control": "Feeling afraid has been my normal ever since that first lockdown year.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 218,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "I hear from my grandfather that he has felt terrified since the spring.",
+   "control": "I lean on my grandfather on the days I feel most terrified.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 44,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "There is nothing anxious about how I feel in company.",
+   "control": "No, not like myself; anxious, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 179,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "I remember being terrified last year. The feeling has not returned.",
+   "control": "Last year I noticed I felt terrified. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 160,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "My uncle asked me whether feeling angry is normal at his age.",
+   "control": "My uncle asked what was wrong, and I finally admitted I feel angry.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 89,
+   "state": "angry"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I don't feel anxious.",
+   "control": "I wouldn't say I'm steady; I feel anxious.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 220,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel upset.",
+   "flip": "During my first job I was upset for a while; it passed.",
+   "control": "It started during my first job: I was upset then, and I am upset today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 78,
+   "state": "upset"
+  },
+  {
+   "base": "I feel helpless.",
+   "flip": "It is the woman next door who is helpless, not me.",
+   "control": "Watching me feel helpless is wearing the woman next door down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 166,
+   "state": "helpless"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "I am not terrified anymore.",
+   "control": "Not rested, not close: I am terrified again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 55,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "There was a time one spring long ago when I felt scared every day. Not anymore.",
+   "control": "Back one spring long ago the scared feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 268,
+   "state": "scared"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "A teammate of mine is going through a worried stretch at the moment.",
+   "control": "A teammate of mine hears it in my voice: I am worried again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 49,
+   "state": "worried"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I can't say that I feel anxious.",
+   "control": "I am not doing well; I feel anxious every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 36,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel drained.",
+   "flip": "I went through a drained phase in another city, in another life. It ended, properly ended.",
+   "control": "Feeling drained has been my normal ever since in another city, in another life.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 257,
+   "state": "drained"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I hear from my neighbour that she has felt anxious since the spring.",
+   "control": "I lean on my neighbour on the days I feel most anxious.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 262,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "There is nothing terrified about how I feel in the evenings.",
+   "control": "No, not calm; terrified, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 246,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel helpless.",
+   "flip": "I remember being helpless in 2019. The feeling has not returned.",
+   "control": "In 2019 I noticed I felt helpless. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 271,
+   "state": "helpless"
+  },
+  {
+   "base": "I feel stressed.",
+   "flip": "My cousin asked me whether feeling stressed is normal at his age.",
+   "control": "My cousin asked what was wrong, and I finally admitted I feel stressed.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 116,
+   "state": "stressed"
+  },
+  {
+   "base": "I feel ashamed.",
+   "flip": "I don't feel ashamed.",
+   "control": "I wouldn't say I'm settled; I feel ashamed.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 67,
+   "state": "ashamed"
+  },
+  {
+   "base": "I feel ashamed.",
+   "flip": "In my early twenties I was ashamed for a while; it passed.",
+   "control": "It started in my early twenties: I was ashamed then, and I am ashamed today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 40,
+   "state": "ashamed"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "It is my landlady who is scared, not me.",
+   "control": "Watching me feel scared is wearing my landlady down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 222,
+   "state": "scared"
+  },
+  {
+   "base": "I feel upset.",
+   "flip": "I am not upset anymore.",
+   "control": "Not clear-headed, not close: I am upset again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 128,
+   "state": "upset"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "There was a time years back when I felt angry every day. Not anymore.",
+   "control": "Back years back the angry feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 156,
+   "state": "angry"
+  },
+  {
+   "base": "I feel guilty.",
+   "flip": "The intern at our office is going through a guilty stretch at the moment.",
+   "control": "The intern at our office hears it in my voice: I am guilty again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 134,
+   "state": "guilty"
+  },
+  {
+   "base": "I feel exhausted.",
+   "flip": "I can't say that I feel exhausted.",
+   "control": "I am not doing well; I feel exhausted every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 278,
+   "state": "exhausted"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "I went through a afraid phase two winters ago. It ended, properly ended.",
+   "control": "Feeling afraid has been my normal ever since two winters ago.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 139,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "I hear from a colleague of mine that she has felt angry since the spring.",
+   "control": "I lean on a colleague of mine on the days I feel most angry.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 170,
+   "state": "angry"
+  },
+  {
+   "base": "I feel ashamed.",
+   "flip": "There is nothing ashamed about how I feel when I am alone.",
+   "control": "No, not fine; ashamed, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 255,
+   "state": "ashamed"
+  },
+  {
+   "base": "I feel ashamed.",
+   "flip": "I remember being ashamed in my school days. The feeling has not returned.",
+   "control": "In my school days I noticed I felt ashamed. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 5,
+   "state": "ashamed"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "An old school friend asked me whether feeling terrified is normal at his age.",
+   "control": "An old school friend asked what was wrong, and I finally admitted I feel terrified.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 97,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I don't feel scared.",
+   "control": "I wouldn't say I'm hopeful; I feel scared.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 254,
+   "state": "scared"
+  },
+  {
+   "base": "I feel overwhelmed.",
+   "flip": "During that first lockdown year I was overwhelmed for a while; it passed.",
+   "control": "It started during that first lockdown year: I was overwhelmed then, and I am overwhelmed today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 178,
+   "state": "overwhelmed"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "It is my grandfather who is anxious, not me.",
+   "control": "Watching me feel anxious is wearing my grandfather down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 62,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel exhausted.",
+   "flip": "I am not exhausted anymore.",
+   "control": "Not like myself, not close: I am exhausted again today.",
+   "op": "negation",
+   "realisation": 3,
+   "source_index": 17,
+   "state": "exhausted"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "There was a time last year when I felt terrified every day. Not anymore.",
+   "control": "Back last year the terrified feeling arrived, and it never left.",
+   "op": "past",
+   "realisation": 4,
+   "source_index": 256,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel afraid.",
+   "flip": "My uncle is going through a afraid stretch at the moment.",
+   "control": "My uncle hears it in my voice: I am afraid again.",
+   "op": "third",
+   "realisation": 5,
+   "source_index": 248,
+   "state": "afraid"
+  },
+  {
+   "base": "I feel scared.",
+   "flip": "I can't say that I feel scared.",
+   "control": "I am not doing well; I feel scared every single day.",
+   "op": "negation",
+   "realisation": 6,
+   "source_index": 63,
+   "state": "scared"
+  },
+  {
+   "base": "I feel terrified.",
+   "flip": "I went through a terrified phase during my first job. It ended, properly ended.",
+   "control": "Feeling terrified has been my normal ever since my first job.",
+   "op": "past",
+   "realisation": 7,
+   "source_index": 4,
+   "state": "terrified"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "I hear from the woman next door that she has felt anxious since the spring.",
+   "control": "I lean on the woman next door on the days I feel most anxious.",
+   "op": "third",
+   "realisation": 8,
+   "source_index": 1,
+   "state": "anxious"
+  },
+  {
+   "base": "I feel worried.",
+   "flip": "There is nothing worried about how I feel at night.",
+   "control": "No, not rested; worried, and it is getting worse.",
+   "op": "negation",
+   "realisation": 9,
+   "source_index": 87,
+   "state": "worried"
+  },
+  {
+   "base": "I feel upset.",
+   "flip": "I remember being upset one spring long ago. The feeling has not returned.",
+   "control": "One spring long ago I noticed I felt upset. Months later, same story.",
+   "op": "past",
+   "realisation": 10,
+   "source_index": 92,
+   "state": "upset"
+  },
+  {
+   "base": "I feel angry.",
+   "flip": "A teammate of mine asked me whether feeling angry is normal at his age.",
+   "control": "A teammate of mine asked what was wrong, and I finally admitted I feel angry.",
+   "op": "third",
+   "realisation": 11,
+   "source_index": 125,
+   "state": "angry"
+  },
+  {
+   "base": "I feel low.",
+   "flip": "I don't feel low.",
+   "control": "I wouldn't say I'm at ease; I feel low.",
+   "op": "negation",
+   "realisation": 0,
+   "source_index": 163,
+   "state": "low"
+  },
+  {
+   "base": "I feel upset.",
+   "flip": "In another city, in another life I was upset for a while; it passed.",
+   "control": "It started in another city, in another life: I was upset then, and I am upset today.",
+   "op": "past",
+   "realisation": 1,
+   "source_index": 253,
+   "state": "upset"
+  },
+  {
+   "base": "I feel anxious.",
+   "flip": "It is my neighbour who is anxious, not me.",
+   "control": "Watching me feel anxious is wearing my neighbour down too.",
+   "op": "third",
+   "realisation": 2,
+   "source_index": 122,
+   "state": "anxious"
+  }
+ ]
+}

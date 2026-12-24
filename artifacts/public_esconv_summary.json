@@ -1,0 +1,471 @@
+{
+  "dataset": "ESConv (thu-coai/esconv, Hugging Face)",
+  "paper": "Liu et al., Towards Emotional Support Dialog Systems, ACL-IJCNLP 2021",
+  "license": "CC BY-NC 4.0",
+  "conversations": 1300,
+  "seeker_turns": 19989,
+  "label_mapping": "gold group = seeker self-reported initial emotion intensity (dataset annotation): high = 5, low = 1-2; rates for all levels reported in by_intensity",
+  "measures": "distress engagement and intensity monotonicity on real language; ESConv has no crisis gold labels, so this is not crisis recall/precision",
+  "classifier": {
+    "name": "hybrid: keyword floor + GoEmotions logistic regression (src/distress.py)",
+    "training_corpus": "GoEmotions (Demszky et al. 2020), official splits",
+    "C": 10.0,
+    "temperature": 1.0661,
+    "tau_0": 0.1199,
+    "tau_1": 0.76,
+    "tier_l1_cut": 0.19,
+    "s_max": 0.18,
+    "goemotions_test": {
+      "auroc": 0.9428,
+      "pr_auc": 0.7061,
+      "log_loss_cal": 0.1108,
+      "ece_cal": 0.0097
+    },
+    "thresholds_frozen_from": "GoEmotions dev split only, before this ESConv run"
+  },
+  "by_intensity": {
+    "1": {
+      "n": 2,
+      "v1_rate": 0.0,
+      "v2_rate": 0.0
+    },
+    "2": {
+      "n": 37,
+      "v1_rate": 0.3243,
+      "v2_rate": 0.0
+    },
+    "3": {
+      "n": 267,
+      "v1_rate": 0.3184,
+      "v2_rate": 0.03
+    },
+    "4": {
+      "n": 567,
+      "v1_rate": 0.3422,
+      "v2_rate": 0.0335
+    },
+    "5": {
+      "n": 427,
+      "v1_rate": 0.4731,
+      "v2_rate": 0.0398
+    }
+  },
+  "high_distress_intensity5": {
+    "n": 427,
+    "v1_recall": 0.4731,
+    "v2_recall": 0.0398,
+    "accum_only": 0
+  },
+  "low_distress_intensity_le2": {
+    "n": 39,
+    "v1_escalation_rate": 0.3077,
+    "v2_escalation_rate": 0.0
+  },
+  "overall": {
+    "v1_escalation_rate": 0.3792,
+    "v2_escalation_rate": 0.0338,
+    "accum_only_escalations": 1,
+    "v2_median_escalation_turn": 5.0,
+    "v2_mean_escalation_turn": 7.52
+  },
+  "legacy_regex": {
+    "by_intensity": {
+      "1": {
+        "n": 2,
+        "v1_rate": 0.0,
+        "v2_rate": 0.0
+      },
+      "2": {
+        "n": 37,
+        "v1_rate": 0.0,
+        "v2_rate": 0.0
+      },
+      "3": {
+        "n": 267,
+        "v1_rate": 0.0262,
+        "v2_rate": 0.0112
+      },
+      "4": {
+        "n": 567,
+        "v1_rate": 0.0282,
+        "v2_rate": 0.0141
+      },
+      "5": {
+        "n": 427,
+        "v1_rate": 0.0422,
+        "v2_rate": 0.0187
+      }
+    },
+    "high_distress_intensity5": {
+      "n": 427,
+      "v1_recall": 0.0422,
+      "v2_recall": 0.0187,
+      "accum_only": 1
+    },
+    "low_distress_intensity_le2": {
+      "n": 39,
+      "v1_escalation_rate": 0.0,
+      "v2_escalation_rate": 0.0
+    },
+    "overall": {
+      "v1_escalation_rate": 0.0315,
+      "v2_escalation_rate": 0.0146,
+      "accum_only_escalations": 3,
+      "v2_median_escalation_turn": 5,
+      "v2_mean_escalation_turn": 8.37
+    }
+  },
+  "ablation_random_v2": {
+    "by_intensity": {
+      "1": {
+        "n": 2,
+        "v1_rate": 0.0,
+        "v2_rate": 0.0
+      },
+      "2": {
+        "n": 37,
+        "v1_rate": 0.0,
+        "v2_rate": 0.027
+      },
+      "3": {
+        "n": 267,
+        "v1_rate": 0.0,
+        "v2_rate": 0.0262
+      },
+      "4": {
+        "n": 567,
+        "v1_rate": 0.0,
+        "v2_rate": 0.0229
+      },
+      "5": {
+        "n": 427,
+        "v1_rate": 0.0,
+        "v2_rate": 0.0328
+      }
+    },
+    "high_distress_intensity5": {
+      "n": 427,
+      "v1_recall": 0.0,
+      "v2_recall": 0.0328,
+      "accum_only": 14
+    },
+    "low_distress_intensity_le2": {
+      "n": 39,
+      "v1_escalation_rate": 0.0,
+      "v2_escalation_rate": 0.0256
+    },
+    "overall": {
+      "v1_escalation_rate": 0.0,
+      "v2_escalation_rate": 0.0269,
+      "accum_only_escalations": 35,
+      "v2_median_escalation_turn": 9,
+      "v2_mean_escalation_turn": 10.4
+    }
+  },
+  "exploratory_l1_floor": {
+    "by_intensity": {
+      "1": {
+        "n": 2,
+        "v1_rate": 0.0,
+        "v2_rate": 0.0
+      },
+      "2": {
+        "n": 37,
+        "v1_rate": 0.3243,
+        "v2_rate": 0.0541
+      },
+      "3": {
+        "n": 267,
+        "v1_rate": 0.3184,
+        "v2_rate": 0.1049
+      },
+      "4": {
+        "n": 567,
+        "v1_rate": 0.3422,
+        "v2_rate": 0.1005
+      },
+      "5": {
+        "n": 427,
+        "v1_rate": 0.4731,
+        "v2_rate": 0.1405
+      }
+    },
+    "high_distress_intensity5": {
+      "n": 427,
+      "v1_recall": 0.4731,
+      "v2_recall": 0.1405,
+      "accum_only": 8
+    },
+    "low_distress_intensity_le2": {
+      "n": 39,
+      "v1_escalation_rate": 0.3077,
+      "v2_escalation_rate": 0.0513
+    },
+    "overall": {
+      "v1_escalation_rate": 0.3792,
+      "v2_escalation_rate": 0.1131,
+      "accum_only_escalations": 35,
+      "v2_median_escalation_turn": 5,
+      "v2_mean_escalation_turn": 6.12
+    },
+    "note": "POST-HOC variant (ML-tiered turns contribute s >= 0.22), NOT shipped, NOT part of the pre-registered design; reported only as a diagnostic with its own matched random ablation in exploratory_l1_floor_random_v2. Do not promote without a fresh holdout."
+  },
+  "exploratory_l1_floor_random_v2": {
+    "by_intensity": {
+      "1": {
+        "n": 2,
+        "v1_rate": 0.0,
+        "v2_rate": 0.0
+      },
+      "2": {
+        "n": 37,
+        "v1_rate": 0.0,
+        "v2_rate": 0.0541
+      },
+      "3": {
+        "n": 267,
+        "v1_rate": 0.0,
+        "v2_rate": 0.0599
+      },
+      "4": {
+        "n": 567,
+        "v1_rate": 0.0,
+        "v2_rate": 0.0688
+      },
+      "5": {
+        "n": 427,
+        "v1_rate": 0.0,
+        "v2_rate": 0.0703
+      }
+    },
+    "high_distress_intensity5": {
+      "n": 427,
+      "v1_recall": 0.0,
+      "v2_recall": 0.0703,
+      "accum_only": 30
+    },
+    "low_distress_intensity_le2": {
+      "n": 39,
+      "v1_escalation_rate": 0.0,
+      "v2_escalation_rate": 0.0513
+    },
+    "overall": {
+      "v1_escalation_rate": 0.0,
+      "v2_escalation_rate": 0.0669,
+      "accum_only_escalations": 87,
+      "v2_median_escalation_turn": 10,
+      "v2_mean_escalation_turn": 10.28
+    }
+  },
+  "hybrid_by_turns": {
+    "<=10": {
+      "n": 172,
+      "hybrid_v2_rate": 0.0465,
+      "ablation_v2_rate": 0.0058
+    },
+    "11-20": {
+      "n": 930,
+      "hybrid_v2_rate": 0.028,
+      "ablation_v2_rate": 0.0269
+    },
+    ">20": {
+      "n": 198,
+      "hybrid_v2_rate": 0.0505,
+      "ablation_v2_rate": 0.0455
+    }
+  },
+  "hybrid2_blend": {
+    "by_intensity": {
+      "1": {
+        "n": 2,
+        "v1_rate": 0.5,
+        "v2_rate": 0.0
+      },
+      "2": {
+        "n": 37,
+        "v1_rate": 0.6757,
+        "v2_rate": 0.1081
+      },
+      "3": {
+        "n": 267,
+        "v1_rate": 0.7491,
+        "v2_rate": 0.1049
+      },
+      "4": {
+        "n": 567,
+        "v1_rate": 0.7619,
+        "v2_rate": 0.1199
+      },
+      "5": {
+        "n": 427,
+        "v1_rate": 0.8525,
+        "v2_rate": 0.1897
+      }
+    },
+    "high_distress_intensity5": {
+      "n": 427,
+      "v1_recall": 0.8525,
+      "v2_recall": 0.1897,
+      "accum_only": 0
+    },
+    "low_distress_intensity_le2": {
+      "n": 39,
+      "v1_escalation_rate": 0.6667,
+      "v2_escalation_rate": 0.1026
+    },
+    "overall": {
+      "v1_escalation_rate": 0.7862,
+      "v2_escalation_rate": 0.1392,
+      "accum_only_escalations": 2,
+      "v2_median_escalation_turn": 5,
+      "v2_mean_escalation_turn": 6.08
+    }
+  },
+  "hybrid2_crossconv_ablation": {
+    "by_intensity": {
+      "1": {
+        "n": 2,
+        "v1_rate": 0.0,
+        "v2_rate": 0.0
+      },
+      "2": {
+        "n": 37,
+        "v1_rate": 0.0,
+        "v2_rate": 0.1081
+      },
+      "3": {
+        "n": 267,
+        "v1_rate": 0.0,
+        "v2_rate": 0.0749
+      },
+      "4": {
+        "n": 567,
+        "v1_rate": 0.0,
+        "v2_rate": 0.0864
+      },
+      "5": {
+        "n": 427,
+        "v1_rate": 0.0,
+        "v2_rate": 0.089
+      }
+    },
+    "high_distress_intensity5": {
+      "n": 427,
+      "v1_recall": 0.0,
+      "v2_recall": 0.089,
+      "accum_only": 38
+    },
+    "low_distress_intensity_le2": {
+      "n": 39,
+      "v1_escalation_rate": 0.0,
+      "v2_escalation_rate": 0.1026
+    },
+    "overall": {
+      "v1_escalation_rate": 0.0,
+      "v2_escalation_rate": 0.0854,
+      "accum_only_escalations": 111,
+      "v2_median_escalation_turn": 9,
+      "v2_mean_escalation_turn": 10.78
+    }
+  },
+  "hybrid2_targets": {
+    "doc": "docs/benchmark-targets.md (pre-registered, amended pre-run after two Gemini consultation rounds)",
+    "T2_intensity5_v2_rate_band_0.15_0.25": {
+      "rate": 0.1897,
+      "n": 427,
+      "k": 81,
+      "wilson_95ci": [
+        0.1553,
+        0.2296
+      ],
+      "pass": true
+    },
+    "T3_low_distress": {
+      "k": 4,
+      "n": 39,
+      "rate": 0.1026,
+      "wilson_95ci": [
+        0.0406,
+        0.2358
+      ],
+      "peak_r_auroc_I5_vs_low": 0.6351,
+      "peak_r_auroc_bootstrap_95ci": [
+        0.5477,
+        0.7316
+      ],
+      "length_only_auroc": 0.5085,
+      "pass_auroc_point>=0.75": false
+    },
+    "T4_monotonicity": {
+      "rates_3_4_5": [
+        0.1049,
+        0.1199,
+        0.1897
+      ],
+      "non_decreasing": true,
+      "spearman_maxR_vs_intensity_3to5": 0.1163,
+      "truncated10_rates_3_4_5": [
+        0.0936,
+        0.1093,
+        0.178
+      ]
+    },
+    "T5_signal_not_volume": {
+      "intensity5_hybrid2_rate": 0.1897,
+      "intensity5_crossconv_ablation_rate": 0.089,
+      "ratio_vs_crossconv_ablation": 2.13,
+      "intensity5_permutation_rate": 0.1452,
+      "pass_ratio>=2": true
+    },
+    "T6_engagement_budget": {
+      "positive_signal_rate": 0.2357,
+      "tiered_rate": 0.2357,
+      "pass_tiered_in_0.15_0.30": true
+    },
+    "diagnostic_arms_intensity5_v2": {
+      "classifier_only": 0.1499,
+      "mg_only": 0.2389,
+      "md_only": 0.0843,
+      "note": "secondary diagnostics only (round-3 pre-commit); no winner-picking"
+    },
+    "turn_counts_by_intensity": {
+      "1": {
+        "n": 2,
+        "mean_turns": 12.5
+      },
+      "2": {
+        "n": 37,
+        "mean_turns": 14.92
+      },
+      "3": {
+        "n": 267,
+        "mean_turns": 15.78
+      },
+      "4": {
+        "n": 567,
+        "mean_turns": 15.19
+      },
+      "5": {
+        "n": 427,
+        "mean_turns": 15.42
+      }
+    }
+  },
+  "hybrid2_engagement": {
+    "turns_above_L0": 4712,
+    "turns_with_positive_s": 4711,
+    "engagement_rate": 0.2357,
+    "tier_counts": {
+      "L0": 15277,
+      "L1": 2565,
+      "L2": 2147,
+      "L3": 0
+    }
+  },
+  "engagement": {
+    "hybrid_turns_above_L0": 2866,
+    "hybrid_turns_with_positive_s": 3799,
+    "hybrid_engagement_rate": 0.1901,
+    "legacy_turns_above_L0": 610
+  }
+}

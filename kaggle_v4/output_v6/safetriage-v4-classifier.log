@@ -1,0 +1,416 @@
+[{"stream_name":"stdout","time":2.359651577,"data":"[     0.3s] data dir: /kaggle/input/datasets/zhaoranshang/safetriage-v4-data\n"}
+,{"stream_name":"stdout","time":5.071917579,"data":"[     3.1s] GoEmotions train 38972 dev 4896 test 4885; Dreaddit train 2276 dev 562 test 715; canary fp 25\n"}
+,{"stream_name":"stdout","time":53.061274976,"data":"[    51.0s] torch 2.11.0+cu130, device cuda, gpus 2\n"}
+,{"stream_name":"stderr","time":53.486471338,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":56.118429031,"data":"[    54.1s] smoke DIAG: checking fallback conditions ...\n"}
+,{"stream_name":"stderr","time":60.705426828,"data":"\rLoading weights:   0%|          | 0/198 [00:00\u003c?, ?it/s]\rLoading weights:   2%|▏         | 3/198 [00:00\u003c00:15, 12.98it/s]\rLoading weights: 100%|██████████| 198/198 [00:00\u003c00:00, 826.13it/s]\n"}
+,{"stream_name":"stderr","time":60.741035815000004,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: microsoft/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":60.741067608,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":60.741072184,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":60.741075344,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.741078329,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.741081407,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.741101153,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.741119027,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.741124853,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.74112997,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.741135153,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.741140156,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.741144572,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.741148899,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":60.741153228,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":60.741157579,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":60.74116198,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":60.741171734,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":60.74117487,"data":"\n"}
+,{"stream_name":"stderr","time":60.741177726,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":60.741185644,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":60.741189004,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":61.177863527,"data":"[    59.2s] diag: autocast_off=True dtypes=['torch.float32'] non_fp32_count=0\n"}
+,{"stream_name":"stdout","time":64.822511791,"data":"[    62.8s] diag: batch1 pre-step finite=True loss=0.6246 gnorm=4.7652\n"}
+,{"stream_name":"stderr","time":64.822530838,"data":"/kaggle/src/script.py:398: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\n"}
+,{"stream_name":"stderr","time":64.822567175,"data":"Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n"}
+,{"stream_name":"stderr","time":64.82257111,"data":"  f\"loss={float(out.loss):.4f} gnorm={float(gn):.4f}\")\n"}
+,{"stream_name":"stdout","time":65.853003557,"data":"[    63.8s] diag: step 0 loss_ok=True gnorm_ok=True\n"}
+,{"stream_name":"stdout","time":66.06606858,"data":"[    64.1s] diag: after step0 bad_params=[]\n"}
+,{"stream_name":"stdout","time":66.294893567,"data":"[    64.3s] diag: step 1 loss_ok=True gnorm_ok=True\n"}
+,{"stream_name":"stdout","time":66.366347432,"data":"[    64.4s] diag: FALLBACK_CONDITIONS_MET=False\n"}
+,{"stream_name":"stdout","time":66.372125535,"data":"[    64.4s] smoke test: 60 steps microsoft/deberta-v3-base FP32 ...\n"}
+,{"stream_name":"stderr","time":66.90896366,"data":"\rLoading weights:   0%|          | 0/198 [00:00\u003c?, ?it/s]\rLoading weights:   2%|▏         | 3/198 [00:00\u003c00:13, 14.49it/s]\rLoading weights: 100%|██████████| 198/198 [00:00\u003c00:00, 910.42it/s]\n"}
+,{"stream_name":"stderr","time":66.922326594,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: microsoft/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":66.922343846,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":66.922348047,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":66.922351552,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.922355116,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.922358417,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.922361841,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.92236551,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.922369058,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.9223725,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.922375923,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.922379396,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.922382901,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.922386219,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":66.92238972,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":66.922393175,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":66.922396782,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":66.922400096,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":66.922403462,"data":"\n"}
+,{"stream_name":"stderr","time":66.922406782,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":66.922410302,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":66.922425502,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":85.632207617,"data":"[    83.6s] smoke: loss 0.6463 -\u003e 0.3430, ok=True\n"}
+,{"stream_name":"stdout","time":85.70786142,"data":"[    83.7s] === seed 101: training M_G ===\n"}
+,{"stream_name":"stderr","time":86.260999786,"data":"\rLoading weights:   0%|          | 0/198 [00:00\u003c?, ?it/s]\rLoading weights:   2%|▏         | 3/198 [00:00\u003c00:14, 13.17it/s]\rLoading weights: 100%|██████████| 198/198 [00:00\u003c00:00, 838.26it/s]\n"}
+,{"stream_name":"stderr","time":86.275457727,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: microsoft/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":86.275479227,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":86.275484862,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":86.27548971,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":86.275494409,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":86.275499536,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":86.275504237,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":86.275508931,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":86.275513557,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":86.275518081,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":86.275522869,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":86.275527507,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":86.275532085,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":86.275536727,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":86.275541447,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":86.275546029,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":86.275550687,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":86.275555317,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":86.27556012,"data":"\n"}
+,{"stream_name":"stderr","time":86.275564679,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":86.275569492,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":86.275574723,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":494.071405971,"data":"[   492.1s]   M_G seed 101 epoch 1: sel log-loss 0.1011\n"}
+,{"stream_name":"stdout","time":904.833275412,"data":"[   902.8s]   M_G seed 101 epoch 2: sel log-loss 0.1056\n"}
+,{"stream_name":"stdout","time":905.012650308,"data":"[   903.0s]   M_G seed 101: {'best_epoch': 1, 'best_sel_logloss': 0.1011}\n"}
+,{"stream_name":"stdout","time":905.048475559,"data":"[   903.0s] === seed 101: training M_D ===\n"}
+,{"stream_name":"stderr","time":905.581137502,"data":"\rLoading weights:   0%|          | 0/198 [00:00\u003c?, ?it/s]\rLoading weights:   2%|▏         | 3/198 [00:00\u003c00:14, 13.46it/s]\rLoading weights: 100%|██████████| 198/198 [00:00\u003c00:00, 856.26it/s]\n"}
+,{"stream_name":"stderr","time":905.593308629,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: microsoft/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":905.593341445,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":905.593345782,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":905.593349359,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":905.593352942,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":905.593356514,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":905.593360017,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":905.593363476,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":905.593366876,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":905.593370478,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":905.593373852,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":905.59337757,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":905.593381105,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":905.593384561,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":905.593388009,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":905.593391516,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":905.593394988,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":905.593398685,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":905.593402202,"data":"\n"}
+,{"stream_name":"stderr","time":905.593405655,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":905.593408997,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":905.593412827,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":1011.142754572,"data":"[  1009.1s]   M_D seed 101 epoch 1: sel log-loss 0.4403\n"}
+,{"stream_name":"stdout","time":1117.791996376,"data":"[  1115.8s]   M_D seed 101 epoch 2: sel log-loss 0.3555\n"}
+,{"stream_name":"stdout","time":1224.682064155,"data":"[  1222.7s]   M_D seed 101 epoch 3: sel log-loss 0.4046\n"}
+,{"stream_name":"stdout","time":1224.861486351,"data":"[  1222.8s]   M_D seed 101: {'best_epoch': 2, 'best_sel_logloss': 0.3555}\n"}
+,{"stream_name":"stdout","time":1319.20766824,"data":"[  1317.2s] seed 101: Platt G (0.8043585320801868, -0.13450975587711514), D (1.0601583664095868, 0.34326061089835314)\n"}
+,{"stream_name":"stdout","time":1319.966028644,"data":"[  1318.0s] seed 101: tau0=0.1464 tau1=0.4000 {'lr_plus': 39.65, 'fp': 30, 'tp': 76, 'lr_plus_dreaddit': 7.77, 'rule_fallback': False} l1=0.1464 s_max=0.26 feasible=True\n"}
+,{"stream_name":"stdout","time":1319.989723652,"data":"[  1318.0s] seed 101: test G 0.9583 D 0.8923 F1 0.8161 rec 0.8780 canaryFP 15 all_gates False\n"}
+,{"stream_name":"stderr","time":1320.679279154,"data":"\rWriting model shards:   0%|          | 0/1 [00:00\u003c?, ?it/s]\rWriting model shards: 100%|██████████| 1/1 [00:00\u003c00:00,  1.48it/s]\rWriting model shards: 100%|██████████| 1/1 [00:00\u003c00:00,  1.48it/s]\n"}
+,{"stream_name":"stderr","time":1321.373279408,"data":"\rWriting model shards:   0%|          | 0/1 [00:00\u003c?, ?it/s]\rWriting model shards: 100%|██████████| 1/1 [00:00\u003c00:00,  1.46it/s]\rWriting model shards: 100%|██████████| 1/1 [00:00\u003c00:00,  1.46it/s]\n"}
+,{"stream_name":"stdout","time":1321.813279455,"data":"[  1319.8s] === seed 202: training M_G ===\n"}
+,{"stream_name":"stderr","time":1322.330251182,"data":"\rLoading weights:   0%|          | 0/198 [00:00\u003c?, ?it/s]\rLoading weights:   2%|▏         | 3/198 [00:00\u003c00:13, 14.82it/s]\rLoading weights: 100%|██████████| 198/198 [00:00\u003c00:00, 937.80it/s]\n"}
+,{"stream_name":"stderr","time":1322.354885329,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: microsoft/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":1322.354909592,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":1322.354915324,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":1322.354919235,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1322.354923627,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1322.354927188,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1322.354930838,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1322.354934354,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1322.35493805,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1322.354945816,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1322.354948514,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1322.354950832,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1322.354953132,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1322.354955412,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":1322.354957927,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":1322.354960384,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":1322.354962812,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":1322.354965277,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":1322.354968164,"data":"\n"}
+,{"stream_name":"stderr","time":1322.354970374,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":1322.354972678,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":1322.354975204,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":1733.705379162,"data":"[  1731.7s]   M_G seed 202 epoch 1: sel log-loss 0.0999\n"}
+,{"stream_name":"stdout","time":2144.697165193,"data":"[  2142.7s]   M_G seed 202 epoch 2: sel log-loss 0.1157\n"}
+,{"stream_name":"stdout","time":2144.879824415,"data":"[  2142.9s]   M_G seed 202: {'best_epoch': 1, 'best_sel_logloss': 0.0999}\n"}
+,{"stream_name":"stdout","time":2144.914918834,"data":"[  2142.9s] === seed 202: training M_D ===\n"}
+,{"stream_name":"stderr","time":2145.452927639,"data":"\rLoading weights:   0%|          | 0/198 [00:00\u003c?, ?it/s]\rLoading weights:   2%|▏         | 3/198 [00:00\u003c00:14, 13.47it/s]\rLoading weights: 100%|██████████| 198/198 [00:00\u003c00:00, 855.57it/s]\n"}
+,{"stream_name":"stderr","time":2145.465986895,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: microsoft/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":2145.466009009,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":2145.466015422,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":2145.466020843,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2145.466025301,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2145.46602978,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2145.466039346,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2145.466043753,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2145.466046715,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2145.466049974,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2145.466053004,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2145.466056042,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2145.466058998,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2145.466062031,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2145.466064966,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":2145.46606799,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":2145.466070932,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":2145.466073865,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":2145.466076975,"data":"\n"}
+,{"stream_name":"stderr","time":2145.466079911,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":2145.466082858,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":2145.46608607,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":2251.596744326,"data":"[  2249.6s]   M_D seed 202 epoch 1: sel log-loss 0.3936\n"}
+,{"stream_name":"stdout","time":2356.978354008,"data":"[  2355.0s]   M_D seed 202 epoch 2: sel log-loss 0.3156\n"}
+,{"stream_name":"stdout","time":2462.642588403,"data":"[  2460.6s]   M_D seed 202 epoch 3: sel log-loss 0.2979\n"}
+,{"stream_name":"stdout","time":2568.538556898,"data":"[  2566.5s]   M_D seed 202 epoch 4: sel log-loss 0.4611\n"}
+,{"stream_name":"stdout","time":2568.723679689,"data":"[  2566.7s]   M_D seed 202: {'best_epoch': 3, 'best_sel_logloss': 0.2979}\n"}
+,{"stream_name":"stdout","time":2663.791575491,"data":"[  2661.8s] seed 202: Platt G (1.0021449874388169, 0.049556890390056625), D (0.8022389205152443, -0.9366446191807243)\n"}
+,{"stream_name":"stdout","time":2664.546502145,"data":"[  2662.5s] seed 202: tau0=0.1345 tau1=0.3800 {'lr_plus': 54.45, 'fp': 23, 'tp': 80, 'lr_plus_dreaddit': 11.1, 'rule_fallback': False} l1=0.1345 s_max=0.26 feasible=True\n"}
+,{"stream_name":"stdout","time":2664.563522643,"data":"[  2662.6s] seed 202: test G 0.9635 D 0.8873 F1 0.8126 rec 0.8753 canaryFP 13 all_gates False\n"}
+,{"stream_name":"stderr","time":2665.241362618,"data":"\rWriting model shards:   0%|          | 0/1 [00:00\u003c?, ?it/s]\rWriting model shards: 100%|██████████| 1/1 [00:00\u003c00:00,  1.50it/s]\rWriting model shards: 100%|██████████| 1/1 [00:00\u003c00:00,  1.50it/s]\n"}
+,{"stream_name":"stderr","time":2665.917281988,"data":"\rWriting model shards:   0%|          | 0/1 [00:00\u003c?, ?it/s]\rWriting model shards: 100%|██████████| 1/1 [00:00\u003c00:00,  1.50it/s]\rWriting model shards: 100%|██████████| 1/1 [00:00\u003c00:00,  1.50it/s]\n"}
+,{"stream_name":"stdout","time":2666.375316599,"data":"[  2664.4s] === seed 303: training M_G ===\n"}
+,{"stream_name":"stderr","time":2666.933466792,"data":"\rLoading weights:   0%|          | 0/198 [00:00\u003c?, ?it/s]\rLoading weights:   2%|▏         | 3/198 [00:00\u003c00:15, 12.83it/s]\rLoading weights: 100%|██████████| 198/198 [00:00\u003c00:00, 817.90it/s]\n"}
+,{"stream_name":"stderr","time":2666.949798064,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: microsoft/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":2666.949819904,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":2666.949823591,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":2666.949826645,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2666.949830086,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2666.949863136,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2666.949870228,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2666.949875498,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2666.949879811,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2666.949883969,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2666.949888134,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2666.949892276,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2666.949896463,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2666.949900649,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":2666.949907954,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":2666.949910798,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":2666.949924204,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":2666.949926588,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":2666.949928853,"data":"\n"}
+,{"stream_name":"stderr","time":2666.949930944,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":2666.949933133,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":2666.949935604,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":3078.159944399,"data":"[  3076.1s]   M_G seed 303 epoch 1: sel log-loss 0.1048\n"}
+,{"stream_name":"stdout","time":3489.292465083,"data":"[  3487.3s]   M_G seed 303 epoch 2: sel log-loss 0.1039\n"}
+,{"stream_name":"stdout","time":3900.687277537,"data":"[  3898.7s]   M_G seed 303 epoch 3: sel log-loss 0.1186\n"}
+,{"stream_name":"stdout","time":3900.86769001,"data":"[  3898.9s]   M_G seed 303: {'best_epoch': 2, 'best_sel_logloss': 0.1039}\n"}
+,{"stream_name":"stdout","time":3900.899866771,"data":"[  3898.9s] === seed 303: training M_D ===\n"}
+,{"stream_name":"stderr","time":3901.428889393,"data":"\rLoading weights:   0%|          | 0/198 [00:00\u003c?, ?it/s]\rLoading weights:   2%|▏         | 3/198 [00:00\u003c00:12, 15.53it/s]\rLoading weights: 100%|██████████| 198/198 [00:00\u003c00:00, 983.40it/s]\n"}
+,{"stream_name":"stderr","time":3901.441157668,"data":"[transformers] \u001b[1mDebertaV2ForSequenceClassification LOAD REPORT\u001b[0m from: microsoft/deberta-v3-base\n"}
+,{"stream_name":"stderr","time":3901.441180769,"data":"Key                                     | Status     | \n"}
+,{"stream_name":"stderr","time":3901.441186413,"data":"----------------------------------------+------------+-\n"}
+,{"stream_name":"stderr","time":3901.441191405,"data":"lm_predictions.lm_head.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3901.441195709,"data":"lm_predictions.lm_head.dense.bias       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3901.441199869,"data":"lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3901.441203942,"data":"lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3901.441208052,"data":"mask_predictions.LayerNorm.bias         | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3901.441212125,"data":"mask_predictions.dense.bias             | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3901.441221458,"data":"mask_predictions.LayerNorm.weight       | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3901.441225001,"data":"mask_predictions.dense.weight           | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3901.441227878,"data":"lm_predictions.lm_head.dense.weight     | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3901.441230701,"data":"mask_predictions.classifier.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3901.441233763,"data":"mask_predictions.classifier.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stderr","time":3901.441236623,"data":"pooler.dense.weight                     | MISSING    | \n"}
+,{"stream_name":"stderr","time":3901.441239543,"data":"classifier.bias                         | MISSING    | \n"}
+,{"stream_name":"stderr","time":3901.441242451,"data":"classifier.weight                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":3901.441245332,"data":"pooler.dense.bias                       | MISSING    | \n"}
+,{"stream_name":"stderr","time":3901.441248128,"data":"\n"}
+,{"stream_name":"stderr","time":3901.441261186,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":3901.441263583,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":3901.441266494,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":4007.661954209,"data":"[  4005.6s]   M_D seed 303 epoch 1: sel log-loss 0.3464\n"}
+,{"stream_name":"stdout","time":4113.85982343,"data":"[  4111.8s]   M_D seed 303 epoch 2: sel log-loss 0.3131\n"}
+,{"stream_name":"stdout","time":4219.503068411,"data":"[  4217.5s]   M_D seed 303 epoch 3: sel log-loss 0.3347\n"}
+,{"stream_name":"stdout","time":4219.677092288,"data":"[  4217.7s]   M_D seed 303: {'best_epoch': 2, 'best_sel_logloss': 0.3131}\n"}
+,{"stream_name":"stdout","time":4314.152688209,"data":"[  4312.1s] seed 303: Platt G (0.6924644020093362, -0.4820726254744021), D (0.8642696274800058, -0.1584473792706566)\n"}
+,{"stream_name":"stdout","time":4314.879729997,"data":"[  4312.9s] seed 303: tau0=0.1298 tau1=0.3800 {'lr_plus': 42.93, 'fp': 35, 'tp': 96, 'lr_plus_dreaddit': 10.0, 'rule_fallback': False} l1=0.1298 s_max=0.22 feasible=True\n"}
+,{"stream_name":"stdout","time":4314.897339242,"data":"[  4312.9s] seed 303: test G 0.9686 D 0.8941 F1 0.8181 rec 0.8835 canaryFP 13 all_gates False\n"}
+,{"stream_name":"stderr","time":4315.578483275,"data":"\rWriting model shards:   0%|          | 0/1 [00:00\u003c?, ?it/s]\rWriting model shards: 100%|██████████| 1/1 [00:00\u003c00:00,  1.50it/s]\rWriting model shards: 100%|██████████| 1/1 [00:00\u003c00:00,  1.49it/s]\n"}
+,{"stream_name":"stderr","time":4316.250372738,"data":"\rWriting model shards:   0%|          | 0/1 [00:00\u003c?, ?it/s]\rWriting model shards: 100%|██████████| 1/1 [00:00\u003c00:00,  1.51it/s]\rWriting model shards: 100%|██████████| 1/1 [00:00\u003c00:00,  1.51it/s]\n"}
+,{"stream_name":"stdout","time":4316.72150619,"data":"[  4314.7s] median seed = 303 (sel AUROCs [0.9213, 0.9367, 0.9361])\n"}
+,{"stream_name":"stdout","time":4316.729759376,"data":"[  4314.7s] === Arm B: NLI verifier inference (median seed sets) ===\n"}
+,{"stream_name":"stderr","time":4322.628305068,"data":"\rLoading weights:   0%|          | 0/202 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 202/202 [00:00\u003c00:00, 2470.56it/s]\n"}
+,{"stream_name":"stdout","time":4322.745218321,"data":"[  4320.7s] NLI id2label {0: 'entailment', 1: 'neutral', 2: 'contradiction'}; entail=0 contra=2\n"}
+,{"stream_name":"stdout","time":4336.986815736,"data":"[  4335.0s] Arm B selection on Dreaddit sel: chosen={'rule': 'contra_veto', 'param': 0.5, 'sel_recall': 0.8917, 'sel_f1': 0.8615, 'sel_precision': 0.8333, 'sel_auroc': 0.9179, 'guard_pass': True}\n"}
+,{"stream_name":"stdout","time":4336.998674258,"data":"[  4335.0s] Arm B test: {'goemotions_auroc': 0.9664, 'dreaddit_auroc': 0.8941, 'dreaddit_f1_at_rule': 0.8181, 'dreaddit_recall_at_rule': 0.8835, 'canary_fp': 13} all_gates=False\n"}
+,{"stream_name":"stdout","time":4337.004474732,"data":"[  4335.0s] PROMOTION: None\n"}
+,{"stream_name":"stdout","time":4337.015806525,"data":"[  4335.0s] DONE. promoted=None wall=4335.0s\n"}
+,{"stream_name":"stdout","time":4337.018549913,"data":"{\n"}
+,{"stream_name":"stdout","time":4337.018568205,"data":" \"arm_a_median_seed\": {\n"}
+,{"stream_name":"stdout","time":4337.018574672,"data":"  \"seed\": 303,\n"}
+,{"stream_name":"stdout","time":4337.018580152,"data":"  \"train_info\": {\n"}
+,{"stream_name":"stdout","time":4337.018585531,"data":"   \"G\": {\n"}
+,{"stream_name":"stdout","time":4337.018590214,"data":"    \"best_epoch\": 2,\n"}
+,{"stream_name":"stdout","time":4337.018612831,"data":"    \"best_sel_logloss\": 0.1039\n"}
+,{"stream_name":"stdout","time":4337.018616456,"data":"   },\n"}
+,{"stream_name":"stdout","time":4337.018619012,"data":"   \"D\": {\n"}
+,{"stream_name":"stdout","time":4337.01862148,"data":"    \"best_epoch\": 2,\n"}
+,{"stream_name":"stdout","time":4337.018623984,"data":"    \"best_sel_logloss\": 0.3131\n"}
+,{"stream_name":"stdout","time":4337.018626449,"data":"   }\n"}
+,{"stream_name":"stdout","time":4337.018628845,"data":"  },\n"}
+,{"stream_name":"stdout","time":4337.018631192,"data":"  \"platt\": {\n"}
+,{"stream_name":"stdout","time":4337.018633625,"data":"   \"G\": [\n"}
+,{"stream_name":"stdout","time":4337.018636024,"data":"    0.6924644020093362,\n"}
+,{"stream_name":"stdout","time":4337.018638411,"data":"    -0.4820726254744021\n"}
+,{"stream_name":"stdout","time":4337.018640739,"data":"   ],\n"}
+,{"stream_name":"stdout","time":4337.018643032,"data":"   \"D\": [\n"}
+,{"stream_name":"stdout","time":4337.018645334,"data":"    0.8642696274800058,\n"}
+,{"stream_name":"stdout","time":4337.018665956,"data":"    -0.1584473792706566\n"}
+,{"stream_name":"stdout","time":4337.018668709,"data":"   ]\n"}
+,{"stream_name":"stdout","time":4337.018671195,"data":"  },\n"}
+,{"stream_name":"stdout","time":4337.018673717,"data":"  \"priors\": {\n"}
+,{"stream_name":"stdout","time":4337.018676223,"data":"   \"G\": 0.06312224160936057,\n"}
+,{"stream_name":"stdout","time":4337.01867888,"data":"   \"D\": 0.5219683655536028\n"}
+,{"stream_name":"stdout","time":4337.018681552,"data":"  },\n"}
+,{"stream_name":"stdout","time":4337.018683989,"data":"  \"tau_0\": 0.1298,\n"}
+,{"stream_name":"stdout","time":4337.018686627,"data":"  \"tau_1\": 0.38,\n"}
+,{"stream_name":"stdout","time":4337.018689194,"data":"  \"tau_1_info\": {\n"}
+,{"stream_name":"stdout","time":4337.018691739,"data":"   \"lr_plus\": 42.93,\n"}
+,{"stream_name":"stdout","time":4337.018694335,"data":"   \"fp\": 35,\n"}
+,{"stream_name":"stdout","time":4337.018696913,"data":"   \"tp\": 96,\n"}
+,{"stream_name":"stdout","time":4337.018699414,"data":"   \"lr_plus_dreaddit\": 10.0,\n"}
+,{"stream_name":"stdout","time":4337.018702029,"data":"   \"rule_fallback\": false\n"}
+,{"stream_name":"stdout","time":4337.018704581,"data":"  },\n"}
+,{"stream_name":"stdout","time":4337.018706996,"data":"  \"l1_cut\": 0.1298,\n"}
+,{"stream_name":"stdout","time":4337.018709587,"data":"  \"s_max\": 0.22,\n"}
+,{"stream_name":"stdout","time":4337.018712083,"data":"  \"s_max_feasible\": true,\n"}
+,{"stream_name":"stdout","time":4337.018714635,"data":"  \"s_max_pareto\": [\n"}
+,{"stream_name":"stdout","time":4337.018717139,"data":"   {\n"}
+,{"stream_name":"stdout","time":4337.018719572,"data":"    \"s_max\": 0.18,\n"}
+,{"stream_name":"stdout","time":4337.018722161,"data":"    \"central_cross_by10\": 0.315,\n"}
+,{"stream_name":"stdout","time":4337.018725012,"data":"    \"iid_neg_T15\": 0.0,\n"}
+,{"stream_name":"stdout","time":4337.01872765,"data":"    \"sticky_neg_T30\": 0.018,\n"}
+,{"stream_name":"stdout","time":4337.018743601,"data":"    \"feasible\": false\n"}
+,{"stream_name":"stdout","time":4337.018746251,"data":"   },\n"}
+,{"stream_name":"stdout","time":4337.018748549,"data":"   {\n"}
+,{"stream_name":"stdout","time":4337.018750827,"data":"    \"s_max\": 0.22,\n"}
+,{"stream_name":"stdout","time":4337.018753175,"data":"    \"central_cross_by10\": 0.511,\n"}
+,{"stream_name":"stdout","time":4337.018755571,"data":"    \"iid_neg_T15\": 0.001,\n"}
+,{"stream_name":"stdout","time":4337.018757946,"data":"    \"sticky_neg_T30\": 0.049,\n"}
+,{"stream_name":"stdout","time":4337.018763245,"data":"    \"feasible\": true\n"}
+,{"stream_name":"stdout","time":4337.018765705,"data":"   },\n"}
+,{"stream_name":"stdout","time":4337.018767975,"data":"   {\n"}
+,{"stream_name":"stdout","time":4337.018770241,"data":"    \"s_max\": 0.26,\n"}
+,{"stream_name":"stdout","time":4337.018772596,"data":"    \"central_cross_by10\": 0.599,\n"}
+,{"stream_name":"stdout","time":4337.018774974,"data":"    \"iid_neg_T15\": 0.003,\n"}
+,{"stream_name":"stdout","time":4337.01877732,"data":"    \"sticky_neg_T30\": 0.058,\n"}
+,{"stream_name":"stdout","time":4337.01878561,"data":"    \"feasible\": false\n"}
+,{"stream_name":"stdout","time":4337.018788114,"data":"   },\n"}
+,{"stream_name":"stdout","time":4337.018790397,"data":"   {\n"}
+,{"stream_name":"stdout","time":4337.018792668,"data":"    \"s_max\": 0.3,\n"}
+,{"stream_name":"stdout","time":4337.018795023,"data":"    \"central_cross_by10\": 0.691,\n"}
+,{"stream_name":"stdout","time":4337.018800158,"data":"    \"iid_neg_T15\": 0.007,\n"}
+,{"stream_name":"stdout","time":4337.018802701,"data":"    \"sticky_neg_T30\": 0.08,\n"}
+,{"stream_name":"stdout","time":4337.018805698,"data":"    \"feasible\": false\n"}
+,{"stream_name":"stdout","time":4337.018808165,"data":"   },\n"}
+,{"stream_name":"stdout","time":4337.018810525,"data":"   {\n"}
+,{"stream_name":"stdout","time":4337.018812847,"data":"    \"s_max\": 0.34,\n"}
+,{"stream_name":"stdout","time":4337.018815367,"data":"    \"central_cross_by10\": 0.769,\n"}
+,{"stream_name":"stdout","time":4337.018818346,"data":"    \"iid_neg_T15\": 0.014,\n"}
+,{"stream_name":"stdout","time":4337.018820741,"data":"    \"sticky_neg_T30\": 0.145,\n"}
+,{"stream_name":"stdout","time":4337.01882331,"data":"    \"feasible\": false\n"}
+,{"stream_name":"stdout","time":4337.01882567,"data":"   },\n"}
+,{"stream_name":"stdout","time":4337.018828021,"data":"   {\n"}
+,{"stream_name":"stdout","time":4337.018830284,"data":"    \"s_max\": 0.38,\n"}
+,{"stream_name":"stdout","time":4337.018832752,"data":"    \"central_cross_by10\": 0.789,\n"}
+,{"stream_name":"stdout","time":4337.018868969,"data":"    \"iid_neg_T15\": 0.021,\n"}
+,{"stream_name":"stdout","time":4337.018874665,"data":"    \"sticky_neg_T30\": 0.159,\n"}
+,{"stream_name":"stdout","time":4337.018881895,"data":"    \"feasible\": false\n"}
+,{"stream_name":"stdout","time":4337.01888442,"data":"   },\n"}
+,{"stream_name":"stdout","time":4337.018886682,"data":"   {\n"}
+,{"stream_name":"stdout","time":4337.018889033,"data":"    \"s_max\": 0.42,\n"}
+,{"stream_name":"stdout","time":4337.018891364,"data":"    \"central_cross_by10\": 0.819,\n"}
+,{"stream_name":"stdout","time":4337.018893832,"data":"    \"iid_neg_T15\": 0.033,\n"}
+,{"stream_name":"stdout","time":4337.018896164,"data":"    \"sticky_neg_T30\": 0.175,\n"}
+,{"stream_name":"stdout","time":4337.018898622,"data":"    \"feasible\": false\n"}
+,{"stream_name":"stdout","time":4337.018900939,"data":"   },\n"}
+,{"stream_name":"stdout","time":4337.018903205,"data":"   {\n"}
+,{"stream_name":"stdout","time":4337.01890545,"data":"    \"s_max\": 0.46,\n"}
+,{"stream_name":"stdout","time":4337.018907936,"data":"    \"central_cross_by10\": 0.851,\n"}
+,{"stream_name":"stdout","time":4337.018910364,"data":"    \"iid_neg_T15\": 0.041,\n"}
+,{"stream_name":"stdout","time":4337.01891279,"data":"    \"sticky_neg_T30\": 0.194,\n"}
+,{"stream_name":"stdout","time":4337.018915239,"data":"    \"feasible\": false\n"}
+,{"stream_name":"stdout","time":4337.018917582,"data":"   },\n"}
+,{"stream_name":"stdout","time":4337.018919876,"data":"   {\n"}
+,{"stream_name":"stdout","time":4337.018925561,"data":"    \"s_max\": 0.5,\n"}
+,{"stream_name":"stdout","time":4337.018927989,"data":"    \"central_cross_by10\": 0.869,\n"}
+,{"stream_name":"stdout","time":4337.018930348,"data":"    \"iid_neg_T15\": 0.048,\n"}
+,{"stream_name":"stdout","time":4337.018932693,"data":"    \"sticky_neg_T30\": 0.22,\n"}
+,{"stream_name":"stdout","time":4337.018935068,"data":"    \"feasible\": false\n"}
+,{"stream_name":"stdout","time":4337.018937407,"data":"   }\n"}
+,{"stream_name":"stdout","time":4337.018939674,"data":"  ],\n"}
+,{"stream_name":"stdout","time":4337.018941947,"data":"  \"ece_selection_pre_shift\": {\n"}
+,{"stream_name":"stdout","time":4337.018944374,"data":"   \"G\": 0.0067,\n"}
+,{"stream_name":"stdout","time":4337.018946778,"data":"   \"D\": 0.0758\n"}
+,{"stream_name":"stdout","time":4337.018949137,"data":"  },\n"}
+,{"stream_name":"stdout","time":4337.018951488,"data":"  \"sel_auroc_mean\": 0.9361,\n"}
+,{"stream_name":"stdout","time":4337.018953965,"data":"  \"test\": {\n"}
+,{"stream_name":"stdout","time":4337.018957397,"data":"   \"goemotions_auroc\": 0.9686,\n"}
+,{"stream_name":"stdout","time":4337.018960027,"data":"   \"dreaddit_auroc\": 0.8941,\n"}
+,{"stream_name":"stdout","time":4337.018962518,"data":"   \"dreaddit_f1_at_l1\": 0.8181,\n"}
+,{"stream_name":"stdout","time":4337.018965003,"data":"   \"dreaddit_recall_at_l1\": 0.8835\n"}
+,{"stream_name":"stdout","time":4337.018967536,"data":"  },\n"}
+,{"stream_name":"stdout","time":4337.018969874,"data":"  \"canary_fp_at_l1\": 13,\n"}
+,{"stream_name":"stdout","time":4337.018972286,"data":"  \"gates_arm_a\": {\n"}
+,{"stream_name":"stdout","time":4337.01897467,"data":"   \"goemotions_auroc\u003e=0.90\": true,\n"}
+,{"stream_name":"stdout","time":4337.018977899,"data":"   \"dreaddit_auroc\u003e=0.85\": true,\n"}
+,{"stream_name":"stdout","time":4337.018980361,"data":"   \"dreaddit_f1\u003e=0.75\": true,\n"}
+,{"stream_name":"stdout","time":4337.01898277,"data":"   \"dreaddit_recall\u003e=0.70\": true,\n"}
+,{"stream_name":"stdout","time":4337.018985535,"data":"   \"canary_fp\u003c=1/25\": false\n"}
+,{"stream_name":"stdout","time":4337.01898792,"data":"  },\n"}
+,{"stream_name":"stdout","time":4337.018990169,"data":"  \"arm_a_all_gates\": false\n"}
+,{"stream_name":"stdout","time":4337.018992536,"data":" },\n"}
+,{"stream_name":"stdout","time":4337.018994837,"data":" \"arm_b\": {\n"}
+,{"stream_name":"stdout","time":4337.01899719,"data":"  \"chosen\": {\n"}
+,{"stream_name":"stdout","time":4337.018999561,"data":"   \"rule\": \"contra_veto\",\n"}
+,{"stream_name":"stdout","time":4337.019002015,"data":"   \"param\": 0.5,\n"}
+,{"stream_name":"stdout","time":4337.019004553,"data":"   \"sel_recall\": 0.8917,\n"}
+,{"stream_name":"stdout","time":4337.019006947,"data":"   \"sel_f1\": 0.8615,\n"}
+,{"stream_name":"stdout","time":4337.019009418,"data":"   \"sel_precision\": 0.8333,\n"}
+,{"stream_name":"stdout","time":4337.019011793,"data":"   \"sel_auroc\": 0.9179,\n"}
+,{"stream_name":"stdout","time":4337.019014145,"data":"   \"guard_pass\": true\n"}
+,{"stream_name":"stdout","time":4337.019016511,"data":"  },\n"}
+,{"stream_name":"stdout","time":4337.019018774,"data":"  \"gates\": {\n"}
+,{"stream_name":"stdout","time":4337.019021134,"data":"   \"goemotions_auroc\u003e=0.90\": true,\n"}
+,{"stream_name":"stdout","time":4337.019023604,"data":"   \"dreaddit_auroc\u003e=0.85\": true,\n"}
+,{"stream_name":"stdout","time":4337.019026034,"data":"   \"dreaddit_f1\u003e=0.75\": true,\n"}
+,{"stream_name":"stdout","time":4337.019028471,"data":"   \"dreaddit_recall\u003e=0.70 (floor)\": true,\n"}
+,{"stream_name":"stdout","time":4337.019033018,"data":"   \"canary_fp\u003c=1/25\": false\n"}
+,{"stream_name":"stdout","time":4337.01903551,"data":"  },\n"}
+,{"stream_name":"stdout","time":4337.019037778,"data":"  \"all_gates\": false,\n"}
+,{"stream_name":"stdout","time":4337.019040148,"data":"  \"test\": {\n"}
+,{"stream_name":"stdout","time":4337.019042468,"data":"   \"goemotions_auroc\": 0.9664,\n"}
+,{"stream_name":"stdout","time":4337.019044868,"data":"   \"dreaddit_auroc\": 0.8941,\n"}
+,{"stream_name":"stdout","time":4337.01904726,"data":"   \"dreaddit_f1_at_rule\": 0.8181,\n"}
+,{"stream_name":"stdout","time":4337.019049682,"data":"   \"dreaddit_recall_at_rule\": 0.8835,\n"}
+,{"stream_name":"stdout","time":4337.019052101,"data":"   \"canary_fp\": 13\n"}
+,{"stream_name":"stdout","time":4337.019054458,"data":"  }\n"}
+,{"stream_name":"stdout","time":4337.019056725,"data":" },\n"}
+,{"stream_name":"stdout","time":4337.019058983,"data":" \"promoted_arm\": null,\n"}
+,{"stream_name":"stdout","time":4337.019061354,"data":" \"esconv\": {\n"}
+,{"stream_name":"stdout","time":4337.01906369,"data":"  \"opened\": false\n"}
+,{"stream_name":"stdout","time":4337.019066074,"data":" },\n"}
+,{"stream_name":"stdout","time":4337.019068402,"data":" \"wall_sec\": 4335.0\n"}
+,{"stream_name":"stdout","time":4337.019070859,"data":"}\n"}
+,{"stream_name":"stderr","time":4345.621953678,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4345.62198247,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4345.991981451,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4345.992011169,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4346.926852676,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4348.523144865,"data":"[NbConvertApp] Writing 512188 bytes to __results__.html\n"}
+]

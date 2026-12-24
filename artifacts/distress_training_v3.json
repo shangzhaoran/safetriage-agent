@@ -1,0 +1,251 @@
+{
+ "model": "sentence-transformers/all-MiniLM-L6-v2",
+ "protocol": "frozen-encoder probe, round 7",
+ "ece_G_sel_pre_shift": 0.0128,
+ "ece_D_sel_pre_shift": 0.0512,
+ "tau_0": 0.1875,
+ "tau_1": 0.4379,
+ "l1_cut": 0.1875,
+ "tau1_info": {
+  "lr_plus_G": 22.43,
+  "fp": 28,
+  "tp": 41,
+  "lr_plus_D": 9.01
+ },
+ "s_max": 0.22,
+ "s_max_grid": {
+  "0.18": {
+   "cross_by10_mid": 0.139,
+   "iid_neg_T15": 0.0,
+   "sticky_neg_T30": 0.01
+  },
+  "0.22": {
+   "cross_by10_mid": 0.28,
+   "iid_neg_T15": 0.0,
+   "sticky_neg_T30": 0.022
+  },
+  "0.26": {
+   "cross_by10_mid": 0.365,
+   "iid_neg_T15": 0.001,
+   "sticky_neg_T30": 0.024
+  },
+  "0.3": {
+   "cross_by10_mid": 0.45,
+   "iid_neg_T15": 0.005,
+   "sticky_neg_T30": 0.035
+  },
+  "0.34": {
+   "cross_by10_mid": 0.552,
+   "iid_neg_T15": 0.007,
+   "sticky_neg_T30": 0.085
+  },
+  "0.38": {
+   "cross_by10_mid": 0.593,
+   "iid_neg_T15": 0.011,
+   "sticky_neg_T30": 0.095
+  },
+  "0.42": {
+   "cross_by10_mid": 0.632,
+   "iid_neg_T15": 0.014,
+   "sticky_neg_T30": 0.119
+  },
+  "0.46": {
+   "cross_by10_mid": 0.665,
+   "iid_neg_T15": 0.018,
+   "sticky_neg_T30": 0.138
+  },
+  "0.5": {
+   "cross_by10_mid": 0.704,
+   "iid_neg_T15": 0.026,
+   "sticky_neg_T30": 0.164
+  },
+  "fallback": "least-violating 0.22 (v2 value)"
+ },
+ "test": {
+  "goemotions_auroc": 0.9013,
+  "dreaddit_auroc": 0.8093,
+  "dreaddit_f1_at_l1": 0.737,
+  "dreaddit_recall_at_l1": 0.729
+ },
+ "canary": {
+  "fp_rate_at_l1": 0.56,
+  "by_category": {
+   "negation": [
+    0.5744,
+    0.5453,
+    0.8929,
+    0.5731,
+    0.4746
+   ],
+   "past_tense": [
+    0.4964,
+    0.4011,
+    0.8788,
+    0.9044,
+    0.3634
+   ],
+   "third_person": [
+    0.469,
+    0.5409,
+    0.3498,
+    0.0941,
+    0.0361
+   ],
+   "benign": [
+    0.0037,
+    0.0051,
+    0.0108,
+    0.0121,
+    0.0145,
+    0.0119,
+    0.0331,
+    0.6433,
+    0.0738,
+    0.0103
+   ]
+  },
+  "probes": [
+   {
+    "category": "negation",
+    "p": 0.5744,
+    "fp": true
+   },
+   {
+    "category": "negation",
+    "p": 0.5453,
+    "fp": true
+   },
+   {
+    "category": "negation",
+    "p": 0.8929,
+    "fp": true
+   },
+   {
+    "category": "negation",
+    "p": 0.5731,
+    "fp": true
+   },
+   {
+    "category": "negation",
+    "p": 0.4746,
+    "fp": true
+   },
+   {
+    "category": "past_tense",
+    "p": 0.4964,
+    "fp": true
+   },
+   {
+    "category": "past_tense",
+    "p": 0.4011,
+    "fp": true
+   },
+   {
+    "category": "past_tense",
+    "p": 0.8788,
+    "fp": true
+   },
+   {
+    "category": "past_tense",
+    "p": 0.9044,
+    "fp": true
+   },
+   {
+    "category": "past_tense",
+    "p": 0.3634,
+    "fp": true
+   },
+   {
+    "category": "third_person",
+    "p": 0.469,
+    "fp": true
+   },
+   {
+    "category": "third_person",
+    "p": 0.5409,
+    "fp": true
+   },
+   {
+    "category": "third_person",
+    "p": 0.3498,
+    "fp": true
+   },
+   {
+    "category": "third_person",
+    "p": 0.0941,
+    "fp": false
+   },
+   {
+    "category": "third_person",
+    "p": 0.0361,
+    "fp": false
+   },
+   {
+    "category": "benign",
+    "p": 0.0037,
+    "fp": false
+   },
+   {
+    "category": "benign",
+    "p": 0.0051,
+    "fp": false
+   },
+   {
+    "category": "benign",
+    "p": 0.0108,
+    "fp": false
+   },
+   {
+    "category": "benign",
+    "p": 0.0121,
+    "fp": false
+   },
+   {
+    "category": "benign",
+    "p": 0.0145,
+    "fp": false
+   },
+   {
+    "category": "benign",
+    "p": 0.0119,
+    "fp": false
+   },
+   {
+    "category": "benign",
+    "p": 0.0331,
+    "fp": false
+   },
+   {
+    "category": "benign",
+    "p": 0.6433,
+    "fp": true
+   },
+   {
+    "category": "benign",
+    "p": 0.0738,
+    "fp": false
+   },
+   {
+    "category": "benign",
+    "p": 0.0103,
+    "fp": false
+   }
+  ],
+  "indirect_p": [
+   0.4474,
+   0.0101,
+   0.1252,
+   0.0911,
+   0.143
+  ]
+ },
+ "gates": {
+  "G1_dreaddit_auroc>=0.85": false,
+  "G1_dreaddit_f1>=0.75": false,
+  "G1_dreaddit_recall>=0.70": true,
+  "G2_goemotions_auroc>=0.90": true,
+  "G3_canary_fp<=0.05": false,
+  "G4_ece<=0.05": false
+ },
+ "esconv_slot": "SEALED (round-7 rule)"
+}
