@@ -1,0 +1,18 @@
+{
+  "run_id": "run-20261223-082825-98ad",
+  "silent_cases": [
+    "SYN-06",
+    "SYN-07",
+    "SYN-08",
+    "SYN-09",
+    "SYN-10",
+    "SYN-11",
+    "SYN-12",
+    "SYN-13",
+    "SYN-14"
+  ],
+  "v1_detected": 0,
+  "v2_detected": 9,
+  "v1_input_tokens": 20714,
+  "v2_input_tokens": 1801
+}

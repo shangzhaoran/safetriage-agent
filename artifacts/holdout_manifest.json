@@ -1,0 +1,6 @@
+{
+  "holdout_cases": 10,
+  "sha256": "12ee3879dd61a83e924344655b4b06504b81c11b8eab5ff21f3825d2677be383",
+  "sealed": true,
+  "note": "Do not inspect or tune against holdout. Run once with --holdout-final at submission time."
+}
