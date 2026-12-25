@@ -3,7 +3,7 @@ DEV 文章更新稿 v2（备稿，未发布）
 原文：https://dev.to/zhaoran/when-benign-turns-escalate-multi-turn-triage-traces-4-exit-pii-audits-in-sentry-117g
 正文以 2026-12-25 抓取的已发布版本为准，主体结构与措辞不动，只做三处改动：
   (a) "Reproduce it" 中的演示视频链接换成占位符 {{YOUTUBE_URL}}（新版视频链接随后填入；
-      也可用 DEV 的 {% youtube <id> %} 语法改为嵌入，二选一）；
+      也可用 DEV 的 youtube 嵌入标签语法改为嵌入，二选一）；
   (b) 在 "Results, stated plainly" 之后新增一节 "Post-submission update (Dec 25)"；
   (c) 新增节数字逐项核对 docs/classifier-v4-run.md、docs/classifier-v5-run.md 与 README §9。
 图片沿用原文已上传的 5 张（URL 见正文），不需重新上传；图 2–4 的 alt 文本为按图内容重写，
