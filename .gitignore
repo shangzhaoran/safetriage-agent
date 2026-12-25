@@ -17,3 +17,5 @@ kaggle_v5/dataset/
 *.safetensors
 pytorch_model.bin
 ESConv.json
+
+node_modules/

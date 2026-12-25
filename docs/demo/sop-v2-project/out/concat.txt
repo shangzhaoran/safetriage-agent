@@ -1,0 +1,7 @@
+file '/home/hatch/workspace/safetriage-agent/docs/demo/sop-v2-project/out/seg0.mp4'
+file '/home/hatch/workspace/safetriage-agent/docs/demo/sop-v2-project/out/seg1.mp4'
+file '/home/hatch/workspace/safetriage-agent/docs/demo/sop-v2-project/out/seg2.mp4'
+file '/home/hatch/workspace/safetriage-agent/docs/demo/sop-v2-project/out/seg3.mp4'
+file '/home/hatch/workspace/safetriage-agent/docs/demo/sop-v2-project/out/seg4.mp4'
+file '/home/hatch/workspace/safetriage-agent/docs/demo/sop-v2-project/out/seg5.mp4'
+file '/home/hatch/workspace/safetriage-agent/docs/demo/sop-v2-project/out/seg6.mp4'

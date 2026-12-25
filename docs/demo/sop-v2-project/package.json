@@ -1,0 +1,23 @@
+{
+  "name": "sop-v1-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@remotion/cli": "^4.0.405",
+    "@remotion/fonts": "^4.0.405",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.405"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.33",
+    "typescript": "^5.9.3"
+  }
+}

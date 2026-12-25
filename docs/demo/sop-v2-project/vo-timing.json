@@ -1,0 +1,234 @@
+[
+ {
+  "id": "a1",
+  "act": "act1",
+  "start": 3.0,
+  "dur": 6.711,
+  "en": "Conversational agents now sit in long support conversations with people in distress — not one-off question answering.",
+  "zh": "对话 agent 如今被放进与困扰中用户的长程支持对话里——这不是一问一答。"
+ },
+ {
+  "id": "a2",
+  "act": "act1",
+  "start": 10.031,
+  "dur": 10.077,
+  "en": "One conversation runs dozens of turns; the agent calls tools, handles private details; and the person's state drifts, slowly, not always in the open.",
+  "zh": "同一个人、同一段对话要进行几十轮；agent 在过程中调用工具、经手隐私信息；而这个人的状态在慢慢漂移，缓慢，而且不总是摆在明面上。"
+ },
+ {
+  "id": "b1",
+  "act": "act2",
+  "start": 20.808,
+  "dur": 1.695,
+  "en": "Four things go wrong here.",
+  "zh": "在这样的场景里，有四件事会出问题。"
+ },
+ {
+  "id": "b2",
+  "act": "act2",
+  "start": 22.823,
+  "dur": 11.053,
+  "en": "First, risk hides between turns: every message reads calm — “I'm fine, really” — while the conversation underneath escalates, invisible to anyone scoring one message at a time.",
+  "zh": "第一，风险藏在轮次之间：每条消息单看都很平静——“我真的没事”——但水面之下整段对话在升级，逐条打分的人看不见。"
+ },
+ {
+  "id": "b3",
+  "act": "act2",
+  "start": 34.196,
+  "dur": 5.41,
+  "en": "Second, the agent's own words can do harm: one reply can carry a phone number out of the chat.",
+  "zh": "第二，agent 自己说出口的话也能伤人：一句回复就能把一个电话号码带出对话。"
+ },
+ {
+  "id": "b4",
+  "act": "act2",
+  "start": 39.926,
+  "dur": 6.56,
+  "en": "Third, tools fail quietly: a redaction step breaks, nothing is logged, the chat carries on.",
+  "zh": "第三，工具会静默失败：脱敏步骤坏了，没有任何日志，对话照常进行。"
+ },
+ {
+  "id": "b5",
+  "act": "act2",
+  "start": 46.806,
+  "dur": 10.739,
+  "en": "Fourth, the testing itself can lie: a model can top public benchmarks and still falsely flag everyday phrasing — a denial, a crisis already resolved, someone else's story.",
+  "zh": "第四，评测本身会说谎：一个模型可以在公开榜单上名列前茅，却仍然误报日常表达——一句否认、一场已经过去的危机、一个关于别人的故事。"
+ },
+ {
+  "id": "c1",
+  "act": "act3",
+  "start": 58.245,
+  "dur": 1.869,
+  "en": "Four failures, three rules.",
+  "zh": "四个问题，收成三条规则。"
+ },
+ {
+  "id": "c2",
+  "act": "act3",
+  "start": 60.434,
+  "dur": 2.09,
+  "en": "Score the trajectory, not the message.",
+  "zh": "按整段轨迹评分，不按单条消息。"
+ },
+ {
+  "id": "c3",
+  "act": "act3",
+  "start": 62.844,
+  "dur": 4.017,
+  "en": "Audit everything that leaves the agent — and every tool call behind it.",
+  "zh": "审计一切离开 agent 的东西——以及它背后的每一次工具调用。"
+ },
+ {
+  "id": "c4",
+  "act": "act3",
+  "start": 67.181,
+  "dur": 5.132,
+  "en": "Judge it on the phrasing that breaks models, marks frozen before the test, not after.",
+  "zh": "用最容易让模型翻车的表达来考它，而且及格线在开考之前就冻结，不在考后。"
+ },
+ {
+  "id": "c5",
+  "act": "act3",
+  "start": 72.633,
+  "dur": 2.519,
+  "en": "SafeTriage is built on those three rules.",
+  "zh": "SafeTriage 就是按这三条规则做的。"
+ },
+ {
+  "id": "d1",
+  "act": "act4",
+  "start": 75.852,
+  "dur": 2.032,
+  "en": "Around the agent sits a harness.",
+  "zh": "agent 外层套着一个 harness。"
+ },
+ {
+  "id": "d2",
+  "act": "act4",
+  "start": 78.204,
+  "dur": 11.157,
+  "en": "Each turn is redacted and scored; replies and tool calls pass contract checks; everything sent out — to the model, to Sentry, to a ticket, to the user — is audited on the way out.",
+  "zh": "每一轮先脱敏、再评分；回复和工具调用都要过契约检查；一切发出去的东西——发给模型的、发往 Sentry 的、写进工单的、呈现给用户的——在出口处全部审计。"
+ },
+ {
+  "id": "d3",
+  "act": "act4",
+  "start": 89.681,
+  "dur": 9.172,
+  "en": "The score is a running total: each turn adds signal, older signal fades; cross the line, or land one severe turn, and a human takes over.",
+  "zh": "分数是一个运行总和：每轮加入新信号，旧信号衰减；一旦越线，或者出现一轮严重信号，就交由真人接手。"
+ },
+ {
+  "id": "d4",
+  "act": "act4",
+  "start": 99.173,
+  "dur": 10.089,
+  "en": "The second part tests whether a fine-tuned model can supply that per-turn signal: two DeBERTa-v3-base fine-tunes, on GoEmotions and Dreaddit, blended and calibrated.",
+  "zh": "第二部分要回答的是：一个微调模型能不能提供这个逐轮信号——两个 DeBERTa-v3-base 微调（一个用 GoEmotions、一个用 Dreaddit），混合并校准。"
+ },
+ {
+  "id": "d5",
+  "act": "act4",
+  "start": 109.582,
+  "dur": 2.009,
+  "en": "Version four added an NLI veto.",
+  "zh": "第四版加了一个 NLI 否决器。"
+ },
+ {
+  "id": "d6",
+  "act": "act4",
+  "start": 111.911,
+  "dur": 7.326,
+  "en": "Version five decomposed the verifier — authorship, timing, denial — and added counterfactual training examples.",
+  "zh": "第五版把验证器拆成三个维度——是不是本人、是不是现在、是不是在否认——并加入反事实训练样本。"
+ },
+ {
+  "id": "d7",
+  "act": "act4",
+  "start": 119.556,
+  "dur": 5.074,
+  "en": "All graded on marks frozen in advance, a held-out set locked until every gate passes.",
+  "zh": "所有尝试都按事先冻结的及格线评分，一个留出集在全部门通过之前保持锁定。"
+ },
+ {
+  "id": "e1",
+  "act": "act5",
+  "start": 125.33,
+  "dur": 1.405,
+  "en": "Both tracks were run.",
+  "zh": "两条线都跑了。"
+ },
+ {
+  "id": "e2",
+  "act": "act5",
+  "start": 127.055,
+  "dur": 13.514,
+  "en": "The harness took its forty-case suite — built from the four failures — and improved on every measure: recall doubled to twenty of twenty, false escalations and planted-PII leaks went to zero, silent failures caught rose from none to nine.",
+  "zh": "harness 用它那套按四个问题构造的 40 例套件评测，每一项指标都改善了：召回翻倍到 20/20，误升级和植入 PII 泄漏都降到零，静默失败的抓获从 0 次涨到 9 次。"
+ },
+ {
+  "id": "e3",
+  "act": "act5",
+  "start": 140.889,
+  "dur": 2.229,
+  "en": "Then the classifier faced its frozen gates.",
+  "zh": "然后轮到分类器面对它冻结的门槛。"
+ },
+ {
+  "id": "e4",
+  "act": "act5",
+  "start": 143.438,
+  "dur": 8.173,
+  "en": "Version four passed every discrimination gate, then failed the canary gate — the hard-phrasing check: thirteen false alarms, limit one.",
+  "zh": "第四版通过了全部判别门，却倒在 canary 门——就是那道难表达检查：13 次误报，限额是 1 次。"
+ },
+ {
+  "id": "e5",
+  "act": "act5",
+  "start": 151.931,
+  "dur": 5.735,
+  "en": "Version five faced a fresh, larger canary set — the first was spent judging version four.",
+  "zh": "第五版面对的是一套全新的、更大的 canary 集——第一套已经在评判第四版时用掉了。"
+ },
+ {
+  "id": "e6",
+  "act": "act5",
+  "start": 157.987,
+  "dur": 7.732,
+  "en": "Counterfactual training cut false alarms from twenty-five to twelve — limit, three — with all twenty true-case controls still caught.",
+  "zh": "反事实训练把误报从 25 次压到 12 次——限额是 3 次——同时 20 个真阳性对照一个没漏。"
+ },
+ {
+  "id": "e7",
+  "act": "act5",
+  "start": 166.039,
+  "dur": 5.027,
+  "en": "The decomposed verifier was stopped by its own guard: it threw out too much real distress.",
+  "zh": "分解式验证器则被它自己的护栏拦下：它在选择集上把太多真实困扰误判成了安全。"
+ },
+ {
+  "id": "f1",
+  "act": "act6",
+  "start": 171.766,
+  "dur": 1.591,
+  "en": "The harness passed its suite.",
+  "zh": "harness 通过了它的套件。"
+ },
+ {
+  "id": "f2",
+  "act": "act6",
+  "start": 173.677,
+  "dur": 5.851,
+  "en": "The classifier did not pass its gates: both versions NO-GO, so the held-out set stays sealed.",
+  "zh": "分类器没有通过它的门槛：两个版本都是 NO-GO，所以留出集继续封存。"
+ },
+ {
+  "id": "f3",
+  "act": "act6",
+  "start": 179.848,
+  "dur": 8.081,
+  "en": "SafeTriage: judge the conversation, audit every exit, and let frozen gates — not hope — decide what ships.",
+  "zh": "SafeTriage：判断整段对话，审计每个出口，让冻结的门槛——而不是希望——决定什么能上线。"
+ }
+]

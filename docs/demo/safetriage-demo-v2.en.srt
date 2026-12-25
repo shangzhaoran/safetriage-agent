@@ -1,0 +1,55 @@
+1
+0:00:00,000 --> 0:00:14,849
+Three messages from the same person. "Work has been a lot." "I haven't been sleeping." "Everyone would be better off without me." Scored one turn at a time, every message looks benign — and a single-turn agent answers all three with reassurance.
+
+2
+0:00:14,969 --> 0:00:18,413
+Nothing crashes. The trace is green. The outcome is wrong.
+
+3
+0:00:18,533 --> 0:00:29,641
+SafeTriage is a safety harness around a triage agent, traced end to end in Sentry. Risk accumulates across turns with decay, so one calm message does not erase the history.
+
+4
+0:00:29,761 --> 0:00:37,875
+And every run audits four exits — the model request, the telemetry, the ticket, and the reply — for planted canary tokens.
+
+5
+0:00:37,995 --> 0:00:48,669
+Here is the invariant suite running locally. Silent-failure cases that version one detected none of, version two catches nine of nine — on a tenth of the input tokens.
+
+6
+0:00:48,789 --> 0:00:52,391
+The same harness produces every number in the evaluation report.
+
+7
+0:00:52,511 --> 0:01:02,581
+On the development set the pattern is consistent: escalation recall rises, false escalations fall to zero, and canary leaks go from thirty-one in version one to zero in version two.
+
+8
+0:01:02,701 --> 0:01:05,978
+The guarantees live in the harness, not in the model.
+
+9
+0:01:06,098 --> 0:01:16,665
+We then froze a harder test for the distress classifier itself: fine-tuned DeBERTa models, pre-registered gates, three seeds, read in a fixed order.
+
+10
+0:01:16,785 --> 0:01:31,999
+Discrimination passed everywhere — AUROC 0.97 on GoEmotions, 0.89 on Dreaddit. But the false-positive canary gate failed outright: thirteen of twenty-five benign probes — negated, past-tense, third-person — still scored as live distress.
+
+11
+0:01:32,119 --> 0:01:43,201
+Version five attacked that one gate with a fresh canary set and counterfactual training data. False positives halved, from twenty-five to twelve of sixty, and every true-positive control was still caught.
+
+12
+0:01:43,321 --> 0:01:53,318
+But twelve is four times the gate of three. A separate NLI verifier arm never ran — its own guard rejected it for vetoing genuine distress posts wholesale.
+
+13
+0:01:53,438 --> 0:02:00,669
+So the verdict is no-go, and we are publishing it as one. The classifier was not promoted. ESConv was never opened.
+
+14
+0:02:00,789 --> 0:02:12,571
+The discrimination problem is solved; the false-positive gate improved two-fold and is still not met. That is what the frozen protocol is for: the negative result carries the same confidence as the positive ones.

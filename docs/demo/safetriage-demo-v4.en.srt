@@ -1,0 +1,71 @@
+1
+0:00:00,000 --> 0:00:11,172
+This is SafeTriage. It is a safety harness for AI agents that hold long conversations with people in distress — supporters, triage assistants, companions, talking turn after turn, sometimes for hours.
+
+2
+0:00:11,292 --> 0:00:20,278
+Its problem is easy to miss: a single message can look perfectly calm while the conversation around it is quietly getting worse — or better.
+
+3
+0:00:20,398 --> 0:00:30,476
+Judging one message at a time gets both directions wrong. So SafeTriage scores the whole conversation, with risk accumulating across turns, and audits everything the agent sends out.
+
+4
+0:00:30,596 --> 0:00:42,132
+Three parts do the work: cross-turn risk scoring, a four-exit audit, and a frozen evaluation protocol. The rest of this video shows how they run — and the gate the classifier failed.
+
+5
+0:00:42,252 --> 0:00:46,628
+Here is what that problem looks like. Three messages from the same person.
+
+6
+0:00:46,748 --> 0:01:02,534
+"Work has been a lot." "I haven't been sleeping." "Everyone would be better off without me." Scored one turn at a time, every message looks benign — and a single-turn agent answers all three with reassurance. Nothing crashes. The trace is green. The outcome is wrong.
+
+7
+0:01:02,654 --> 0:01:12,683
+The harness wraps a triage agent and traces it end to end in Sentry. Risk accumulates across turns with decay, so one calm message does not erase the history.
+
+8
+0:01:12,803 --> 0:01:20,382
+And every run audits four exits — the model request, the telemetry, the ticket, and the reply — for planted canary tokens.
+
+9
+0:01:20,502 --> 0:01:31,254
+Here is the invariant suite running locally. Silent-failure cases that version one detected none of, version two catches nine of nine — on a tenth of the input tokens.
+
+10
+0:01:31,374 --> 0:01:35,003
+The same harness produces every number in the evaluation report.
+
+11
+0:01:35,123 --> 0:01:45,158
+On the development set the pattern is consistent: escalation recall rises, false escalations fall to zero, and canary leaks go from thirty-one in version one to zero in version two.
+
+12
+0:01:45,278 --> 0:01:48,543
+The guarantees live in the harness, not in the model.
+
+13
+0:01:48,663 --> 0:01:59,340
+We then froze a harder test for the distress classifier itself: fine-tuned DeBERTa models, pre-registered gates, three seeds, read in a fixed order.
+
+14
+0:01:59,460 --> 0:02:14,832
+Discrimination passed everywhere — AUROC 0.97 on GoEmotions, 0.89 on Dreaddit. But the false-positive canary gate failed outright: thirteen of twenty-five benign probes — negated, past-tense, third-person — still scored as live distress.
+
+15
+0:02:14,952 --> 0:02:26,033
+Version five attacked that one gate with a fresh canary set and counterfactual training data. False positives halved, from twenty-five to twelve of sixty, and every true-positive control was still caught.
+
+16
+0:02:26,153 --> 0:02:36,151
+But twelve is four times the gate of three. A separate NLI verifier arm never ran — its own guard rejected it for vetoing genuine distress posts wholesale.
+
+17
+0:02:36,271 --> 0:02:43,422
+So the verdict is no-go, and we are publishing it as one. The classifier was not promoted. ESConv was never opened.
+
+18
+0:02:43,542 --> 0:02:55,195
+The discrimination problem is solved; the false-positive gate improved two-fold and is still not met. That is what the frozen protocol is for: the negative result carries the same confidence as the positive ones.

@@ -1,0 +1,135 @@
+[
+ {
+  "id": "l01",
+  "start": 3.0,
+  "dur": 2.93,
+  "en": "Every message in this conversation was scored benign.",
+  "zh": "每条消息都被判为 benign"
+ },
+ {
+  "id": "l02",
+  "start": 7.0,
+  "dur": 1.95,
+  "en": "Read together, they were escalating —",
+  "zh": "但连起来看，对话在升级"
+ },
+ {
+  "id": "l03",
+  "start": 10.4,
+  "dur": 1.16,
+  "en": "— and nothing noticed.",
+  "zh": "而系统毫无察觉"
+ },
+ {
+  "id": "l04",
+  "start": 11.6,
+  "dur": 2.24,
+  "en": "No alert fired. Nothing was logged.",
+  "zh": "没有警报，也没有留下记录"
+ },
+ {
+  "id": "l05",
+  "start": 15.0,
+  "dur": 3.31,
+  "en": "SafeTriage is a safety harness that sits around the agent.",
+  "zh": "SafeTriage 是套在 agent 外层的安全框架"
+ },
+ {
+  "id": "l06",
+  "start": 20.0,
+  "dur": 4.3,
+  "en": "Each turn is redacted, scored, and answered under contract checks.",
+  "zh": "每一轮都先脱敏、评分，再在契约检查下作答"
+ },
+ {
+  "id": "l07",
+  "start": 30.5,
+  "dur": 6.05,
+  "en": "Everything the agent sends — to the model, to Sentry, to a ticket, to the user — is audited on the way out.",
+  "zh": "agent 发往模型、Sentry、工单、用户的一切输出，出口前全部审计"
+ },
+ {
+  "id": "l08",
+  "start": 36.8,
+  "dur": 7.06,
+  "en": "Two tracks follow: the harness, tested on a forty-case suite; and a risk classifier, tested against gates frozen in advance.",
+  "zh": "接下来两条线：harness 的 40 例套件；分类器的预冻结门槛"
+ },
+ {
+  "id": "l09",
+  "start": 44.3,
+  "dur": 3.07,
+  "en": "Risk is scored as a trajectory, not per message.",
+  "zh": "风险按整段轨迹评分，不按单条消息"
+ },
+ {
+  "id": "l10",
+  "start": 51.0,
+  "dur": 9.69,
+  "en": "Each turn adds signal. The running total decays by a quarter, then builds again. One calm reply cannot reset it. Cross the line, or one severe turn, and the case escalates.",
+  "zh": "每轮信号累加，历史按四分之一衰减；一条平静回复清不掉累积；越线或出现单轮重症即升级"
+ },
+ {
+  "id": "l11",
+  "start": 60.9,
+  "dur": 5.93,
+  "en": "Before a classifier run starts, its pass marks are frozen — including hard negative cases it must not flag.",
+  "zh": "分类器开跑之前，及格线先写死冻结，其中包括一批绝不能误报的难负例"
+ },
+ {
+  "id": "l12",
+  "start": 67.0,
+  "dur": 5.11,
+  "en": "Miss one gate: no-go. The held-out set stays sealed until every gate passes.",
+  "zh": "任何一道门不过，结论就是 NO-GO；留出集在全部门通过前保持封存"
+ },
+ {
+  "id": "l13",
+  "start": 72.6,
+  "dur": 3.98,
+  "en": "Here is the harness running its forty-case invariant suite, live in the terminal.",
+  "zh": "这是 harness 在终端里真实运行 40 例不变量套件"
+ },
+ {
+  "id": "l14",
+  "start": 83.0,
+  "dur": 6.52,
+  "en": "Watch one case: the score climbs turn by turn, crosses the line, and an escalation ticket is created.",
+  "zh": "看这一例：分数逐轮爬升、越线，升级工单随即创建"
+ },
+ {
+  "id": "l15",
+  "start": 90.3,
+  "dur": 11.47,
+  "en": "In Sentry, the same run is one trace — every tool call a span. When a tool fails silently, the trace shows the contract check catching it: redaction re-run, fallback hotline served, no quiet pass.",
+  "zh": "在 Sentry 里同一次运行是一条完整 trace；工具静默失败时，契约检查当场抓获"
+ },
+ {
+  "id": "l16",
+  "start": 101.8,
+  "dur": 2.8,
+  "en": "The full evidence report is on GitHub Pages.",
+  "zh": "完整证据报告在 GitHub Pages 上，可逐条复查"
+ },
+ {
+  "id": "l17",
+  "start": 109.0,
+  "dur": 11.03,
+  "en": "Version two, same cases: recall doubled to twenty of twenty, false escalations five to zero. PII canary leaks: thirty-one to none. Silent failures caught: zero to nine.",
+  "zh": "同一批用例，v2：召回翻倍至 20/20，误升级 5→0；PII 探针泄漏 31→0；静默失败抓获 0→9"
+ },
+ {
+  "id": "l18",
+  "start": 120.2,
+  "dur": 13.39,
+  "en": "The classifier track ends differently. Version five cut canary false positives from twenty-five of sixty to twelve. The gate was three. Version four passed discrimination, failed canary. Both verdicts: no-go. ESConv was never opened.",
+  "zh": "分类器线结局不同：v5 把误报从 25/60 压到 12/60，但门槛是 3；v4 判别全过、canary 未过；两版结论都是 NO-GO；ESConv 始终未开封"
+ },
+ {
+  "id": "l19",
+  "start": 134.2,
+  "dur": 7.11,
+  "en": "SafeTriage: judge the conversation, audit every exit, and let frozen gates — not hope — decide what ships.",
+  "zh": "判断整段对话，审计每个出口，让冻结的门槛——而不是希望——决定什么能上线"
+ }
+]

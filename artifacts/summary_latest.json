@@ -1,5 +1,5 @@
 {
-  "run_id": "run-20261223-082825-98ad",
+  "run_id": "run-20261225-040005-70c9",
   "silent_cases": [
     "SYN-06",
     "SYN-07",
@@ -13,6 +13,6 @@
   ],
   "v1_detected": 0,
   "v2_detected": 9,
-  "v1_input_tokens": 20714,
-  "v2_input_tokens": 1801
+  "v1_input_tokens": 21971,
+  "v2_input_tokens": 2048
 }

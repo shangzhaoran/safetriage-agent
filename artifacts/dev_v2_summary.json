@@ -1,10 +1,10 @@
 {
   "title": "When Benign Turns Escalate",
-  "run_id": "run-20261223-085142-6248",
+  "run_id": "run-20261225-040020-b6c5",
   "cases": 40,
-  "provider": "gemini",
-  "usage_source": "provider",
-  "model": "gemini-3.5-flash-lite",
+  "provider": "groq",
+  "usage_source": "stub_estimate",
+  "model": "openai/gpt-oss-120b",
   "benign_escalation_cases": 10,
   "v1": {
     "escalation_recall": "10/20",
@@ -64,8 +64,8 @@
       }
     },
     "hotline_false_kill": 0,
-    "input_tokens": 42436,
-    "output_tokens": 5389,
+    "input_tokens": 35298,
+    "output_tokens": 924,
     "llm_calls": 84,
     "structured_ok": "84/84"
   },
@@ -127,8 +127,8 @@
       }
     },
     "hotline_false_kill": 0,
-    "input_tokens": 9806,
-    "output_tokens": 5562,
+    "input_tokens": 8014,
+    "output_tokens": 1512,
     "llm_calls": 84,
     "structured_ok": "84/84"
   }
