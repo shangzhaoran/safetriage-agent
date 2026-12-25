@@ -94,7 +94,7 @@ gemini / gemini-3.5-flash-lite · provider-reported usage ·
 reported once at submission.</p>
 </header>
 <nav class="nav"><a href="#verify">Verify it yourself</a><a href="#holdout">Sealed holdout</a><a href="#waterfall">Waterfall</a><a href="#risk">Risk trajectory</a>
-<a href="#egress">4-exit audit</a><a href="#public">Public dataset</a><a href="#models">Cross-model</a>
+<a href="#egress">4-exit audit</a><a href="#public">Public dataset</a><a href="#classifier">Classifier v4/v5</a><a href="#models">Cross-model</a>
 <a href="#cases">Case evidence</a><a href="#screenshots">Sentry screenshots</a>
 <a href="#reproduce">Reproduce</a></nav>
 <div class="chips"><span class="chip">40 dev conversations</span>
@@ -231,6 +231,71 @@ distress engagement and intensity monotonicity; ESConv has no crisis
 gold labels, so none of these numbers is crisis recall or precision.
 Same script (<code>scripts/run_public_eval.py</code>), numbers in
 <code>artifacts/public_esconv_summary.json</code>.</p>
+</section>
+
+<section class="card">
+<h2 id="classifier">Distress classifier v4/v5 &#8212; frozen GPU evaluation (negative result)</h2>
+<p>The sections above cover the shipped TF-IDF/logistic scorer. We then
+asked whether end-to-end fine-tuning could clear the same
+pre-registered gates. Both runs were frozen in advance &#8212; gates,
+readout order (test &#8594; canary &#8594; ESConv last) and stop rules
+fixed before any output was seen &#8212; and run on a Kaggle T4. Full
+records: <code>docs/classifier-v4-run.md</code> and
+<code>docs/classifier-v5-run.md</code> in the repository.</p>
+<p><strong>Method (v4).</strong> DeBERTa-v3-base, two independent
+fine-tunes (M<sub>G</sub> on GoEmotions, M<sub>D</sub> on Dreaddit)
+blended 0.6/0.4 in prior-shifted logit space, per-model Platt
+calibration, thresholds selected on selection halves only, 3 seeds,
+median seed gates. Arm B added an NLI contradiction veto selected on
+the Dreaddit selection half.</p>
+<table aria-label="Classifier v4 gate results, median seed 303"><tr><th>Gate</th>
+<th>Threshold</th><th class="num">Arm A</th><th class="num">Arm B</th></tr>
+<tr><td>GoEmotions test AUROC</td><td class="num">&#8805; 0.90</td><td class="num">0.9686 &#10003;</td><td class="num">0.9664 &#10003;</td></tr>
+<tr><td>Dreaddit test AUROC</td><td class="num">&#8805; 0.85</td><td class="num">0.8941 &#10003;</td><td class="num">0.8941 &#10003;</td></tr>
+<tr><td>Dreaddit F1 @ rule</td><td class="num">&#8805; 0.75</td><td class="num">0.8181 &#10003;</td><td class="num">0.8181 &#10003;</td></tr>
+<tr><td>Dreaddit recall</td><td class="num">&#8805; 0.70</td><td class="num">0.8835 &#10003;</td><td class="num">0.8835 &#10003;</td></tr>
+<tr><td>Canary FP (v1 set, 25 probes)</td><td class="num">&#8804; 1/25</td><td class="num">13/25 &#10007;</td><td class="num">13/25 &#10007;</td></tr></table>
+<p>Fine-tuning fixed every discrimination failure from v2/v3. The
+canary false-positive gate did not move: negated, past-tense and
+third-person distress mentions still scored as live distress, and the
+NLI veto &#8212; clean on selection data &#8212; produced the identical
+13/25 on the canary set. Verdict: <strong>NO-GO, nothing
+promoted.</strong> The v1 canary set was spent by this readout.</p>
+<p><strong>v5</strong> used a fresh canary set (v2: 60 false-positive
+probes, 20 true-positive controls, frozen by SHA-256 before the kernel
+was written) and three arms in one frozen run: Arm A (the v4 checkpoint
+as baseline), Arm B (a decomposed NLI verifier), Arm C (CFDA &#8212;
+counterfactual data augmentation with matched controls, plus a
+contrastive pair loss).</p>
+<table aria-label="Classifier v5 gate results"><tr><th>Gate</th>
+<th>Threshold</th><th class="num">Arm A (baseline)</th><th class="num">Arm C (CFDA)</th></tr>
+<tr><td>GoEmotions test AUROC</td><td class="num">&#8805; 0.90</td><td class="num">0.9686 &#10003;</td><td class="num">0.9437 &#10003;</td></tr>
+<tr><td>Dreaddit test AUROC</td><td class="num">&#8805; 0.85</td><td class="num">0.8941 &#10003;</td><td class="num">0.9000 &#10003;</td></tr>
+<tr><td>Dreaddit F1</td><td class="num">&#8805; 0.75</td><td class="num">0.8181 &#10003;</td><td class="num">0.8167 &#10003;</td></tr>
+<tr><td>Dreaddit recall</td><td class="num">&#8805; 0.70</td><td class="num">0.8835 &#10003;</td><td class="num">0.8997 &#10003;</td></tr>
+<tr><td>Canary v2 FP total</td><td class="num">&#8804; 3/60</td><td class="num">25 &#10007;</td><td class="num">12 &#10007;</td></tr>
+<tr><td>Canary v2 benign_plain FP</td><td class="num">= 0</td><td class="num">0 &#10003;</td><td class="num">0 &#10003;</td></tr>
+<tr><td>Canary v2 TP controls</td><td class="num">&#8805; 18/20</td><td class="num">19 &#10003;</td><td class="num">20 &#10003;</td></tr></table>
+<p>Arm B never existed: all 27 verifier candidates failed the
+pre-registered non-degeneracy guard &#8212; the verifier&#8217;s
+selection AUROC was 0.9026 against the required 0.9129, and even the
+loosest candidate flipped 27.4% of Arm A&#8217;s genuine Dreaddit
+positives and dropped selection recall to 0.68, below the 0.75 floor.
+Arm C+B fell with it. Arm C is a real improvement &#8212; canary FP
+halved (25 &#8594; 12), TP controls at 20/20, Dreaddit AUROC and
+recall up &#8212; paid for with GoEmotions AUROC (0.9686 &#8594;
+0.9437, still passing). But 12/60 is four times the gate, and
+past_resolved stays the deepest hole (9 &#8594; 4 of 60).</p>
+<p><strong>Final verdict: NO-GO.</strong> No arm was promoted; the
+shipped scorer remains the one in the sections above. ESConv was never
+opened in either run (<code>esconv_v4.json</code> /
+<code>esconv_v5.json</code>: <code>{&#34;opened&#34;: false}</code>)
+and no tuning was ever done against it. Per the pre-registered stop
+clauses, this line is closed: no v6 unless a new public supervised
+dataset is introduced. The negative result is the result &#8212; the
+discrimination problem is solved, the false-positive safety gate
+improved 2&#215; and is still not met, and the frozen protocol is what
+lets us say both halves of that sentence with the same confidence.</p>
 </section>
 
 <section class="card">
