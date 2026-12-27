@@ -372,3 +372,31 @@ dataset is introduced. The negative result is the result — the
 discrimination problem is solved, the false-positive safety gate
 improved 2× and is still not met, and the frozen protocol is what
 lets us say both halves of that sentence with the same confidence.
+
+## 10. V1.2 fork peripherals and the semantic-signal experiments (Dec 27)
+
+On 2026-12-27 we received **SafeTriage V1.2**, a GPT-collaborated
+fork built from snapshot `834049f` (not from this main). We audited
+it file by file, ran its new semantic scope classifier against the
+frozen canary sets, and then ran a pre-registered experiment on
+using that signal as an auxiliary anti-false-positive guard next to
+the shipped scorer. **Verdict: NO-GO on both.** Standalone, the
+classifier posted the best false-positive numbers any candidate has
+produced here (canary v1 FP 0/25; v2 FP 3/60 with past_resolved
+12/12 clean) but recognised only 2/20 genuine-distress controls
+against the ≥ 18/20 gate and broke the per-category FP cap. As a
+guard, it barely moved the canary FP problem (12/25 → 10/25;
+8/60 → 8/60) and flipped 16.7% of in-band genuine Dreaddit
+positives — the v5 Arm B failure mode at smaller scale, caught by
+the pre-registered catastrophe screen. Nothing was merged; the
+shipped scorer is unchanged. Full record:
+`docs/semantic-signal-experiments.md`.
+
+What was kept from the fork is its peripheral engineering — the
+offline workbench sources, the Windows desktop host sources (C#)
+and its smoke checks — archived under `peripherals/v12/` with a
+porting note (`peripherals/v12/README.md`). The semantic model, its
+Python backend and the prebuilt Windows executable were not ported:
+the backend cannot be decoupled from the rejected model, and the
+executable was never verified on a real Windows machine nor checked
+for consistency with its C# sources.

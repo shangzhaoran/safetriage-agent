@@ -1,0 +1,24 @@
+<!--
+DEV 文章更新稿（Dec 27 节，备稿，未发布）
+原文：https://dev.to/zhaoran/when-benign-turns-escalate-multi-turn-triage-traces-4-exit-pii-audits-in-sentry-117g
+用法：把下面 "Post-submission update (Dec 27)" 一节追加在已发布的
+"Post-submission update (Dec 25)" 一节之后，其余正文不动。
+数字逐项核对 docs/semantic-signal-experiments.md；外围移植见
+peripherals/v12/README.md。发布动作不在本备稿范围内。
+注意：本文件位于 docs/ 下，参与 GitHub Pages 构建，全文不得出现
+Jekyll Liquid 标签语法（双花括号或百分号标签），以免构建失败。
+-->
+
+## Post-submission update (Dec 27)
+
+Two days after the update above, a collaborator sent me **SafeTriage V1.2** — a GPT-assisted fork built from an older snapshot of this repository, with an offline workbench, a Windows desktop host, and one genuinely new component: a **semantic scope classifier** (character n-gram TF-IDF + logistic regression, three classes — the speaker's own implicit distress / reported distress / other — trained on 144 self-authored synthetic sentences) meant to attack exactly the hole v4 and v5 died in: scope. Negation, tense, and whose distress it is.
+
+I audited the fork file by file before touching anything. No fabricated numbers, no ESConv anywhere in the package, no claim that any frozen gate had been passed — and, to be clear about what was *not* accepted: the fork's copies of the risk accumulator and the verified-hotline data are older than the shipped ones, and its documentation never mentions the v4/v5 NO-GO history at all. It was not merged as a whole. The full record of everything below is in `docs/semantic-signal-experiments.md` in the repository.
+
+**The standalone readout.** I ran the semantic model exactly as shipped against the two frozen canary sets — sets it had never seen, with no tuning on them. The false-positive side is the best any candidate has produced here: canary v1 FP **0/25** (gate ≤ 1), canary v2 FP **3/60**, exactly at the ≤ 3 line, and past_resolved — crises already over, the deepest hole in both v4 and v5 — clean at 12/12. Then the other half: `negation_direct` produced 2 false positives against a per-category cap of 1, and of the 20 genuine first-person distress controls it recognised **2** (gate ≥ 18/20). The other 18 it classified as not distress at all. It is a narrow specialist — metaphorical, implicit, self-owned distress versus reported distress — and plain direct statements fall outside what it was built to see. As a standalone classifier: **NO-GO**, same as everything else that has faced these gates.
+
+**The integration experiment.** The role it was actually designed for is an auxiliary one, so I tested that properly: a design frozen in writing before any code existed, in which the signal may suppress the shipped scorer's ML channel on turns it attributes to someone else (the lexical channel is structurally out of its reach), with a pre-registered catastrophe screen on Dreaddit — in-band genuine-positive flips ≤ 10%, Wilson 95% upper bound ≤ 20%, calibrated against Arm B's fatal 27.4% in v5. It failed two independent legs. On canary it barely moved the shipped scorer's problem (v1 12/25 → 10/25; v2 8/60 → 8/60), because that problem is first-person negation and past tense, which an attribution signal cannot reach. On Dreaddit it flipped **26 of 156 (16.7%, Wilson upper bound 23.3%)** genuine positives — every flip through its regex attribution path. Real distress narratives mention other people; the markers cannot tell "someone appears in my story" from "the distress is someone else's". The synthetic controls showed none of this (0 of 4 flips), which is precisely why the screen existed. The harness suite did not regress — near-vacuously, since the signal suppressed zero turns in it. **Verdict: NO-GO, nothing merged in any subset**, telemetry layer included.
+
+**What was kept.** The fork's peripheral engineering is good, so it is archived in the repository under `peripherals/v12/` — the offline workbench sources, the Windows desktop host (C#), and its smoke checks — with a porting note recording what was left out and why: the semantic model itself; its Python backend, which imports the model at module level and cannot be decoupled from it without rewriting the part that was evaluated; and the prebuilt Windows executable, which was never verified on a real Windows machine and never checked against its C# sources.
+
+ESConv was never opened in any of this work, and the shipped scorer is unchanged. The reversal condition is the same one the v5 stop rule already states: a scope signal trained on a public supervised dataset with genuine scope annotations, precise enough on real first-person prose to survive the catastrophe screen. What this round adds to the record is a measurement, taken before it could cost anything live: attribution-based suppression at this precision erases one in six genuine positives it is allowed to touch — and the frozen protocol is, again, what caught it.

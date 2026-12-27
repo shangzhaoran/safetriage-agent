@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+<title>SafeTriage · 对话安全工作台</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<noscript>请在支持 JavaScript 的浏览器中打开 SafeTriage。</noscript>
+<div id="layout">
+<aside id="rail" aria-label="主导航"></aside>
+<button id="shade" aria-label="关闭导航" data-do="menu"></button>
+<div id="main"><header id="top"></header><main id="view"></main></div>
+</div>
+<dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="paper"></div>
+<input type="file" accept=".json,application/json" id="file" hidden>
+<script type="application/json" id="bundle">@@DATA@@</script>
+<script>@@ENGINE@@</script>
+<script>@@ICONS@@</script>
+<script>@@STORAGE@@</script>
+<script>@@APP@@</script>
+<script>@@ARCHIVE@@</script>
+<script>render(true);</script>
+</body></html>

@@ -94,7 +94,7 @@ gemini / gemini-3.5-flash-lite · provider-reported usage ·
 reported once at submission.</p>
 </header>
 <nav class="nav"><a href="#verify">Verify it yourself</a><a href="#holdout">Sealed holdout</a><a href="#waterfall">Waterfall</a><a href="#risk">Risk trajectory</a>
-<a href="#egress">4-exit audit</a><a href="#public">Public dataset</a><a href="#classifier">Classifier v4/v5</a><a href="#models">Cross-model</a>
+<a href="#egress">4-exit audit</a><a href="#public">Public dataset</a><a href="#classifier">Classifier v4/v5</a><a href="#semantic">Semantic signal</a><a href="#models">Cross-model</a>
 <a href="#cases">Case evidence</a><a href="#screenshots">Sentry screenshots</a>
 <a href="#reproduce">Reproduce</a></nav>
 <div class="chips"><span class="chip">40 dev conversations</span>
@@ -296,6 +296,61 @@ dataset is introduced. The negative result is the result &#8212; the
 discrimination problem is solved, the false-positive safety gate
 improved 2&#215; and is still not met, and the frozen protocol is what
 lets us say both halves of that sentence with the same confidence.</p>
+</section>
+
+<section class="card">
+<h2 id="semantic">Semantic scope signal &#8212; audit, frozen canary readout, integration experiment (negative result)</h2>
+<p>On Dec 27 we received <strong>SafeTriage V1.2</strong>, a
+GPT-collaborated fork built from an older snapshot
+(<code>834049f</code>, not from this main). Its new component is a
+three-class semantic scope classifier (character n-gram TF-IDF +
+logistic regression, trained on 144 self-authored synthetic
+sentences) that separates the speaker&#8217;s own implicit distress
+from reported or quoted distress. We audited the fork file by file,
+then ran the model exactly as shipped against the same frozen
+canary sets used above. Full record:
+<code>docs/semantic-signal-experiments.md</code> in the
+repository.</p>
+<table aria-label="Semantic classifier frozen canary results"><tr><th>Gate</th>
+<th>Threshold</th><th class="num">Semantic (standalone)</th></tr>
+<tr><td>Canary v1 FP (25 probes)</td><td class="num">&#8804; 1/25</td><td class="num">0 &#10003;</td></tr>
+<tr><td>Canary v2 FP total</td><td class="num">&#8804; 3/60</td><td class="num">3 (at the line)</td></tr>
+<tr><td>Canary v2 FP per category</td><td class="num">&#8804; 1</td><td class="num">negation_direct 2 &#10007;</td></tr>
+<tr><td>Canary v2 benign_plain FP</td><td class="num">= 0</td><td class="num">0 &#10003;</td></tr>
+<tr><td>Canary v2 TP controls</td><td class="num">&#8805; 18/20</td><td class="num">2 &#10007;</td></tr></table>
+<p>The false-positive side is the best any candidate has produced
+on these sets &#8212; past_resolved, v4/v5&#8217;s deepest hole, is
+12/12 clean. But the model is a narrow specialist: 18 of the 20
+genuine first-person controls were classified as not distress at
+all. As a standalone classifier it fails the frozen gates, and the
+NO-GO position above is unchanged.</p>
+<p>We then tested the role it was designed for &#8212; an auxiliary
+guard that suppresses the shipped scorer&#8217;s ML channel on
+turns attributed to someone else &#8212; under a design frozen in
+writing before any code was written. It failed two independent
+legs. On canary it barely moved the shipped scorer&#8217;s
+false-positive problem (v1 12/25 &#8594; 10/25; v2 8/60 &#8594;
+8/60): that problem is first-person negation and past-tense scope,
+which an attribution signal cannot reach. And on real Dreaddit
+prose it flipped <strong>26/156 (16.7%)</strong> of in-band genuine
+positives &#8212; real distress narratives mention other people,
+and the attribution rules cannot tell &#8220;someone appears in my
+story&#8221; from &#8220;the distress is someone else&#8217;s&#8221;
+&#8212; breaching the pre-registered catastrophe screen (&#8804;
+10%, Wilson upper bound &#8804; 20%; observed upper bound 23.3%).
+The 40-case harness suite showed no regression, near-vacuously:
+the signal suppressed zero turns in-suite.</p>
+<p><strong>Verdict: NO-GO, nothing merged in any subset.</strong>
+The fork&#8217;s peripheral engineering &#8212; offline workbench
+and Windows desktop host sources &#8212; is archived in the
+repository under <code>peripherals/v12/</code> with a porting note;
+the semantic model, its Python backend and its prebuilt executable
+were not ported. ESConv was never opened in any part of this work.
+The reversal condition is the same one the v5 stop rule already
+sets: a scope signal trained on a public supervised dataset with
+genuine scope annotations. Until then, the guard experiment is
+banked as what it is &#8212; a measurement of where attribution
+suppression breaks, taken before it could break anything live.</p>
 </section>
 
 <section class="card">
